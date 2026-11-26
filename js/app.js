@@ -4558,7 +4558,7 @@
     const all = listedBars().filter(venueOnCurrentIsland);
     const n = all.length;
     const key = n === 1 ? "barsListedIslandOne" : (all.some(isRestaurant) ? "placesListedIsland" : "barsListedIsland");
-    return `<p class="home-bar-count">${esc(t(key, { n: String(n) }))}</p>`;
+    return `<p class="home-bar-count">${esc(t(key, { n: String(n), place: currentIsland().name || "" }))}</p>`;
   }
 
 

@@ -29,7 +29,7 @@
   },
   "hours_parsed": 231,
   "hours_skipped_unparsed": 100,
-  "venues_with_any_price": 400,
+  "venues_with_any_price": 396,
   "price_report": {
     "menus_seen": 9,
     "menus_with_items": 1,
@@ -48,10 +48,10 @@
     ]
   },
   "csv_price_report": {
-    "attached_price_venues": 172,
-    "attached_price_rows": 1542,
+    "attached_price_venues": 168,
+    "attached_price_rows": 1524,
     "attached_hh_venues": 126,
-    "bar_records_updated": 332,
+    "bar_records_updated": 328,
     "cafe_records_updated": 68,
     "unmatched": [],
     "ambiguous": []

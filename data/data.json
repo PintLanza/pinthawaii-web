@@ -2890,7 +2890,7 @@
     "big-island": {
       "cocktails": {
         "size": "serving",
-        "price": 15.27,
+        "price": 15.03,
         "currency": "USD",
         "range": [
           10.81,
@@ -2950,11 +2950,11 @@
       },
       "coffee": {
         "size": "serving",
-        "price": 7.12,
+        "price": 6.96,
         "currency": "USD",
         "range": [
           5.03,
-          8.52
+          7.92
         ],
         "n": 6,
         "label": "Observed Big Island average (6 venues, official regular prices)",
@@ -3724,26 +3724,6 @@
           "price_date": "2026-11-24",
           "stale": false,
           "notes": "Official waikiki.alohatable.com pages (address 2238 Lauula St, 2F, matching the list row). Official undated HTML, not auto-stale. The official homepage announces the current location closed 2025-06-25 for relocation, with a planned return to Waikiki; menus remain published on the official site and are recorded as printed, not claimed as currently being served at 2238 Lauula. Happy-hour times printed under Heavenly Waikiki on that homepage were not applied to this venue. Printed on the official Happy Hour menu. Days/times were not taken from the Heavenly Waikiki hours block. [Oahu site_error official retry 2026-11-24.]"
-        },
-        {
-          "id": "aloha-table-waikiki-lager-53",
-          "drinkType": "lager",
-          "drink": "Pitcher beer",
-          "size": "serving",
-          "price": 25.0,
-          "currency": "USD",
-          "happyHour": true,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://www.waikiki.alohatable.com/happy-hour",
-            "accessed": "2026-11-24"
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "menu",
-          "price_date": "2026-11-24",
-          "stale": false,
-          "notes": "Official waikiki.alohatable.com pages (address 2238 Lauula St, 2F, matching the list row). Official undated HTML, not auto-stale. The official homepage announces the current location closed 2025-06-25 for relocation, with a planned return to Waikiki; menus remain published on the official site and are recorded as printed, not claimed as currently being served at 2238 Lauula. Happy-hour times printed under Heavenly Waikiki on that homepage were not applied to this venue. Printed on the official Happy Hour menu. Days/times were not taken from the Heavenly Waikiki hours block. Size not printed. [Oahu site_error official retry 2026-11-24.]"
         },
         {
           "id": "aloha-table-waikiki-lager-54",
@@ -6119,34 +6099,6 @@
           "notes": "HH section."
         },
         {
-          "id": "hulas-bar-and-lei-stand-cocktails-4",
-          "drinkType": "cocktails",
-          "drink": "Hula's Famous Mai Tai (pitcher)",
-          "size": "serving",
-          "price": 16.0,
-          "currency": "USD",
-          "happyHour": true,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://hulas.com/menu/",
-            "accessed": "2026-11-24"
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "menu",
-          "price_date": "2026-11-24",
-          "stale": false,
-          "days": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
-          "hhStart": "11:00",
-          "hhEnd": "18:00"
-        },
-        {
           "id": "hulas-bar-and-lei-stand-cocktails-5",
           "drinkType": "cocktails",
           "drink": "Mai Tai",
@@ -6185,26 +6137,6 @@
           "price_date": "2026-11-24",
           "stale": false,
           "notes": "Beer list: Glass $9, 32oz Pitcher $18."
-        },
-        {
-          "id": "hulas-bar-and-lei-stand-craft-7",
-          "drinkType": "craft",
-          "drink": "Big Swell IPA (32 oz pitcher)",
-          "size": "serving",
-          "price": 18.0,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://hulas.com/menu/",
-            "accessed": "2026-11-24"
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "menu",
-          "price_date": "2026-11-24",
-          "stale": false,
-          "notes": "Listed as 32 oz."
         },
         {
           "id": "hulas-bar-and-lei-stand-craft-8",
@@ -8798,7 +8730,7 @@
           "id": "skybox-taphouse-lager-1",
           "drinkType": "lager",
           "drink": "Domestic pint",
-          "size": "serving",
+          "size": "pint",
           "price": 5.0,
           "currency": "USD",
           "happyHour": true,
@@ -8819,7 +8751,7 @@
           ],
           "hhStart": "15:00",
           "hhEnd": "18:00",
-          "notes": "$5 domestic pints. Pint size oz not stated."
+          "notes": "$5 domestic pints. Pint size oz not stated. Size taken from the printed item name."
         },
         {
           "id": "skybox-taphouse-lager-2",
@@ -14595,30 +14527,7 @@
       "verified": false,
       "featured": false,
       "happyHour": null,
-      "prices": [
-        {
-          "id": "off-the-wall-craft-beer-wine-lager-1",
-          "drinkType": "lager",
-          "drink": "Self-pour beer (cheapest), per oz",
-          "size": "serving",
-          "price": 0.78,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "third-party",
-            "url": "https://www.google.com/maps/search/Off+The+Wall+Craft+Beer+&+Wine+1170+Auahi+St+Honolulu",
-            "accessed": "2026-11-24",
-            "published": "2026-10",
-            "notes": "Third-party source (google_review). Not used for area averages."
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "guide",
-          "price_date": "2026-10",
-          "stale": false,
-          "notes": "M Kits Quote: \"0.78 cents an oz. for their cheapest beer\"; reviewer calc $9.36 for 12 oz; owner reply (a month ago, Colin Devane): beers \"typically between $.68 to $.89 per ounce\" date_precision=month (approx from review date shown: a month ago; checked_date 2026-11-24 minus relative age). source_type=google_review; prices taken only from a dated review with a specific item and USD amount."
-        }
-      ],
+      "prices": [],
       "notes": "",
       "wheelchair": "",
       "wheelchairSource": "",
@@ -17138,30 +17047,7 @@
       "verified": false,
       "featured": false,
       "happyHour": null,
-      "prices": [
-        {
-          "id": "whiskey-dix-saloon-lager-1",
-          "drinkType": "lager",
-          "drink": "Beer (Thursday karaoke night)",
-          "size": "serving",
-          "price": 0.25,
-          "currency": "USD",
-          "happyHour": true,
-          "status": "published",
-          "source": {
-            "type": "third-party",
-            "url": "https://www.google.com/maps/search/Whiskey+Dix+Saloon+99-016+Kamehameha+Highway",
-            "accessed": "2026-11-24",
-            "published": "2026-10",
-            "notes": "Third-party source (google_review). Not used for area averages."
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "guide",
-          "price_date": "2026-10",
-          "stale": false,
-          "notes": "Michie C. Quote: \"$15 entries on Thursday nights... karaoke and 25¢ beers\"; entry $5 most nights (cover, not item) date_precision=month (approx from review date shown: a month ago; checked_date 2026-11-24 minus relative age). source_type=google_review; prices taken only from a dated review with a specific item and USD amount."
-        }
-      ],
+      "prices": [],
       "notes": "",
       "wheelchair": "",
       "wheelchairSource": "",
@@ -34399,7 +34285,7 @@
           "id": "kahale-s-beach-club-lager-2",
           "drinkType": "lager",
           "drink": "Domestic draft beers (pint)",
-          "size": "serving",
+          "size": "pint",
           "price": 4.0,
           "currency": "USD",
           "happyHour": true,
@@ -34425,7 +34311,7 @@
             6
           ],
           "hhStart": "10:30",
-          "notes": "Dated Maui Happy Hours roundup updated 14 Feb 2022. STALE vs 24 Aug 2026 cutoff. Address 36 Keala Pl matches both of these list rows (Kahale's Beach Club and Kahale's Maui's Local Dive Bar); the same dated source is attached to both with this note, not treated as two restaurants. A third Kahales row at 74 Laumakani Loop was not given these prices. Official kahales.com was fetched and did not publish item drink prices. Printed as $2.50 10oz, $4 pint. Pint ounce size is not printed. Marked stale (date_seen 2022-02-14)."
+          "notes": "Dated Maui Happy Hours roundup updated 14 Feb 2022. STALE vs 24 Aug 2026 cutoff. Address 36 Keala Pl matches both of these list rows (Kahale's Beach Club and Kahale's Maui's Local Dive Bar); the same dated source is attached to both with this note, not treated as two restaurants. A third Kahales row at 74 Laumakani Loop was not given these prices. Official kahales.com was fetched and did not publish item drink prices. Printed as $2.50 10oz, $4 pint. Pint ounce size is not printed. Size taken from the printed item name. Marked stale (date_seen 2022-02-14)."
         },
         {
           "id": "kahale-s-beach-club-cocktails-3",
@@ -34554,7 +34440,7 @@
           "id": "kahale-s-maui-s-local-dive-bar-lager-2",
           "drinkType": "lager",
           "drink": "Domestic draft beers (pint)",
-          "size": "serving",
+          "size": "pint",
           "price": 4.0,
           "currency": "USD",
           "happyHour": true,
@@ -34580,7 +34466,7 @@
             6
           ],
           "hhStart": "10:30",
-          "notes": "Dated Maui Happy Hours roundup updated 14 Feb 2022. STALE vs 24 Aug 2026 cutoff. Address 36 Keala Pl matches both of these list rows (Kahale's Beach Club and Kahale's Maui's Local Dive Bar); the same dated source is attached to both with this note, not treated as two restaurants. A third Kahales row at 74 Laumakani Loop was not given these prices. Official kahales.com was fetched and did not publish item drink prices. Printed as $2.50 10oz, $4 pint. Pint ounce size is not printed. Marked stale (date_seen 2022-02-14)."
+          "notes": "Dated Maui Happy Hours roundup updated 14 Feb 2022. STALE vs 24 Aug 2026 cutoff. Address 36 Keala Pl matches both of these list rows (Kahale's Beach Club and Kahale's Maui's Local Dive Bar); the same dated source is attached to both with this note, not treated as two restaurants. A third Kahales row at 74 Laumakani Loop was not given these prices. Official kahales.com was fetched and did not publish item drink prices. Printed as $2.50 10oz, $4 pint. Pint ounce size is not printed. Size taken from the printed item name. Marked stale (date_seen 2022-02-14)."
         },
         {
           "id": "kahale-s-maui-s-local-dive-bar-cocktails-3",
@@ -51157,66 +51043,6 @@
           "notes": "Official Cheeky Tiki cocktails PDF linked from cheekytikikona.com/menu.html, visually read 2026-11-24. No date printed on the menu or in PDF metadata. Official undated source, not stale. Strength-tier items printed only as $10|$12|$14|$16 without a single labeled price were not recorded. Pineapple/mug add-ons were not recorded as item prices. [Merged from parts/hawaii_island 2026-11-24.]"
         },
         {
-          "id": "cheeky-tiki-cocktails-14",
-          "drinkType": "cocktails",
-          "drink": "Boo Loo for 2 (tiki bowl)",
-          "size": "serving",
-          "price": 22.0,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://cheekytikikona.com/menus/cheeky-tiki-drinks-cocktails.pdf",
-            "accessed": "2026-11-24"
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "menu",
-          "price_date": "2026-11-24",
-          "stale": false,
-          "notes": "Official Cheeky Tiki cocktails PDF linked from cheekytikikona.com/menu.html, visually read 2026-11-24. No date printed on the menu or in PDF metadata. Official undated source, not stale. Strength-tier items printed only as $10|$12|$14|$16 without a single labeled price were not recorded. Pineapple/mug add-ons were not recorded as item prices. [Merged from parts/hawaii_island 2026-11-24.]"
-        },
-        {
-          "id": "cheeky-tiki-cocktails-15",
-          "drinkType": "cocktails",
-          "drink": "Scorpion Bowl (serves 4)",
-          "size": "serving",
-          "price": 38.0,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://cheekytikikona.com/menus/cheeky-tiki-drinks-cocktails.pdf",
-            "accessed": "2026-11-24"
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "menu",
-          "price_date": "2026-11-24",
-          "stale": false,
-          "notes": "Official Cheeky Tiki cocktails PDF linked from cheekytikikona.com/menu.html, visually read 2026-11-24. No date printed on the menu or in PDF metadata. Official undated source, not stale. Strength-tier items printed only as $10|$12|$14|$16 without a single labeled price were not recorded. Pineapple/mug add-ons were not recorded as item prices. [Merged from parts/hawaii_island 2026-11-24.]"
-        },
-        {
-          "id": "cheeky-tiki-cocktails-16",
-          "drinkType": "cocktails",
-          "drink": "False Crack (serves 4)",
-          "size": "serving",
-          "price": 40.0,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://cheekytikikona.com/menus/cheeky-tiki-drinks-cocktails.pdf",
-            "accessed": "2026-11-24"
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "menu",
-          "price_date": "2026-11-24",
-          "stale": false,
-          "notes": "Official Cheeky Tiki cocktails PDF linked from cheekytikikona.com/menu.html, visually read 2026-11-24. No date printed on the menu or in PDF metadata. Official undated source, not stale. Strength-tier items printed only as $10|$12|$14|$16 without a single labeled price were not recorded. Pineapple/mug add-ons were not recorded as item prices. [Merged from parts/hawaii_island 2026-11-24.]"
-        },
-        {
           "id": "cheeky-tiki-cocktails-17",
           "drinkType": "cocktails",
           "drink": "Piña Colada",
@@ -52050,30 +51876,7 @@
       "verified": false,
       "featured": false,
       "happyHour": null,
-      "prices": [
-        {
-          "id": "kona-brewing-co-brewpub-lager-1",
-          "drinkType": "lager",
-          "drink": "Beer, small glass (growler shack)",
-          "size": "serving",
-          "price": 5.0,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "third-party",
-            "url": "https://www.google.com/maps/search/Kona+Brewing+Co+%26+Brewpub+75-5629+Kuakini+Hwy",
-            "accessed": "2026-11-24",
-            "published": "2021-11",
-            "notes": "Third-party source (google_review). Not used for area averages."
-          },
-          "updatedAt": "2021-11",
-          "price_source": "guide",
-          "price_date": "2021-11",
-          "stale": true,
-          "notes": "Becky Bennett quote: \"Beer was expensive from growler shack ($5 for small glass)\"; matched Kona Brewing Co.; happy hour only described as \"$2 off\" (Becky: 3-5; Al Gubitz 5 yrs ago: $2 off pints 3-6 Mon-Fri) - discount, not price date_precision=month (approx from review date shown: 5 years ago; checked_date 2026-11-24 minus relative age). stale: review date is more than 3 months before 2026-11-24 (before 2026-08-24). source_type=google_review; prices taken only from a dated review with a specific item and USD amount. Marked stale (date_seen 2021-11)."
-        }
-      ],
+      "prices": [],
       "notes": "",
       "wheelchair": "",
       "wheelchairSource": "",
@@ -52175,48 +51978,6 @@
           "price_date": "2026-07-26",
           "stale": true,
           "notes": "Official Kona Pub menu PDF Kona-Menu-072626.pdf linked from konabrewinghawaii.com/locations/kona-pub. File CreationDate/filename 26 Jul 2026; printed corner date 5/22/26. STALE vs 24 Aug 2026 cutoff. Prices visually read from the official PDF pages (not the messy earlier text extract). Attached only to the list row at 74-5612 Pawai Place. The separate Kuakini Hwy 'Kona Brewing Co & Brewpub' row was not given these prices. [Merged from parts/hawaii_island 2026-11-24.] Listed as 16 oz draft (US pint). Marked stale (date_seen 2026-07-26)."
-        },
-        {
-          "id": "kona-pub-brewery-lager-2",
-          "drinkType": "lager",
-          "drink": "Liquid Aloha sampler",
-          "size": "serving",
-          "price": 5.75,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://konabrewinghawaii.com/assets/resources/locations/menus/Kona-Pub/Kona-Menu-072626.pdf",
-            "accessed": "2026-11-24",
-            "published": "2026-07-26"
-          },
-          "updatedAt": "2026-07-26",
-          "price_source": "menu",
-          "price_date": "2026-07-26",
-          "stale": true,
-          "notes": "Official Kona Pub menu PDF Kona-Menu-072626.pdf linked from konabrewinghawaii.com/locations/kona-pub. File CreationDate/filename 26 Jul 2026; printed corner date 5/22/26. STALE vs 24 Aug 2026 cutoff. Prices visually read from the official PDF pages (not the messy earlier text extract). Attached only to the list row at 74-5612 Pawai Place. The separate Kuakini Hwy 'Kona Brewing Co & Brewpub' row was not given these prices. [Merged from parts/hawaii_island 2026-11-24.] Listed as 5 oz. Marked stale (date_seen 2026-07-26)."
-        },
-        {
-          "id": "kona-pub-brewery-lager-3",
-          "drinkType": "lager",
-          "drink": "Liquid Aloha flight (4 x 5 oz)",
-          "size": "serving",
-          "price": 20.0,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://konabrewinghawaii.com/assets/resources/locations/menus/Kona-Pub/Kona-Menu-072626.pdf",
-            "accessed": "2026-11-24",
-            "published": "2026-07-26"
-          },
-          "updatedAt": "2026-07-26",
-          "price_source": "menu",
-          "price_date": "2026-07-26",
-          "stale": true,
-          "notes": "Official Kona Pub menu PDF Kona-Menu-072626.pdf linked from konabrewinghawaii.com/locations/kona-pub. File CreationDate/filename 26 Jul 2026; printed corner date 5/22/26. STALE vs 24 Aug 2026 cutoff. Prices visually read from the official PDF pages (not the messy earlier text extract). Attached only to the list row at 74-5612 Pawai Place. The separate Kuakini Hwy 'Kona Brewing Co & Brewpub' row was not given these prices. [Merged from parts/hawaii_island 2026-11-24.] Marked stale (date_seen 2026-07-26)."
         },
         {
           "id": "kona-pub-brewery-cocktails-4",
@@ -55501,46 +55262,6 @@
       },
       "prices": [
         {
-          "id": "big-island-brewhaus-lager-1",
-          "drinkType": "lager",
-          "drink": "Sampler: Your choice 5 different Brewhaus draft beers",
-          "size": "serving",
-          "price": 10.0,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://bigislandbrewhaus.com/online-menu/",
-            "accessed": "2026-11-24"
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "menu",
-          "price_date": "2026-11-24",
-          "stale": false,
-          "notes": "Printed '5 different Brewhaus draft beers in 3.5 oz glasses 10.00'. size_oz left blank because it is a 5-glass sampler, not a single pour size. Official online menu at bigislandbrewhaus.com/online-menu/ fetched 2026-11-24. Two filtered-list rows share this official site and the same 64-1066 Mamalahoa Hwy, Kamuela address, so the same official prices are recorded on both with this note. [Merged from parts/hawaii_island 2026-11-24.]"
-        },
-        {
-          "id": "big-island-brewhaus-lager-2",
-          "drinkType": "lager",
-          "drink": "8 oz Half Pint",
-          "size": "serving",
-          "price": 5.5,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://bigislandbrewhaus.com/online-menu/",
-            "accessed": "2026-11-24"
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "menu",
-          "price_date": "2026-11-24",
-          "stale": false,
-          "notes": "In Haus Beer Prices. Official online menu at bigislandbrewhaus.com/online-menu/ fetched 2026-11-24. Two filtered-list rows share this official site and the same 64-1066 Mamalahoa Hwy, Kamuela address, so the same official prices are recorded on both with this note. [Merged from parts/hawaii_island 2026-11-24.] Listed as 8 oz."
-        },
-        {
           "id": "big-island-brewhaus-lager-3",
           "drinkType": "lager",
           "drink": "16 oz Pint",
@@ -55612,46 +55333,6 @@
         "notes": "Printed 'Daily Happy Hour! 4 to 5pm'. Official online menu at bigislandbrewhaus.com/online-menu/ fetched 2026-11-24. Two filtered-list rows share this official site and the same 64-1066 Mamalahoa Hwy, Kamuela address, so the same official prices are recorded on both with this note. [Merged from parts/hawaii_island 2026-11-24.]"
       },
       "prices": [
-        {
-          "id": "big-island-brewhaus-kuhio-village-lager-1",
-          "drinkType": "lager",
-          "drink": "Sampler: Your choice 5 different Brewhaus draft beers",
-          "size": "serving",
-          "price": 10.0,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://bigislandbrewhaus.com/online-menu/",
-            "accessed": "2026-11-24"
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "menu",
-          "price_date": "2026-11-24",
-          "stale": false,
-          "notes": "Printed '5 different Brewhaus draft beers in 3.5 oz glasses 10.00'. size_oz left blank because it is a 5-glass sampler, not a single pour size. Official online menu at bigislandbrewhaus.com/online-menu/ fetched 2026-11-24. Two filtered-list rows share this official site and the same 64-1066 Mamalahoa Hwy, Kamuela address, so the same official prices are recorded on both with this note. [Merged from parts/hawaii_island 2026-11-24.]"
-        },
-        {
-          "id": "big-island-brewhaus-kuhio-village-lager-2",
-          "drinkType": "lager",
-          "drink": "8 oz Half Pint",
-          "size": "serving",
-          "price": 5.5,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://bigislandbrewhaus.com/online-menu/",
-            "accessed": "2026-11-24"
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "menu",
-          "price_date": "2026-11-24",
-          "stale": false,
-          "notes": "In Haus Beer Prices. Official online menu at bigislandbrewhaus.com/online-menu/ fetched 2026-11-24. Two filtered-list rows share this official site and the same 64-1066 Mamalahoa Hwy, Kamuela address, so the same official prices are recorded on both with this note. [Merged from parts/hawaii_island 2026-11-24.] Listed as 8 oz."
-        },
         {
           "id": "big-island-brewhaus-kuhio-village-lager-3",
           "drinkType": "lager",
@@ -60290,7 +59971,7 @@
           "id": "scotty-brown-s-restaurant-and-bar-guinness-13",
           "drinkType": "guinness",
           "drink": "True Guinness pint",
-          "size": "serving",
+          "size": "pint",
           "price": 13.0,
           "currency": "USD",
           "happyHour": false,
@@ -60305,7 +59986,7 @@
           "price_source": "menu",
           "price_date": "2026-08-27",
           "stale": false,
-          "notes": "Official Scotty Brown's Poipu dinner PDF titled 'SB - Poipu - Dinner - August 27', CreationDate 10 Aug 2026. date_seen is the printed menu date 27 Aug 2026 (after the 24 Aug 2026 cutoff, not stale). On tap. Source prints TRUE GUINNESS PINT; size_oz left blank rather than assumed 16 or 20. No happy-hour window on this PDF."
+          "notes": "Official Scotty Brown's Poipu dinner PDF titled 'SB - Poipu - Dinner - August 27', CreationDate 10 Aug 2026. date_seen is the printed menu date 27 Aug 2026 (after the 24 Aug 2026 cutoff, not stale). On tap. Source prints TRUE GUINNESS PINT; size_oz left blank rather than assumed 16 or 20. No happy-hour window on this PDF. Size taken from the printed item name."
         },
         {
           "id": "scotty-brown-s-restaurant-and-bar-craft-14",
@@ -61434,30 +61115,7 @@
       "verified": false,
       "featured": false,
       "happyHour": null,
-      "prices": [
-        {
-          "id": "the-tasting-room-wine-1",
-          "drinkType": "wine",
-          "drink": "European wine flight special (3 x 2oz)",
-          "size": "serving",
-          "price": 24.0,
-          "currency": "USD",
-          "happyHour": true,
-          "status": "published",
-          "source": {
-            "type": "third-party",
-            "url": "https://www.google.com/maps/search/The+Tasting+Room+5476+Koloa+Road",
-            "accessed": "2026-11-24",
-            "published": "2026-08",
-            "notes": "Third-party source (google_review). Not used for area averages."
-          },
-          "updatedAt": "2026-08",
-          "price_source": "guide",
-          "price_date": "2026-08",
-          "stale": true,
-          "notes": "Russ Hensley quote: \"Thursday night ... European wine flight special for $24 each. Three two ounce glasses\"; matched The Tasting Room date_precision=month (approx from review date shown: 3 months ago; checked_date 2026-11-24 minus relative age). source_type=google_review; prices taken only from a dated review with a specific item and USD amount. Marked stale (date_seen 2026-08)."
-        }
-      ],
+      "prices": [],
       "notes": "",
       "wheelchair": "",
       "wheelchairSource": "",
@@ -61717,7 +61375,7 @@
           "id": "lilikoi-bar-and-grill-lager-3",
           "drinkType": "lager",
           "drink": "Kona Brewing pint",
-          "size": "serving",
+          "size": "pint",
           "price": 6.0,
           "currency": "USD",
           "happyHour": true,
@@ -61744,13 +61402,13 @@
           ],
           "hhStart": "15:00",
           "hhEnd": "17:30",
-          "notes": "Kauai Happy Hour, last checked August 2, 2026, stale. Official Lilikoi page confirms the Daily 3:00-5:30pm window but did not publish these item prices in fetched HTML. Printed as Kona Brewing pint. Marked stale (date_seen 2026-08-02)."
+          "notes": "Kauai Happy Hour, last checked August 2, 2026, stale. Official Lilikoi page confirms the Daily 3:00-5:30pm window but did not publish these item prices in fetched HTML. Printed as Kona Brewing pint. Size taken from the printed item name. Marked stale (date_seen 2026-08-02)."
         },
         {
           "id": "lilikoi-bar-and-grill-lager-4",
           "drinkType": "lager",
           "drink": "Bud Light pint",
-          "size": "serving",
+          "size": "pint",
           "price": 4.0,
           "currency": "USD",
           "happyHour": true,
@@ -61777,7 +61435,7 @@
           ],
           "hhStart": "15:00",
           "hhEnd": "17:30",
-          "notes": "Kauai Happy Hour, last checked August 2, 2026, stale. Official Lilikoi page confirms the Daily 3:00-5:30pm window but did not publish these item prices in fetched HTML. Printed as Bud Light pint. Marked stale (date_seen 2026-08-02)."
+          "notes": "Kauai Happy Hour, last checked August 2, 2026, stale. Official Lilikoi page confirms the Daily 3:00-5:30pm window but did not publish these item prices in fetched HTML. Printed as Bud Light pint. Size taken from the printed item name. Marked stale (date_seen 2026-08-02)."
         }
       ],
       "notes": "",
@@ -61836,7 +61494,7 @@
           "id": "the-naughty-rooster-irish-pub-lager-1",
           "drinkType": "lager",
           "drink": "Draft beer (pint)",
-          "size": "serving",
+          "size": "pint",
           "price": 10.0,
           "currency": "USD",
           "happyHour": false,
@@ -61852,7 +61510,7 @@
           "price_source": "guide",
           "price_date": "2026-11-18",
           "stale": false,
-          "notes": "Jerry Pham quote: \"Good draft beer selection - $10/pint\"; matched The Naughty Rooster Irish Pub date_precision=day (approx from review date shown: 6 days ago; checked_date 2026-11-24 minus relative age). source_type=google_review; prices taken only from a dated review with a specific item and USD amount."
+          "notes": "Jerry Pham quote: \"Good draft beer selection - $10/pint\"; matched The Naughty Rooster Irish Pub date_precision=day (approx from review date shown: 6 days ago; checked_date 2026-11-24 minus relative age). source_type=google_review; prices taken only from a dated review with a specific item and USD amount. Size taken from the printed item name."
         }
       ],
       "notes": "",
@@ -64820,7 +64478,7 @@
       },
       "coffee": {
         "min": 5.03,
-        "max": 8.52,
+        "max": 7.92,
         "size": "serving"
       },
       "craft": {

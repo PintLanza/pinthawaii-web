@@ -2,7 +2,7 @@
    Never touches /api/ (shared votes, prices, contact form must always hit the network)
    and only handles GET. Cross-origin requests (OpenStreetMap tiles) go straight to the network.
    Precache is per-file: one missing URL must not fail the whole install. */
-const CACHE = "pinthawaii-v7-live";
+const CACHE = "pinthawaii-v8-live";
 const SHELL = [
   "/",
   "/index.html",

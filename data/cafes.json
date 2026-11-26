@@ -30943,46 +30943,6 @@
           "price_date": "2026-11-24",
           "stale": false,
           "notes": "Official anuenueotb.com/menu. Official undated HTML (site copyright 2026), not stale. Summer Pours marked May-July only were skipped because this pass is November 2026. Food/bagel items not stored. [HI official wln pass 2026-11-24.]"
-        },
-        {
-          "id": "anuenue-on-the-bay-coffee-41",
-          "drinkType": "coffee",
-          "drink": "Latte Flight",
-          "size": "serving",
-          "price": 18.0,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://www.anuenueotb.com/menu",
-            "accessed": "2026-11-24"
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "menu",
-          "price_date": "2026-11-24",
-          "stale": false,
-          "notes": "Official anuenueotb.com/menu. Official undated HTML (site copyright 2026), not stale. Summer Pours marked May-July only were skipped because this pass is November 2026. Food/bagel items not stored. [HI official wln pass 2026-11-24.]"
-        },
-        {
-          "id": "anuenue-on-the-bay-coffee-42",
-          "drinkType": "coffee",
-          "drink": "Coffee Flight",
-          "size": "serving",
-          "price": 18.0,
-          "currency": "USD",
-          "happyHour": false,
-          "status": "published",
-          "source": {
-            "type": "venue-website",
-            "url": "https://www.anuenueotb.com/menu",
-            "accessed": "2026-11-24"
-          },
-          "updatedAt": "2026-11-24",
-          "price_source": "menu",
-          "price_date": "2026-11-24",
-          "stale": false,
-          "notes": "Official anuenueotb.com/menu. Official undated HTML (site copyright 2026), not stale. Summer Pours marked May-July only were skipped because this pass is November 2026. Food/bagel items not stored. [HI official wln pass 2026-11-24.]"
         }
       ]
     },

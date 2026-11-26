@@ -1881,13 +1881,15 @@
     if (/WebView/i.test(ua)) return true;
     return false;
   }
+  function androidTesterUrl() {
+    return "/android/";
+  }
   function androidInstallHomeUrl() {
-    const path = state.lang === "es" ? "/es/" : "/";
-    return "https://pinthawaii.com" + path + "?install=android";
+    return "https://pinthawaii.com/android/";
   }
   function androidChromeIntentUrl() {
     const url = androidInstallHomeUrl();
-    let hostPath = "pinthawaii.com/?install=android";
+    let hostPath = "pinthawaii.com/android/";
     try {
       const parsed = new URL(url);
       hostPath = parsed.host + parsed.pathname + parsed.search;
@@ -1935,21 +1937,7 @@
     if (!wantsAndroidInstallOnLoad()) return;
     if (isIosDevice()) return;
     androidInstallAutoTried = true;
-    if (isStandaloneApp() || installInstalled) return;
-    if (isAndroidInAppBrowser()) {
-      openInstallSheet("android-inapp");
-      return;
-    }
-    const attempt = (installed) => {
-      if (installed) { openInstallSheet("already"); return; }
-      if (deferredInstallPrompt) { tryNativeInstallPrompt(); return; }
-      window.setTimeout(() => {
-        if (isStandaloneApp() || installInstalled) return;
-        if (deferredInstallPrompt) tryNativeInstallPrompt();
-        else showAndroidOrFallbackSheet();
-      }, 2000);
-    };
-    isPwaInstalled().then(attempt).catch(() => attempt(false));
+    window.location.replace(androidTesterUrl());
   }
   const APP_STORE_URL = "#"; // TODO: no store listing yet. Do not use PintLanza app IDs.
   function openAppStore() {
@@ -2098,6 +2086,9 @@
     if (isIosDevice()) {
       return `<a class="install-app-btn" data-install-app href="${esc(APP_STORE_URL)}" target="_blank" rel="noopener" aria-label="${esc(t("installAppStoreAria"))}">${installIconSvg()}<span>${esc(t("installApp"))}</span></a>`;
     }
+    if (isAndroidDevice()) {
+      return `<a class="install-app-btn" data-install-app href="${esc(androidTesterUrl())}" aria-label="${esc(t("installAppAria"))}">${installIconSvg()}<span>${esc(t("installApp"))}</span></a>`;
+    }
     return `<button type="button" class="install-app-btn" data-install-app aria-label="${esc(t("installAndroidAppAria"))}">${installIconSvg()}<span>${esc(t("installAndroidApp"))}</span></button>`;
   }
   function installBannerHtml() {
@@ -2105,6 +2096,11 @@
     if (isIosDevice()) {
       return `<div class="install-banner" data-install-banner>
       <a class="install-banner-cta" data-install-app href="${esc(APP_STORE_URL)}" target="_blank" rel="noopener" aria-label="${esc(t("installAppStoreAria"))}"><img class="install-banner-logo" src="/assets/logo.png" width="40" height="40" alt="" loading="lazy" decoding="async"><span>${esc(t("installBanner"))}</span></a>
+    </div>`;
+    }
+    if (isAndroidDevice()) {
+      return `<div class="install-banner" data-install-banner>
+      <a class="install-banner-cta" data-install-app href="${esc(androidTesterUrl())}" aria-label="${esc(t("installAppAria"))}"><img class="install-banner-logo" src="/assets/logo.png" width="40" height="40" alt="" loading="lazy" decoding="async"><span>${esc(t("installBanner"))}</span></a>
     </div>`;
     }
     return `<div class="install-banner" data-install-banner>
@@ -2228,25 +2224,24 @@
       .catch(() => { showAndroidOrFallbackSheet(); });
   }
   function startAndroidInAppHandoff() {
-    pingAppButtonTap("android_install");
-    openInstallSheet("android-opening");
-    tryOpenAndroidChrome(() => openInstallSheet("android-inapp"));
+    pingAppButtonTap("android_tester");
+    window.location.href = androidTesterUrl();
   }
   function onInstallClick() {
-    if (isStandaloneApp() || installInstalled) {
-      openInstallSheet("already");
-      return;
-    }
     if (isIosDevice()) {
       pingAppButtonTap("ios_app_store");
       openAppStore();
       return;
     }
-    if (isAndroidInAppBrowser()) {
-      startAndroidInAppHandoff();
+    if (isAndroidDevice()) {
+      pingAppButtonTap("android_tester");
+      window.location.href = androidTesterUrl();
       return;
     }
-    if (isAndroidDevice()) pingAppButtonTap("android_install");
+    if (isStandaloneApp() || installInstalled) {
+      openInstallSheet("already");
+      return;
+    }
     const proceed = (installed) => {
       if (installed) {
         openInstallSheet("already");
@@ -3775,6 +3770,8 @@
     const installLine = (!hideInstallChrome() && !installBannerDismissed())
       ? (isIosDevice()
           ? `<p class="install-foot" data-install-foot><a class="install-foot-btn" data-install-app href="${esc(APP_STORE_URL)}" target="_blank" rel="noopener">${esc(t("installApp"))}</a></p>`
+          : isAndroidDevice()
+          ? `<p class="install-foot" data-install-foot><a class="install-foot-btn" data-install-app href="${esc(androidTesterUrl())}">${esc(t("installApp"))}</a></p>`
           : `<p class="install-foot" data-install-foot><button type="button" class="install-foot-btn" data-install-app>${esc(t("installAndroidApp"))}</button></p>`)
       : "";
     return `${installLine}<p class="sources"><a href="#/privacy">${esc(legalText("privacyTitle"))}</a> · <a href="#/disclaimer">${esc(legalText("legalTitle"))}</a> ${IOS_APP ? "" : ` · <a href="#/terms">${esc(legalText("termsTitle"))}</a> · <a href="#/list">${t("listYourBar")}</a>`}</p>
@@ -8759,6 +8756,13 @@
           if (btn.tagName === "A" && btn.getAttribute("href")) return;
           e.preventDefault();
           openAppStore();
+          return;
+        }
+        if (isAndroidDevice()) {
+          pingAppButtonTap("android_tester");
+          if (btn.tagName === "A" && btn.getAttribute("href")) return;
+          e.preventDefault();
+          window.location.href = androidTesterUrl();
           return;
         }
         e.preventDefault();

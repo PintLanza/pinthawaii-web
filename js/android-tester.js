@@ -1,7 +1,8 @@
-/* PintHawaii — /android/ and /es/android/ tester pages (kept live).
-   Main Get-the-app buttons no longer route here; they install via the Chrome PWA prompt.
-   Static-page header/footer CTAs go to /?install=android (or /es/?install=android).
-   The Play Store listing URL is used only as step 3 on the tester pages. */
+/* PintHawaii — /android/ tester page.
+   Android “Get the app (free)” buttons and banners route here.
+   In Facebook, Instagram, Messenger or other in-app browsers, this page
+   hands the user to Chrome so they can join the Play test.
+   The Play Store listing URL is used only as step 3 on this page. */
 (function (root) {
   "use strict";
 
@@ -70,8 +71,8 @@
 
   var STR = {
     en: {
-      installApp: "Add to home screen (free)",
-      installAppAria: "Add PintHawaii to your home screen (it's free)",
+      installApp: "Get the app (free)",
+      installAppAria: "Get the PintHawaii app (it's free)",
       installAndroidOpenChrome: "Open in Chrome",
       installAndroidInAppTitle: "Open in Chrome first",
       installAndroidInAppBody: "This in-app browser usually isn’t signed in to Google, so you may not be able to join the test here. Open this page in Chrome, then follow the three steps.",
@@ -82,8 +83,8 @@
       close: "Close"
     },
     es: {
-      installApp: "Añadir a pantalla de inicio (gratis)",
-      installAppAria: "Añadir PintHawaii a la pantalla de inicio (gratis)",
+      installApp: "Descargar app (gratis)",
+      installAppAria: "Consigue la app PintHawaii (es gratis)",
       installAndroidOpenChrome: "Abrir en Chrome",
       installAndroidInAppTitle: "Ábrelo primero en Chrome",
       installAndroidInAppBody: "Este navegador interno normalmente no tiene sesión de Google, así que puede que no puedas unirte a la prueba aquí. Abre esta página en Chrome y sigue los tres pasos.",
@@ -146,10 +147,10 @@
     return table[key] || (STR.en[key] || key);
   }
   function pagePath(lang) {
-    return pageLang(lang) === "es" ? "/es/android/" : "/android/";
+    return "/android/";
   }
   function homeInstallPath(lang) {
-    return pageLang(lang) === "es" ? "/es/?install=android" : "/?install=android";
+    return "/android/";
   }
   function isAndroidPage() {
     try {
@@ -307,7 +308,7 @@
     a.href = homeInstallPath(loc);
     a.setAttribute("aria-label", str("installAppAria", loc));
     a.innerHTML = phoneIconSvg() + "<span>" + esc(str("installApp", loc)) + "</span>";
-    a.addEventListener("click", function () { pingButtonTap("android_install", loc); });
+    a.addEventListener("click", function () { pingButtonTap("android_tester", loc); });
     actions.insertBefore(a, actions.firstChild);
   }
   function mountFooterLink(lang) {
@@ -321,7 +322,7 @@
     a.setAttribute("data-install-app", "");
     a.href = homeInstallPath(loc);
     a.textContent = str("installApp", loc);
-    a.addEventListener("click", function () { pingButtonTap("android_install", loc); });
+    a.addEventListener("click", function () { pingButtonTap("android_tester", loc); });
     if (foot.firstChild) {
       foot.insertBefore(doc.createTextNode(" · "), foot.firstChild);
       foot.insertBefore(a, foot.firstChild);

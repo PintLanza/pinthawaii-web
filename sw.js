@@ -2,7 +2,7 @@
    Never touches /api/ (shared votes, prices, contact form must always hit the network)
    and only handles GET. Cross-origin requests (OpenStreetMap tiles) go straight to the network.
    Precache is per-file: one missing URL must not fail the whole install. */
-const CACHE = "pinthawaii-v8-live";
+const CACHE = "pinthawaii-v9-live";
 const SHELL = [
   "/",
   "/index.html",
@@ -18,13 +18,12 @@ const SHELL = [
   "/css/fonts/fraunces-latin.woff2",
   "/js/installed.js?v=960",
   "/js/app-ios.js?v=960",
-  "/js/android-tester.js?v=977",
+  "/js/android-tester.js?v=980",
   "/android/",
-  "/es/android/",
   "/js/i18n.js?v=977",
   "/js/store.js?v=968",
   "/js/legal.js?v=978",
-  "/js/app.js?v=977",
+  "/js/app.js?v=980",
   "/js/nightout.js?v=960",
   "/js/journey951.js?v=971",
   "/css/journey951.css?v=960",

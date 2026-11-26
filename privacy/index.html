@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="google-site-verification" content="Nb9aGCKpOMYiYCCs9Ds1igfeX31MoawGG5bQmYSbq2A" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b3d4a">
+  <title>Privacy policy | PintHawaii</title>
+  <meta name="description" content="How PintHawaii stores votes, prices, events and form messages. GDPR information.">
+  <link rel="canonical" href="https://pinthawaii.com/privacy/">
+  <link rel="alternate" hreflang="en" href="https://pinthawaii.com/privacy/">
+  <link rel="alternate" hreflang="es" href="https://pinthawaii.com/es/privacidad/">
+  <link rel="alternate" hreflang="x-default" href="https://pinthawaii.com/privacy/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PintHawaii">
+  <meta property="og:title" content="Privacy policy | PintHawaii">
+  <meta property="og:description" content="How PintHawaii stores votes, prices, events and form messages. GDPR information.">
+  <meta property="og:url" content="https://pinthawaii.com/privacy/">
+  <meta property="og:locale" content="en_GB">
+  <link rel="icon" href="/assets/icon-192.png?v=88" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png?v=88">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/css/fonts.css?v=35">
+  <link rel="stylesheet" href="/css/styles.css?v=960">
+  <script src="/js/app-ios.js?v=960"></script>
+  <script src="/js/android-tester.js?v=960"></script>
+</head>
+<body class="seo">
+  <div id="app">
+    <div class="example-banner"><span>Beta app · Reported prices come from users and bars' public menus · Bar verified prices come from the bar itself</span></div>
+    <header class="app-header">
+      <a class="brand" href="/">
+        <img src="/assets/logo.png?v=88" alt="" width="32" height="32">
+        <span class="brand-text"><span class="brand-name">PintHawaii</span><span class="brand-sub">Hawaii drinks prices</span></span>
+      </a>
+      <nav class="header-actions" aria-label="Language"><a class="lang-link on" href="/privacy/" hreflang="en" lang="en">EN</a><a class="lang-link" href="/es/privacidad/" hreflang="es" lang="es">ES</a></nav>
+    </header>
+    <main class="screen-body legal-page">
+      <h1>Privacy policy</h1>
+      <h2>Who is responsible</h2>
+      <p>The controller is Liam Laffey, Ireland. To exercise your rights or ask a question, use the site’s <a href="https://pinthawaii.com/#/feedback">feedback form</a>. We do not publish a phone number or personal email address.</p>
+      <p>This policy covers the website at pinthawaii.com and the official PintHawaii iPhone and Android apps (bundle/package id <code>com.pinthawaii.app</code>).</p>
+      <h2>The iPhone and Android apps</h2>
+      <p>The visitor apps do not use tracking, advertising or analytics SDKs. The apps don't need an account. Anyone can suggest a price anonymously. <span class="ios-hide">On Android, bar owners can open the website's owner login from My business, and the iPhone app doesn't include it.</span></p>
+      <p>Favourites, pub crawls, reminder and language settings, and a cached copy of the price list stay <strong>on your phone</strong>. They are not sent to us.</p>
+      <p>Location is optional. If you allow it, it is used live on the device only, to sort the Near me list and a pub crawl by walking distance. It is never stored on the phone and never sent to us. If you refuse, you can pick a town instead.</p>
+      <p>Happy hour reminders and price-change alerts are <strong>local notifications</strong> scheduled on your phone. They are not push messages from a PintHawaii server.</p>
+      <p>The apps download the public price list, community totals and events from pinthawaii.com so everyone sees the same prices. Opening “Open in Maps” or a page on pinthawaii.com uses your phone’s Maps or browser; we do not receive your location from that.</p>
+      <p>What the apps send: when you tap a vote, an atmosphere tag, the wheelchair question or “I’m interested” on an event, the app sends that tap to our EU server with a random device ID. The app makes this ID itself on your phone; it is not your name, phone number or advertising ID. The server stores it only as a one-way hash, and uses it so each phone gets one vote per bar per day and can see its own votes. The app also sends the same random ID when it refreshes the shared counts and events, so it can show which ones are yours.</p>
+      <p>The app also sends an anonymous install count once, described under “Install counts” below. It has no device ID.</p>
+      <p>There are no ads and no tracking, and we do not sell or share this data. Your GPS location stays on your phone.</p>
+      <p>Price corrections, “list your business”, feedback and payments are <strong>website</strong> features. When you tap “Add a price” or “Update a price” in an app, it opens the website's anonymous price form in an in-app browser, and that form is covered by the website sections of this policy.</p>
+      <h2>What we store on your device (website)</h2>
+      <p>On the website, PintHawaii keeps a random device id, your language, prices you add, your votes, the atmosphere tags you tap, pending happy-hour edits, loyalty stamps and listing drafts in localStorage on this phone or browser. We also keep two small local flags so we can hide the install banner for a while and count the first opening of the installed app once. We do not use advertising or tracking cookies, and we do not sell data. Fonts are hosted on this site, so your browser does not request fonts from Google.</p>
+      <h2>What we store on our EU server</h2>
+      <p>Shared votes, atmosphere tags, price updates, “still right?” confirmations and event interest taps are sent to our host, Hetzner Online GmbH, in Germany (EU), so everyone sees the same counts and live prices. For those shared counts the server stores only a one-way (HMAC) hash of the device id, never your name, email or location. Contact us messages are stored as described below. This includes the taps sent by the iPhone and Android apps. We also keep anonymous daily totals of app installs, as described below; those totals have no device id attached.</p>
+      <h2>Votes</h2>
+      <p>We store the hashed device id, the bar, whether the vote was up or down, and the date. There is one vote per bar per device per day. Votes are kept for a rolling 30 days and then deleted. “This week” is the last 7 days; the longer total is the last 30 days. To stop fake votes, the server also signs each random device ID and keeps a list of the hashed IDs it has seen, deleted 30 days after their last use. The website keeps that signature next to the device ID on your device. Each internet connection can cast up to 5 votes an hour. If one bar suddenly gets lots of thumbs-up, the extra votes wait for a quick manual check before they count. A bar owner’s own votes on their bar are not counted for 24 hours after their claim is approved.</p>
+      <h2>Atmosphere tags</h2>
+      <p>We store the hashed device id, the bar and the tag. A tag stays until you turn it off. We do not currently auto-delete old tags.</p>
+      <h2>Price updates and confirmations</h2>
+      <p>We store the hashed device id, the bar, the drink, the size, the new price or a confirmation that the listed price is still right, and the date. Small updates go live for everyone straight away. If a new price swings too far from the current one (more than the smaller of 30% of the current price or €1.50), it is held pending until the operator approves or rejects it. Pending swings are not shown to the public. A one-way hash of the approval token is stored until the swing is decided. We do not automatically delete live price reports or confirmations while they remain the current figure.</p>
+      <h2 id="journey">My Hawaii Journey (game, leagues and quests)</h2>
+      <p>My Hawaii Journey is optional. If you play, we keep the following, only to run the game, its leaderboards and leagues:</p>
+      <ul>
+        <li><strong>Device ID:</strong> a random ID made on your phone. The server stores only a one-way (HMAC) hash of it, plus the hash of a secret game token that proves the data belongs to this phone (needed to delete it).</li>
+        <li><strong>Nickname:</strong> the name you choose. It is shown publicly on leaderboards. It expires 30 days after you create it.</li>
+        <li><strong>21+ confirmation:</strong> a yes/no flag and the time you ticked “I’m 21 or over”. No date of birth.</li>
+        <li><strong>Recovery code:</strong> we store only a one-way hash of it, so we can’t read your code. It moves your game data to a new phone.</li>
+        <li><strong>Character and items:</strong> your avatar choices, items you got with points, a badge you show and badge pins.</li>
+        <li><strong>Points and history:</strong> points from your price actions, quest claims, penalties, “Been here” ticks, private leagues you joined or created, and whether you are one of the first 50 Founder members.</li>
+      </ul>
+      <p>Points are free. There is no purchase, no cash-out and no prizes. The game does not store IP addresses. Only your nickname, character, badge and points appear publicly; nothing else about you is shown.</p>
+      <p><strong>How long:</strong> nicknames last 30 days (or are kept for good if you unlock a Lifetime account). Game data with no activity for 12 months is deleted automatically.</p>
+      <p><strong>Delete it yourself:</strong> in My Hawaii Journey &gt; Profile, tap “Delete my data” and confirm. This deletes your nickname, device link, league entries, points, items, quest and badge history and recovery-code hash from our server, and clears the game data on your phone. Prices you added stay on the site as anonymous data, no longer linked to your device. A Founder member spot that was used is not given back.</p>
+      <p><strong>Invite a bar:</strong> if you share your “Invite a bar” link, we store your player invite code with that bar’s claim. You get the points only if we approve the claim (one reward per bar, none for a claim sent from your own phone); the reward is reversed if the claim is later revoked or found to be fraud. We keep the code with the claim only if the claim is sent within 7 days of opening your link.</p>
+      <p><strong>Invite a friend:</strong> if a friend opens your “Invite a friend” link, their phone keeps your player invite code for up to 7 days. When they save a nickname (with the 21+ tick) on a new phone, we store a link between your two random device IDs and the result. You get the points only after their first real price action (an add, update or confirm that is not declined; at most 10 rewards in 30 days); the reward is reversed if that price is later declined, and cancelled if either player is banned. No names, emails or contacts are collected, and Delete my data unlinks it from your phone.</p>
+      <p><strong>Lifetime account:</strong> a free Shop item bought with points (no real money). If you unlock it, your nickname is kept with no 30-day reset and a “Lifetime” marker shows next to it on leaderboards, until you delete your data or the account is banned.</p>
+      <p><strong>Fair play, bans and moderation:</strong> a price you added counts as incorrect if it is declined by people on other phones or by an admin. 1st and 2nd: a warning and -10 points; 3rd: points reset to 0; 4th: a final warning; 5th: an automatic permanent ban. Admins can also rename or reset a nickname, reset points, ban a player for 1, 7 or 30 days or permanently (with an optional reason), unban, void an unfair decline and grant or remove a Lifetime account or Founder spot. A banned phone can still browse the site but cannot add prices, vote or use My Hawaii Journey, and is removed from leaderboards; a ban also cancels pending invite rewards, removes a Lifetime account and, for automatic bans, the Founder badge (that spot goes back to the pool). Every admin action, including automatic bans, is kept in an audit log (action, the device hash it applies to, reason and time; no IP addresses). To stop people getting around the rules, the record of declined prices and of a ban is kept even if you tap “Delete my data”; it is deleted after 12 months without activity unless a ban is still in force.</p>
+      <h2>Events</h2>
+      <p>When you submit an event we store a hashed device id, the title, bar, date, start and end times if given, a short description, an optional category and an optional public source URL. Submissions stay pending until they are approved or rejected. Only approved upcoming events appear in the public list. After an event’s date it drops off that public list; we do not currently auto-delete past or rejected rows from the database. Event submissions do not ask for your name or email.</p>
+      <h2>“I’m interested” on events</h2>
+      <p>A tap on an approved event is stored as a hashed device id plus the event id, once per device. Only the public count is shown (for example, “12 interested”). No name or email is collected for this.</p>
+      <h2>Install counts</h2>
+      <p>If you install the app, or (on the website) open the “Get the app” instructions or open the installed web app, we add one to an anonymous daily counter on our EU server, by type (Android, iPhone, or standalone/web install). We do not store your IP address, a device id, or a cookie for this counter, and we cannot tell who installed it. A flag stays on your device only so the count is recorded once per install.</p>
+      <p>When you tap “Get the app (free)” on the website, we also add one to an anonymous daily counter of button taps (App Store or Android tester, and whether the page was in English or Spanish). A flag stays on your device so we count at most one tap per button per day. To stop abuse, the server may also rate-limit with a random token kept on your device (stored only as a one-way hash, and only for a short window) or a global cap. We do not store your IP address for this.</p>
+      <p>The iPhone and Android store apps can also send a first-open and a daily-active ping to our EU server, with an anonymous random install id the app creates on your phone, the platform (iOS or Android), the app version, and a source label. The server stores that id only as a one-way hash, and uses it to count first opens and unique active installs per day. It is never tied to your name, an account, an advertising id, or a location. We never call these figures official downloads.</p>
+      <p>The iPhone and Android apps send <code>{&quot;kind&quot;:&quot;iphone&quot;}</code> or <code>{&quot;kind&quot;:&quot;android&quot;}</code> once to https://pinthawaii.com/api/install.php. Nothing else is included.</p>
+      <h2>Forms that are emailed, not saved in the app database</h2>
+      <p>Feedback (a message, optional category, the page you were on and the language; no name or email is required) and “I’m interested” notes on listing plans (bar name, your name, an email and/or phone number, optional message and the plan — this is not a payment) are sent by email to the operator from our server. They are not written into the app’s database. The operator keeps those emails only as long as needed to deal with the request (we aim for up to 12 months, unless a paid listing goes ahead, in which case billing records are kept as required by law).</p>
+      <h2>Outreach emails to businesses</h2>
+      <p>Outreach emails we send to businesses contain a tracking image that records only that the email was opened, and when, against a per-email token. No IP address, device data or cookies are stored.</p>
+      <h2>Contact us</h2>
+      <p>When you send a Contact us message we store the message, the topic you chose, the page you were on, the language, and the bar name if you sent it from a bar page. Your name and email are stored only if you type them, and only so the operator can reply; we do not send you an automatic email. The operator replies himself if you left an email. We also email a copy of the message to the operator. Messages are deleted automatically after 90 days. We rate-limit this form per device using a short-lived one-way hash of the device id (kept for at most one hour). We do not store your IP address for this form.</p>
+      <div class="ios-hide"><h2>List your business</h2>
+      <p>When you send a “List your business” request we store it as pending until it is approved or rejected, and we also email the operator. If it is approved, the public bar details (name, address, type, happy hour and the prices you submitted, marked as set by the bar) appear on the site and in the app. Your contact name, email and phone stay private: they are used only for that listing, and for offers only if you opted in. You can unsubscribe from offers by replying to an email from us. We do not publish those contact details. Paid features are not turned on automatically.</p></div>
+      <div class="ios-hide"><h2>Paid listings for bar owners</h2>
+      <p>Paid All-in plans are not currently available on PintHawaii; there is no checkout yet. The following describes what we would collect if and when a paid plan is offered. Bar owners may optionally take the paid All-in plan on the website through Stripe Checkout (not in the iPhone or Android apps). It has a 7-day free trial, then costs €2.99 a month. You can cancel anytime, and we&#x27;ll give 30 days&#x27; notice by email before any price change. Each payment covers exactly one bar. We ask for an owner or manager name and an email before checkout and do not publish them; we use them to run the plan, send the owner-page link, and contact the owner about the subscription. PintHawaii never sees or stores card numbers, CVCs or other full payment-card details, which are collected and processed by Stripe Payments Europe Limited (see https://stripe.com/privacy). On our EU server we store the owner name and email, the Stripe customer id and subscription id, the checkout session id, the plan name, its status, the bar the payment is for, and a short log of Stripe events needed to keep the plan in sync. We keep these records while the plan is active and afterwards as needed for the account and for tax and accounting law. You can ask us to delete what we can via the feedback form, though some billing records may have to be kept where the law requires it.</p></div>
+      <h2>In-app purchases in the store apps</h2>
+      <p>The iPhone and Android store apps take payments for All-in and featured events through Apple or Google in-app purchase, not through Stripe. We receive a transaction id or purchase token, the product and its status, and never card details. The legal basis is the contract. We keep these records while the plan is active and afterwards for the tax retention period. Apple issues App Store refunds; if we decline a purchase made on iOS we will help you request a refund from Apple (https://reportaproblem.apple.com/). On Google Play we can request a refund of a declined purchase.</p>
+      <div class="ios-hide"><h2>Owner login</h2>
+      <p>If you claim a bar or take a paid plan, we store your owner email, a one-way hash of your password (we never store the password itself) and the link to your business, so you can log in and manage the listing from any phone. We also store a short-lived login session cookie (HttpOnly) and, if you ask to reset a password, a one-use reset token for one hour. Login rate-limit records use a salted hash, not your IP address, and are kept only for a short time (up to 24 hours). We use this to perform the contract of providing the owner dashboard. We keep the account until you delete it (“Delete my account” in the dashboard) or we have to keep a record for legal reasons. Deleting the login does not remove the public bar listing or its prices. You can download a copy of your account data from the dashboard. Visitors do not have accounts, and the visitor apps do not include this login.</p></div>
+      <h2>Rate limiting</h2>
+      <p>To stop abuse, the server keeps a one-way hash of your IP address for at most one hour, then deletes it. We do not put IP addresses in notification emails. The install counter is rate-limited with a global bucket only, not a hashed IP. Votes use their own hashed-IP counter (at most 5 votes per connection per hour), which is also deleted after one hour at most.</p>
+      <h2>Server logs</h2>
+      <p>Our host, Hetzner Online GmbH (Germany, EU), may keep standard web-server access logs (IP address, time, page requested and browser) for security and operations. This can include visits to the website, requests from the apps (for example the public price list or the install count), and requests to the outreach email open-tracking image. We do not run our own analytics or advertising, and we do not control the host’s exact log retention period.</p>
+      <h2>Why we process this (legal basis)</h2>
+      <p>Running the free price guide and keeping it reasonably accurate (legitimate interest); answering a form you sent us (your request, and consent where you tick a privacy box); a contract if you take a paid listing plan or create an owner login; and legal obligations such as accounting if a paid plan is invoiced. The anonymous install count is part of running and understanding the service (legitimate interest).</p>
+      <h2>Who sees it and where it is hosted</h2>
+      <p>Data is hosted in the EU by Hetzner Online GmbH, which also sends the notification emails from our server. <span class="ios-hide">Payments for optional bar listing plans are processed by Stripe Payments Europe Limited. PintHawaii never sees card numbers. Stripe’s use of payment details is described in Stripe’s privacy policy at https://stripe.com/privacy. We do not sell this data, and we do not transfer the app’s database ourselves outside the EU/EEA.</span></p>
+      <h2>Your rights</h2>
+      <p>You can ask for access, correction, deletion, restriction, objection or portability, and you can withdraw consent at any time, using the site’s <a href="https://pinthawaii.com/#/feedback">feedback form</a>. You can complain to the Irish Data Protection Commission (dataprotection.ie) or to Spain’s AEPD (aepd.es).</p>
+      <p>To remove favourites, pub crawls and reminder settings stored only in the visitor apps, delete the app or clear the app’s data on your phone. Because the install count is anonymous, we cannot delete “your” increment from the daily total.</p>
+      <h2>Age</h2>
+      <p>The service is for adults aged 21 or over.</p>
+      <h2 id="cookies">Cookies</h2>
+      <p>PintHawaii uses no advertising or tracking cookies. We only store small settings on your device that the app or site needs in order to work (language, saved preferences, your votes and a service-worker cache of the site files on the website; favourites, crawls and reminder settings in the visitor apps), so no cookie banner is required. If that ever changes, we will ask first.</p>
+      <h2>Maps and place names</h2>
+      <p>Resort and hotel names and locations in the “Where I’m staying” picker come from OpenStreetMap. © OpenStreetMap contributors (ODbL). See <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">openstreetmap.org/copyright</a>.</p>
+    </main>
+  </div>
+</body>
+</html>

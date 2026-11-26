@@ -1,0 +1,15 @@
+html[lang="es"] .owner-shell-en, html:not([lang="es"]) .owner-shell-es { display:none; }
+.owner-vote-card-body{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.owner-vote-card{margin-top:10px}
+.owner-vote-card-lang{display:inline-flex;border:1px solid #0b3d4a33;border-radius:999px;padding:3px;gap:2px}
+.owner-vote-card-lang button{border:0;background:transparent;color:#0b3d4a;font:inherit;font-weight:700;padding:6px 14px;border-radius:999px;cursor:pointer}
+.owner-vote-card-lang button.on{background:#e8a317;color:#0b3d4a}
+.owner-vote-card-preview{max-width:100%;width:310px;height:auto;border-radius:8px;box-shadow:0 2px 12px #0002}
+.owner-vote-card-actions{display:flex;flex-wrap:wrap;gap:8px}
+.owner-vote-card-actions[hidden],.owner-vote-card-preview[hidden]{display:none}
+.owner-admin-preview-banner{background:#fff1c7;border:2px solid #e8a317;padding:16px;margin-bottom:16px}
+.owner-admin-preview-banner strong{font-size:1.2rem}
+.owner-admin-preview-banner p{margin:8px 0 0}
+html[data-owner-preview] .owner-install-banner{display:none}
+html[data-owner-preview] button:disabled{opacity:.55;cursor:not-allowed}
+html[data-owner-preview] a[aria-disabled]{cursor:not-allowed}

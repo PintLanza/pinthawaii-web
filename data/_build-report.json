@@ -1,0 +1,38 @@
+{
+  "oahu_rows": 1824,
+  "bars": 674,
+  "cafes": 1150,
+  "towns": 116,
+  "waikiki_bars": 125,
+  "waikiki_cafes": 130,
+  "hours_parsed": 132,
+  "hours_skipped_unparsed": 62,
+  "venues_with_any_price": 247,
+  "price_report": {
+    "menus_seen": 9,
+    "menus_with_items": 1,
+    "attached_venues": 0,
+    "attached_prices": 0,
+    "skipped": [
+      "charthousewaikiki.com__happy-hour-waikiki-menu__51a4d4f2: no unique venue match for host charthousewaikiki.com (matches=0)",
+      "charthousewaikiki.com__beverages__d65492e9: no structured items extracted yet",
+      "luluswaikiki.com__menus__5fbaff38: no structured items extracted yet",
+      "hulas.com__menu__2ac75118: no structured items extracted yet",
+      "goofy-honolulu.com__happyhour-waikikibeach__7d81ad2f: no structured items extracted yet",
+      "heavenly-waikiki.com__happyhour__f388fb3e: no structured items extracted yet",
+      "shorefyre.com__happy-hour__dfcd79c3: no structured items extracted yet",
+      "hannodaidokoro.com__honolulu-han-no-daidokoro-food-menu__0aaa9436: no structured items extracted yet",
+      "tikis.com__menus_happyhour__97d33837: no structured items extracted yet"
+    ]
+  },
+  "maui_venues_included": 0,
+  "csv_price_report": {
+    "attached_price_venues": 89,
+    "attached_price_rows": 568,
+    "attached_hh_venues": 59,
+    "bar_records_updated": 195,
+    "cafe_records_updated": 52,
+    "unmatched": [],
+    "ambiguous": []
+  }
+}

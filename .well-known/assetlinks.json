@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pintlanza.app",
+      "sha256_cert_fingerprints": [
+        "22:FE:70:48:E0:C3:6D:9E:F6:8E:D7:41:8B:11:C4:48:22:49:A5:A9:A3:08:06:85:90:5F:F8:8B:7A:91:11:B9"
+      ]
+    }
+  }
+]

@@ -1,0 +1,1840 @@
+{
+ "version": 3,
+ "parts": {
+  "body": [
+   {
+    "id": "male",
+    "free": 1
+   },
+   {
+    "id": "female",
+    "free": 1
+   }
+  ],
+  "skin": [
+   {
+    "id": "s1",
+    "free": 1
+   },
+   {
+    "id": "s2",
+    "free": 1
+   },
+   {
+    "id": "s3",
+    "free": 1
+   },
+   {
+    "id": "s4",
+    "free": 1
+   },
+   {
+    "id": "s5",
+    "free": 1
+   },
+   {
+    "id": "s6",
+    "free": 1
+   },
+   {
+    "id": "s7",
+    "free": 1
+   }
+  ],
+  "hair": [
+   {
+    "id": "short",
+    "free": 1
+   },
+   {
+    "id": "long",
+    "free": 1
+   },
+   {
+    "id": "bald",
+    "free": 1
+   },
+   {
+    "id": "ponytail",
+    "free": 1
+   },
+   {
+    "id": "curly",
+    "free": 1
+   },
+   {
+    "id": "bun",
+    "free": 1
+   },
+   {
+    "id": "afro",
+    "cost": 60,
+    "r": "r"
+   },
+   {
+    "id": "mullet",
+    "cost": 60,
+    "r": "r"
+   },
+   {
+    "id": "beard",
+    "cost": 80,
+    "r": "r"
+   },
+   {
+    "id": "mohawk",
+    "cost": 120,
+    "r": "r"
+   },
+   {
+    "id": "buzz",
+    "cost": 30,
+    "new": 1,
+    "r": "c"
+   },
+   {
+    "id": "quiff",
+    "cost": 90,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "spiky",
+    "cost": 70,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "pigtails",
+    "cost": 60,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "braids",
+    "cost": 120,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "dreads",
+    "cost": 150,
+    "new": 1,
+    "r": "e"
+   },
+   {
+    "id": "bob",
+    "cost": 50,
+    "new": 1,
+    "r": "c"
+   },
+   {
+    "id": "beachwaves",
+    "cost": 100,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "spacebuns",
+    "cost": 80,
+    "new": 1,
+    "r": "r"
+   }
+  ],
+  "hat": [
+   {
+    "id": "none",
+    "free": 1
+   },
+   {
+    "id": "cap",
+    "cost": 25,
+    "r": "c"
+   },
+   {
+    "id": "bucket",
+    "cost": 30,
+    "r": "c"
+   },
+   {
+    "id": "straw",
+    "cost": 50,
+    "r": "c"
+   },
+   {
+    "id": "sunhat",
+    "cost": 60,
+    "r": "r"
+   },
+   {
+    "id": "chef",
+    "cost": 100,
+    "r": "r"
+   },
+   {
+    "id": "pirate",
+    "cost": 150,
+    "r": "e"
+   },
+   {
+    "id": "crown",
+    "cost": 400,
+    "r": "l"
+   },
+   {
+    "id": "beanie",
+    "cost": 35,
+    "r": "c"
+   },
+   {
+    "id": "visor",
+    "cost": 40,
+    "r": "c"
+   },
+   {
+    "id": "bandana",
+    "cost": 45,
+    "r": "c"
+   },
+   {
+    "id": "party",
+    "cost": 70,
+    "r": "r"
+   },
+   {
+    "id": "cowboy",
+    "cost": 90,
+    "r": "r"
+   },
+   {
+    "id": "flowercrown",
+    "cost": 110,
+    "r": "r"
+   },
+   {
+    "id": "sombrero",
+    "cost": 120,
+    "r": "r"
+   },
+   {
+    "id": "timanfaya",
+    "cost": 140,
+    "r": "r"
+   },
+   {
+    "id": "captain",
+    "cost": 160,
+    "r": "e"
+   },
+   {
+    "id": "viking",
+    "cost": 200,
+    "r": "e"
+   },
+   {
+    "id": "shark",
+    "cost": 180,
+    "new": 1,
+    "r": "e"
+   }
+  ],
+  "glasses": [
+   {
+    "id": "none",
+    "free": 1
+   },
+   {
+    "id": "shades",
+    "cost": 20,
+    "r": "c"
+   },
+   {
+    "id": "round",
+    "cost": 25,
+    "r": "c"
+   },
+   {
+    "id": "aviator",
+    "cost": 40,
+    "r": "c"
+   },
+   {
+    "id": "heart",
+    "cost": 60,
+    "r": "r"
+   },
+   {
+    "id": "star",
+    "cost": 80,
+    "r": "r"
+   },
+   {
+    "id": "neon",
+    "cost": 50,
+    "r": "c"
+   },
+   {
+    "id": "mirror",
+    "cost": 70,
+    "r": "r"
+   },
+   {
+    "id": "snorkel",
+    "cost": 90,
+    "r": "r"
+   },
+   {
+    "id": "pixel",
+    "cost": 90,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "cinema",
+    "cost": 45,
+    "new": 1,
+    "r": "c"
+   },
+   {
+    "id": "cyber",
+    "cost": 220,
+    "new": 1,
+    "r": "e"
+   },
+   {
+    "id": "flame",
+    "cost": 130,
+    "new": 1,
+    "r": "r"
+   }
+  ],
+  "shirt": [
+   {
+    "id": "white",
+    "free": 1
+   },
+   {
+    "id": "teeteal",
+    "cost": 20,
+    "r": "c"
+   },
+   {
+    "id": "teeorange",
+    "cost": 20,
+    "r": "c"
+   },
+   {
+    "id": "vest",
+    "cost": 20,
+    "r": "c"
+   },
+   {
+    "id": "stripes",
+    "cost": 60,
+    "r": "r"
+   },
+   {
+    "id": "lanza",
+    "cost": 80,
+    "r": "r"
+   },
+   {
+    "id": "hawaiian",
+    "cost": 100,
+    "r": "r"
+   },
+   {
+    "id": "resident",
+    "cost": 120,
+    "r": "r"
+   },
+   {
+    "id": "founder",
+    "founder": 1,
+    "r": "l"
+   },
+   {
+    "id": "polo",
+    "cost": 50,
+    "r": "c"
+   },
+   {
+    "id": "neontee",
+    "cost": 40,
+    "r": "c"
+   },
+   {
+    "id": "camo",
+    "cost": 60,
+    "r": "r"
+   },
+   {
+    "id": "surf",
+    "cost": 70,
+    "r": "r"
+   },
+   {
+    "id": "tiedye",
+    "cost": 80,
+    "r": "r"
+   },
+   {
+    "id": "volcano",
+    "cost": 90,
+    "r": "r"
+   },
+   {
+    "id": "football",
+    "cost": 100,
+    "r": "r"
+   },
+   {
+    "id": "lovelz",
+    "cost": 110,
+    "r": "r"
+   },
+   {
+    "id": "lava",
+    "cost": 150,
+    "new": 1,
+    "r": "e"
+   },
+   {
+    "id": "flames",
+    "cost": 120,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "galaxy",
+    "cost": 180,
+    "new": 1,
+    "r": "e"
+   },
+   {
+    "id": "zigzag",
+    "cost": 70,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "confetti",
+    "cost": 90,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "sequins",
+    "cost": 450,
+    "new": 1,
+    "r": "l"
+   },
+   {
+    "id": "gecko",
+    "cost": 60,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "palms",
+    "cost": 75,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "tropical",
+    "cost": 85,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "sunsettee",
+    "cost": 65,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "cactus",
+    "cost": 45,
+    "new": 1,
+    "r": "c"
+   },
+   {
+    "id": "bolt",
+    "cost": 55,
+    "new": 1,
+    "r": "c"
+   },
+   {
+    "id": "camelt",
+    "cost": 50,
+    "new": 1,
+    "r": "c"
+   }
+  ],
+  "shorts": [
+   {
+    "id": "black",
+    "free": 1
+   },
+   {
+    "id": "blue",
+    "cost": 20,
+    "r": "c"
+   },
+   {
+    "id": "khaki",
+    "cost": 20,
+    "r": "c"
+   },
+   {
+    "id": "stripes",
+    "cost": 40,
+    "r": "c"
+   },
+   {
+    "id": "floral",
+    "cost": 60,
+    "r": "r"
+   },
+   {
+    "id": "red",
+    "cost": 25,
+    "r": "c"
+   },
+   {
+    "id": "pink",
+    "cost": 25,
+    "r": "c"
+   },
+   {
+    "id": "denim",
+    "cost": 35,
+    "r": "c"
+   },
+   {
+    "id": "camo",
+    "cost": 45,
+    "r": "c"
+   },
+   {
+    "id": "tropical",
+    "cost": 70,
+    "r": "r"
+   },
+   {
+    "id": "lava",
+    "cost": 110,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "waves",
+    "cost": 60,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "galaxy",
+    "cost": 140,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "sequins",
+    "cost": 350,
+    "new": 1,
+    "r": "l"
+   },
+   {
+    "id": "lobster",
+    "cost": 55,
+    "new": 1,
+    "r": "c"
+   },
+   {
+    "id": "hawaiian",
+    "cost": 70,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "flames",
+    "cost": 90,
+    "new": 1,
+    "r": "r"
+   }
+  ],
+  "shoes": [
+   {
+    "id": "none",
+    "free": 1
+   },
+   {
+    "id": "flipflops",
+    "cost": 15,
+    "r": "c"
+   },
+   {
+    "id": "trainers",
+    "cost": 30,
+    "r": "c"
+   },
+   {
+    "id": "sandals",
+    "cost": 30,
+    "r": "c"
+   },
+   {
+    "id": "boots",
+    "cost": 50,
+    "r": "c"
+   },
+   {
+    "id": "hightops",
+    "cost": 60,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "flippers",
+    "cost": 70,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "clogs",
+    "cost": 40,
+    "new": 1,
+    "r": "c"
+   },
+   {
+    "id": "goldkicks",
+    "cost": 500,
+    "new": 1,
+    "r": "l"
+   },
+   {
+    "id": "lavaboots",
+    "cost": 450,
+    "new": 1,
+    "r": "l"
+   }
+  ],
+  "acc": [
+   {
+    "id": "none",
+    "free": 1
+   },
+   {
+    "id": "sunscreen",
+    "cost": 40,
+    "r": "c"
+   },
+   {
+    "id": "camera",
+    "cost": 60,
+    "r": "r"
+   },
+   {
+    "id": "float",
+    "cost": 80,
+    "r": "r"
+   },
+   {
+    "id": "medal",
+    "cost": 120,
+    "r": "r"
+   },
+   {
+    "id": "surfboard",
+    "cost": 150,
+    "r": "e"
+   },
+   {
+    "id": "map",
+    "cost": 35,
+    "r": "c"
+   },
+   {
+    "id": "bucket",
+    "cost": 45,
+    "r": "c"
+   },
+   {
+    "id": "towel",
+    "cost": 50,
+    "r": "c"
+   },
+   {
+    "id": "frisbee",
+    "cost": 55,
+    "r": "c"
+   },
+   {
+    "id": "umbrella",
+    "cost": 130,
+    "r": "r"
+   },
+   {
+    "id": "timple",
+    "cost": 160,
+    "r": "e"
+   },
+   {
+    "id": "kite",
+    "cost": 65,
+    "new": 1,
+    "r": "r"
+   }
+  ],
+  "bg": [
+   {
+    "id": "sand",
+    "free": 1
+   },
+   {
+    "id": "sky",
+    "free": 1
+   },
+   {
+    "id": "beach",
+    "cost": 80,
+    "r": "r"
+   },
+   {
+    "id": "sunset",
+    "cost": 60,
+    "r": "r"
+   },
+   {
+    "id": "volcano",
+    "cost": 100,
+    "r": "r"
+   },
+   {
+    "id": "palms",
+    "cost": 70,
+    "r": "r"
+   },
+   {
+    "id": "harbour",
+    "cost": 80,
+    "r": "r"
+   },
+   {
+    "id": "famara",
+    "cost": 90,
+    "r": "r"
+   },
+   {
+    "id": "nightsky",
+    "cost": 110,
+    "r": "r"
+   },
+   {
+    "id": "timanfayabg",
+    "cost": 120,
+    "r": "r"
+   },
+   {
+    "id": "jameos",
+    "cost": 130,
+    "r": "r"
+   },
+   {
+    "id": "neonparty",
+    "cost": 500,
+    "new": 1,
+    "r": "l"
+   }
+  ],
+  "outfit": [
+   {
+    "id": "none",
+    "free": 1
+   },
+   {
+    "id": "banana",
+    "cost": 250,
+    "r": "e"
+   },
+   {
+    "id": "speedo",
+    "cost": 250,
+    "r": "e"
+   },
+   {
+    "id": "lobster",
+    "cost": 300,
+    "r": "l"
+   },
+   {
+    "id": "flamingo",
+    "cost": 300,
+    "r": "l"
+   },
+   {
+    "id": "canarian",
+    "cost": 300,
+    "r": "l"
+   },
+   {
+    "id": "dino",
+    "cost": 350,
+    "r": "l"
+   },
+   {
+    "id": "lucha",
+    "cost": 350,
+    "r": "l"
+   },
+   {
+    "id": "mankini",
+    "cost": 400,
+    "r": "l"
+   },
+   {
+    "id": "pirate",
+    "cost": 450,
+    "r": "l"
+   },
+   {
+    "id": "carnival",
+    "cost": 500,
+    "new": 1,
+    "r": "l"
+   },
+   {
+    "id": "toucan",
+    "cost": 320,
+    "new": 1,
+    "r": "l"
+   }
+  ],
+  "neck": [
+   {
+    "id": "none",
+    "free": 1
+   },
+   {
+    "id": "whistle",
+    "cost": 40,
+    "r": "c"
+   },
+   {
+    "id": "shells",
+    "cost": 60,
+    "r": "r"
+   },
+   {
+    "id": "lei",
+    "cost": 75,
+    "r": "r"
+   },
+   {
+    "id": "silverchain",
+    "cost": 90,
+    "r": "r"
+   },
+   {
+    "id": "goldchain",
+    "cost": 150,
+    "r": "e"
+   },
+   {
+    "id": "bling",
+    "cost": 300,
+    "r": "l"
+   }
+  ],
+  "bag": [
+   {
+    "id": "none",
+    "free": 1
+   },
+   {
+    "id": "tote",
+    "cost": 45,
+    "r": "c"
+   },
+   {
+    "id": "bumbag",
+    "cost": 50,
+    "r": "c"
+   },
+   {
+    "id": "beachbag",
+    "cost": 60,
+    "r": "r"
+   },
+   {
+    "id": "backpack",
+    "cost": 80,
+    "r": "r"
+   }
+  ],
+  "pet": [
+   {
+    "id": "none",
+    "free": 1
+   },
+   {
+    "id": "fish",
+    "cost": 120,
+    "r": "r"
+   },
+   {
+    "id": "crab",
+    "cost": 150,
+    "r": "e"
+   },
+   {
+    "id": "gecko",
+    "cost": 180,
+    "r": "e"
+   },
+   {
+    "id": "dog",
+    "cost": 200,
+    "r": "e"
+   },
+   {
+    "id": "cat",
+    "cost": 200,
+    "r": "e"
+   },
+   {
+    "id": "goat",
+    "cost": 220,
+    "r": "e"
+   },
+   {
+    "id": "parrot",
+    "cost": 250,
+    "r": "e"
+   },
+   {
+    "id": "turtle",
+    "cost": 260,
+    "r": "e"
+   },
+   {
+    "id": "dolphin",
+    "cost": 350,
+    "r": "l"
+   },
+   {
+    "id": "camel",
+    "cost": 400,
+    "r": "l"
+   },
+   {
+    "id": "hoopoe",
+    "cost": 300,
+    "new": 1,
+    "r": "l"
+   },
+   {
+    "id": "lavadragon",
+    "cost": 800,
+    "new": 1,
+    "r": "l"
+   }
+  ],
+  "frame": [
+   {
+    "id": "none",
+    "free": 1
+   },
+   {
+    "id": "fwaves",
+    "cost": 100,
+    "r": "r"
+   },
+   {
+    "id": "fneon",
+    "cost": 120,
+    "r": "r"
+   },
+   {
+    "id": "fstars",
+    "cost": 130,
+    "r": "r"
+   },
+   {
+    "id": "fgold",
+    "cost": 150,
+    "r": "e"
+   },
+   {
+    "id": "flava",
+    "cost": 180,
+    "r": "e"
+   },
+   {
+    "id": "fdiamond",
+    "cost": 600,
+    "r": "l"
+   }
+  ],
+  "shape": [
+   {
+    "id": "regular",
+    "free": 1
+   },
+   {
+    "id": "slim",
+    "cost": 100,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "big",
+    "cost": 100,
+    "new": 1,
+    "r": "r"
+   },
+   {
+    "id": "athletic",
+    "cost": 200,
+    "new": 1,
+    "r": "e"
+   }
+  ],
+  "haircol": [
+   {
+    "id": "brown",
+    "free": 1
+   },
+   {
+    "id": "chestnut",
+    "free": 1
+   },
+   {
+    "id": "dark",
+    "free": 1
+   },
+   {
+    "id": "black",
+    "free": 1
+   },
+   {
+    "id": "blonde",
+    "free": 1
+   },
+   {
+    "id": "platinum",
+    "free": 1
+   },
+   {
+    "id": "ginger",
+    "free": 1
+   },
+   {
+    "id": "auburn",
+    "free": 1
+   },
+   {
+    "id": "grey",
+    "free": 1
+   },
+   {
+    "id": "white",
+    "free": 1
+   },
+   {
+    "id": "pink",
+    "free": 1
+   },
+   {
+    "id": "purple",
+    "free": 1
+   },
+   {
+    "id": "blue",
+    "free": 1
+   },
+   {
+    "id": "teal",
+    "free": 1
+   },
+   {
+    "id": "green",
+    "free": 1
+   },
+   {
+    "id": "red",
+    "free": 1
+   },
+   {
+    "id": "orange",
+    "free": 1
+   },
+   {
+    "id": "rainbow",
+    "free": 1
+   }
+  ],
+  "cape": [
+   {
+    "id": "none",
+    "free": 1
+   },
+   {
+    "id": "cape",
+    "cost": 200,
+    "new": 1,
+    "r": "e"
+   },
+   {
+    "id": "lavacape",
+    "cost": 650,
+    "new": 1,
+    "r": "l"
+   }
+  ]
+ },
+ "points": {
+  "new": 25,
+  "update": 10,
+  "confirm": 5,
+  "been": 5,
+  "vote": 1,
+  "voteDown": 0,
+  "barInvite": 1000,
+  "friendInvite": 200
+ },
+ "caps": {
+  "new": 10,
+  "update": 10,
+  "confirm": 10,
+  "been": 10,
+  "vote": 5
+ },
+ "staleDays": 30,
+ "penalty": 10,
+ "resetAt": 3,
+ "seasonDays": 5,
+ "boardDays": 30,
+ "nickDays": 30,
+ "founders": 50,
+ "badges": [
+  {
+   "id": "bar_recruiter",
+   "stat": "recruits",
+   "goal": 1,
+   "tier": "gold",
+   "en": "Bar recruiter",
+   "es": "Reclutador de bares",
+   "howEn": "A bar you invited with your Invite a bar link gets its claim approved",
+   "howEs": "Un bar que invitaste con tu enlace Invita a un bar consigue que aprobemos su reclamación",
+   "server": 1,
+   "count": 1
+  },
+  {
+   "id": "first_price",
+   "stat": "prices",
+   "goal": 1,
+   "tier": "bronze",
+   "en": "First price",
+   "es": "Primer precio",
+   "howEn": "Add your first price",
+   "howEs": "Añade tu primer precio",
+   "server": 1
+  },
+  {
+   "id": "prices5",
+   "stat": "prices",
+   "goal": 5,
+   "tier": "bronze",
+   "en": "Price Spotter",
+   "es": "Cazaprecios",
+   "howEn": "Add 5 prices",
+   "howEs": "Añade 5 precios",
+   "server": 1
+  },
+  {
+   "id": "prices25",
+   "stat": "prices",
+   "goal": 25,
+   "tier": "silver",
+   "en": "Price Scout",
+   "es": "Explorador de precios",
+   "howEn": "Add 25 prices",
+   "howEs": "Añade 25 precios",
+   "server": 1
+  },
+  {
+   "id": "prices100",
+   "stat": "prices",
+   "goal": 100,
+   "tier": "gold",
+   "en": "Price Champion",
+   "es": "Campeón de precios",
+   "howEn": "Add 100 prices",
+   "howEs": "Añade 100 precios",
+   "server": 1
+  },
+  {
+   "id": "updates3",
+   "stat": "updates",
+   "goal": 3,
+   "tier": "bronze",
+   "en": "Fresh prices",
+   "es": "Precios frescos",
+   "howEn": "Update 3 prices",
+   "howEs": "Actualiza 3 precios",
+   "server": 1
+  },
+  {
+   "id": "confirm1",
+   "stat": "confirms",
+   "goal": 1,
+   "tier": "bronze",
+   "en": "Still right?",
+   "es": "¿Sigue bien?",
+   "howEn": "Confirm a price",
+   "howEs": "Confirma un precio",
+   "server": 1
+  },
+  {
+   "id": "confirm5",
+   "stat": "confirms",
+   "goal": 5,
+   "tier": "silver",
+   "en": "Fact checker",
+   "es": "Verificador",
+   "howEn": "Confirm 5 prices",
+   "howEs": "Confirma 5 precios",
+   "server": 1
+  },
+  {
+   "id": "confirm25",
+   "stat": "confirms",
+   "goal": 25,
+   "tier": "gold",
+   "en": "Price guardian",
+   "es": "Guardián de precios",
+   "howEn": "Confirm 25 prices",
+   "howEs": "Confirma 25 precios",
+   "server": 1
+  },
+  {
+   "id": "checkin3",
+   "stat": "checkins",
+   "goal": 3,
+   "tier": "bronze",
+   "en": "Regular",
+   "es": "Habitual",
+   "howEn": "Check in at 3 bars (confirm a price there)",
+   "howEs": "Haz check-in en 3 bares (confirma un precio allí)",
+   "server": 1
+  },
+  {
+   "id": "checkin10",
+   "stat": "checkins",
+   "goal": 10,
+   "tier": "silver",
+   "en": "Bar explorer",
+   "es": "Explorador de bares",
+   "howEn": "Check in at 10 bars",
+   "howEs": "Haz check-in en 10 bares",
+   "server": 1
+  },
+  {
+   "id": "towns3",
+   "stat": "towns",
+   "goal": 3,
+   "tier": "silver",
+   "en": "Island hopper",
+   "es": "Saltaislas",
+   "howEn": "Add or confirm prices in 3 towns",
+   "howEs": "Añade o confirma precios en 3 pueblos",
+   "server": 1
+  },
+  {
+   "id": "towns6",
+   "stat": "towns",
+   "goal": 6,
+   "tier": "gold",
+   "en": "Island explorer",
+   "es": "Explorador de la isla",
+   "howEn": "Add or confirm prices in 6 towns",
+   "howEs": "Añade o confirma precios en 6 pueblos",
+   "server": 1
+  },
+  {
+   "id": "been5",
+   "stat": "been",
+   "goal": 5,
+   "tier": "bronze",
+   "en": "Been around",
+   "es": "Trotamundos",
+   "howEn": "Tick Been here at 5 bars",
+   "howEs": "Marca He estado en 5 bares",
+   "server": 1
+  },
+  {
+   "id": "league",
+   "stat": "league",
+   "goal": 1,
+   "tier": "bronze",
+   "en": "In the league",
+   "es": "En la liga",
+   "howEn": "Pick a nickname and join the league",
+   "howEs": "Elige un apodo y únete a la liga",
+   "server": 1
+  },
+  {
+   "id": "crew",
+   "stat": "crew",
+   "goal": 1,
+   "tier": "bronze",
+   "en": "Crew captain",
+   "es": "Capitán del grupo",
+   "howEn": "Create or join a private league",
+   "howEs": "Crea o únete a una liga privada",
+   "server": 1
+  },
+  {
+   "id": "legend",
+   "stat": "legend",
+   "goal": 1,
+   "tier": "gold",
+   "en": "Town legend",
+   "es": "Leyenda del pueblo",
+   "howEn": "Top a town in a 5-day season",
+   "howEs": "Lidera un pueblo en una temporada de 5 días",
+   "server": 1
+  },
+  {
+   "id": "guess5",
+   "stat": "guessRight",
+   "goal": 5,
+   "tier": "bronze",
+   "en": "Sharp eye",
+   "es": "Buen ojo",
+   "howEn": "Guess the price right 5 times",
+   "howEs": "Acierta 5 veces en Adivina el precio",
+   "server": 0
+  },
+  {
+   "id": "streak5",
+   "stat": "guessBest",
+   "goal": 5,
+   "tier": "silver",
+   "en": "On a roll",
+   "es": "En racha",
+   "howEn": "Guess 5 right in a row",
+   "howEs": "Acierta 5 seguidas",
+   "server": 0
+  },
+  {
+   "id": "bingo",
+   "stat": "bingoLines",
+   "goal": 1,
+   "tier": "bronze",
+   "en": "Bingo!",
+   "es": "¡Bingo!",
+   "howEn": "Complete a line in Crawl bingo",
+   "howEs": "Completa una línea en el bingo de bares",
+   "server": 0
+  },
+  {
+   "id": "wheel",
+   "stat": "spins",
+   "goal": 1,
+   "tier": "bronze",
+   "en": "Fair's fair",
+   "es": "Lo justo es justo",
+   "howEn": "Use Who's buying? once",
+   "howEs": "Usa ¿Quién paga? una vez",
+   "server": 0
+  },
+  {
+   "id": "pioneer",
+   "stat": "pioneer",
+   "goal": 1,
+   "tier": "diamond",
+   "en": "First to price it",
+   "es": "Primero en ponerle precio",
+   "howEn": "Be first to price a bar, confirmed by someone else",
+   "howEs": "Sé el primero en poner precio a un bar, confirmado por otra persona",
+   "server": 1
+  }
+ ],
+ "pinsMax": 3,
+ "starter": {
+  "shirt": "white",
+  "shorts": "black",
+  "shoes": "none",
+  "hat": "none",
+  "glasses": "none",
+  "acc": "none",
+  "outfit": "none",
+  "bg": "sand",
+  "shape": "regular",
+  "haircol": "brown",
+  "cape": "none"
+ },
+ "quests": [
+  {
+   "id": "price_check",
+   "period": "daily",
+   "goal": 1,
+   "reward": 10,
+   "kind": "events",
+   "events": [
+    "update",
+    "confirm"
+   ],
+   "en": "Price check",
+   "es": "Revisa un precio",
+   "howEn": "Update or confirm 1 price",
+   "howEs": "Actualiza o confirma 1 precio"
+  },
+  {
+   "id": "have_say",
+   "period": "daily",
+   "goal": 3,
+   "reward": 5,
+   "kind": "events",
+   "events": [
+    "vote"
+   ],
+   "en": "Have your say",
+   "es": "Da tu opinión",
+   "howEn": "Vote on 3 bars",
+   "howEs": "Vota en 3 bares"
+  },
+  {
+   "id": "early_bird",
+   "period": "daily",
+   "goal": 1,
+   "reward": 10,
+   "kind": "early",
+   "before": 14,
+   "en": "Early bird",
+   "es": "Madrugador",
+   "howEn": "Add or update a price before 14:00 (Canary time)",
+   "howEs": "Añade o actualiza un precio antes de las 14:00 (hora canaria)"
+  },
+  {
+   "id": "second_opinion",
+   "period": "daily",
+   "goal": 1,
+   "reward": 10,
+   "kind": "second",
+   "en": "Second opinion",
+   "es": "Segunda opinión",
+   "howEn": "Confirm a price someone else added",
+   "howEs": "Confirma un precio que añadió otra persona"
+  },
+  {
+   "id": "bar_hopper",
+   "period": "weekly",
+   "goal": 3,
+   "reward": 40,
+   "kind": "bars",
+   "events": [
+    "first_price",
+    "update",
+    "been"
+   ],
+   "en": "Bar hopper",
+   "es": "De bar en bar",
+   "howEn": "Add a price or tick Been here at 3 different bars",
+   "howEs": "Añade un precio o marca He estado en 3 bares distintos"
+  },
+  {
+   "id": "fresh_prices",
+   "period": "weekly",
+   "goal": 2,
+   "reward": 50,
+   "kind": "stale",
+   "en": "Fresh prices",
+   "es": "Precios frescos",
+   "howEn": "Replace 2 prices that are 30+ days old",
+   "howEs": "Sustituye 2 precios de más de 30 días"
+  },
+  {
+   "id": "town_explorer",
+   "period": "weekly",
+   "goal": 1,
+   "reward": 40,
+   "kind": "newtown",
+   "en": "Town explorer",
+   "es": "Explorador de pueblos",
+   "howEn": "Add a price in a town you haven't priced before",
+   "howEs": "Añade un precio en un pueblo nuevo para ti"
+  },
+  {
+   "id": "streak",
+   "period": "weekly",
+   "goal": 5,
+   "reward": 50,
+   "kind": "days",
+   "en": "Streak",
+   "es": "Racha",
+   "howEn": "Add, update or confirm a price on 5 different days this week",
+   "howEs": "Añade, actualiza o confirma un precio en 5 días distintos esta semana"
+  },
+  {
+   "id": "league_climber",
+   "period": "weekly",
+   "goal": 3,
+   "reward": 30,
+   "kind": "climb",
+   "en": "League climber",
+   "es": "Escalador",
+   "howEn": "Climb 3 places on the public 30-day board since Monday",
+   "howEs": "Sube 3 puestos en la clasificación pública de 30 días desde el lunes"
+  },
+  {
+   "id": "deal_spotter",
+   "period": "weekly",
+   "goal": 1,
+   "reward": 30,
+   "kind": "hh",
+   "en": "Deal spotter",
+   "es": "Cazador de ofertas",
+   "howEn": "Add or confirm a price that has deal times",
+   "howEs": "Añade o confirma un precio con horario de oferta"
+  },
+  {
+   "id": "crawl_bingo",
+   "period": "weekly",
+   "goal": 1,
+   "reward": 20,
+   "kind": "device",
+   "stat": "bingoLines",
+   "en": "Crawl bingo",
+   "es": "Bingo de bares",
+   "howEn": "Complete a line on your crawl bingo card",
+   "howEs": "Completa una línea en tu cartón de bingo"
+  },
+  {
+   "id": "bingo_full",
+   "period": "weekly",
+   "goal": 8,
+   "reward": 40,
+   "kind": "device",
+   "stat": "bingoLines",
+   "en": "Bingo full house",
+   "es": "Bingo completo",
+   "howEn": "Fill your whole crawl bingo card",
+   "howEs": "Completa todo tu cartón de bingo"
+  },
+  {
+   "id": "pick_look",
+   "period": "once",
+   "goal": 1,
+   "reward": 15,
+   "kind": "look",
+   "en": "Pick your look",
+   "es": "Elige tu look",
+   "howEn": "Customise your character",
+   "howEs": "Personaliza tu personaje"
+  },
+  {
+   "id": "wear_badge",
+   "period": "once",
+   "goal": 1,
+   "reward": 10,
+   "kind": "wearbadge",
+   "en": "Wear your badge",
+   "es": "Lleva tu insignia",
+   "howEn": "Show a badge under your name or wear one as a pin",
+   "howEs": "Muestra una insignia bajo tu nombre o llévala como pin"
+  },
+  {
+   "id": "shop_debut",
+   "period": "once",
+   "goal": 1,
+   "reward": 15,
+   "kind": "shop",
+   "en": "Shop debut",
+   "es": "Primera compra",
+   "howEn": "Buy your first item in the Shop",
+   "howEs": "Compra tu primer objeto en la Tienda"
+  },
+  {
+   "id": "join_private",
+   "period": "once",
+   "goal": 1,
+   "reward": 20,
+   "kind": "private",
+   "en": "Join a private league",
+   "es": "Únete a una liga privada",
+   "howEn": "Create or join a private league",
+   "howEs": "Crea o únete a una liga privada"
+  },
+  {
+   "id": "first_price",
+   "period": "once",
+   "goal": 1,
+   "reward": 25,
+   "kind": "events",
+   "events": [
+    "first_price"
+   ],
+   "en": "First price",
+   "es": "Primer precio",
+   "howEn": "Add a price at a bar that had none",
+   "howEs": "Añade un precio en un bar que no tenía"
+  },
+  {
+   "id": "map_explorer",
+   "period": "once",
+   "goal": 5,
+   "reward": 100,
+   "kind": "towns",
+   "en": "Map explorer",
+   "es": "Explorador del mapa",
+   "howEn": "Add prices in 5 different towns",
+   "howEs": "Añade precios en 5 pueblos distintos"
+  },
+  {
+   "id": "volcano_run",
+   "period": "once",
+   "goal": 1,
+   "reward": 40,
+   "kind": "towns",
+   "towns": [
+    "yaiza",
+    "playa-blanca",
+    "el-golfo"
+   ],
+   "special": 1,
+   "en": "Volcano run",
+   "es": "Ruta del volcán",
+   "howEn": "Add or confirm a price at a bar in Yaiza municipality (Yaiza, Playa Blanca, El Golfo)",
+   "howEs": "Añade o confirma un precio en un bar del municipio de Yaiza (Yaiza, Playa Blanca, El Golfo)"
+  },
+  {
+   "id": "harbour_hop",
+   "period": "once",
+   "goal": 2,
+   "reward": 75,
+   "kind": "towns",
+   "towns": [
+    "puerto-del-carmen",
+    "puerto-calero",
+    "playa-blanca"
+   ],
+   "special": 1,
+   "en": "Harbour hop",
+   "es": "Ruta de puertos",
+   "howEn": "Add or confirm prices in 2 of the harbour towns: Puerto del Carmen, Puerto Calero, Playa Blanca",
+   "howEs": "Añade o confirma precios en 2 pueblos de puerto: Puerto del Carmen, Puerto Calero, Playa Blanca"
+  },
+  {
+   "id": "north_star",
+   "period": "once",
+   "goal": 1,
+   "reward": 60,
+   "kind": "towns",
+   "towns": [
+    "haria",
+    "orzola"
+   ],
+   "special": 1,
+   "en": "North star",
+   "es": "Estrella del norte",
+   "howEn": "Add or confirm a price at a bar in Haría or Órzola",
+   "howEs": "Añade o confirma un precio en un bar de Haría u Órzola"
+  },
+  {
+   "id": "island_tour",
+   "period": "once",
+   "goal": 7,
+   "reward": 250,
+   "kind": "munis",
+   "special": 1,
+   "en": "Island tour",
+   "es": "Vuelta a la isla",
+   "howEn": "Add or confirm prices in all 7 municipalities",
+   "howEs": "Añade o confirma precios en los 7 municipios"
+  },
+  {
+   "id": "ct_crawl",
+   "period": "once",
+   "goal": 3,
+   "reward": 60,
+   "kind": "bars",
+   "events": [
+    "first_price",
+    "update",
+    "confirm"
+   ],
+   "towns": [
+    "costa-teguise"
+   ],
+   "special": 1,
+   "en": "Costa Teguise crawl",
+   "es": "Ruta por Costa Teguise",
+   "howEn": "Add or confirm prices at 3 bars in Costa Teguise",
+   "howEs": "Añade o confirma precios en 3 bares de Costa Teguise"
+  },
+  {
+   "id": "beach_boss",
+   "period": "once",
+   "goal": 5,
+   "reward": 80,
+   "kind": "bars",
+   "events": [
+    "first_price",
+    "update",
+    "confirm"
+   ],
+   "tags": [
+    "sea-view",
+    "beach-bar"
+   ],
+   "special": 1,
+   "en": "Beach bar boss",
+   "es": "Rey del chiringuito",
+   "howEn": "Add or confirm prices at 5 sea-view or beach bars",
+   "howEs": "Añade o confirma precios en 5 bares con vistas al mar o de playa"
+  }
+ ],
+ "questTz": "Atlantic/Canary",
+ "munis": {
+  "puerto-del-carmen": "tias",
+  "tias": "tias",
+  "macher": "tias",
+  "costa-teguise": "teguise",
+  "teguise": "teguise",
+  "famara": "teguise",
+  "playa-blanca": "yaiza",
+  "yaiza": "yaiza",
+  "el-golfo": "yaiza",
+  "puerto-calero": "yaiza",
+  "arrecife": "arrecife",
+  "playa-honda": "san-bartolome",
+  "san-bartolome": "san-bartolome",
+  "la-santa": "tinajo",
+  "tinajo": "tinajo",
+  "haria": "haria",
+  "orzola": "haria"
+ },
+ "inactiveDays": 365,
+ "barInviteDays": 7,
+ "lifetime": {
+  "cost": 5000,
+  "correct": 100,
+  "bars": 10,
+  "maxDeclines": 2,
+  "quietDays": 7
+ },
+ "banAt": 5,
+ "friendInvite": {
+  "max": 10,
+  "days": 30,
+  "keepDays": 7
+ },
+ "shopCats": [
+  {
+   "id": "clothes",
+   "ico": "👕",
+   "en": "Clothes",
+   "es": "Ropa",
+   "parts": [
+    "shirt",
+    "shorts",
+    "shoes"
+   ]
+  },
+  {
+   "id": "hats",
+   "ico": "🧢",
+   "en": "Hats",
+   "es": "Gorros",
+   "parts": [
+    "hat"
+   ]
+  },
+  {
+   "id": "hair",
+   "ico": "💇",
+   "en": "Hair & body",
+   "es": "Pelo y cuerpo",
+   "parts": [
+    "hair",
+    "shape"
+   ]
+  },
+  {
+   "id": "acc",
+   "ico": "🕶️",
+   "en": "Accessories",
+   "es": "Accesorios",
+   "parts": [
+    "glasses",
+    "neck",
+    "bag",
+    "acc",
+    "cape"
+   ]
+  },
+  {
+   "id": "bg",
+   "ico": "🏝️",
+   "en": "Backgrounds",
+   "es": "Fondos",
+   "parts": [
+    "bg",
+    "frame"
+   ]
+  },
+  {
+   "id": "special",
+   "ico": "⭐",
+   "en": "Special",
+   "es": "Especial",
+   "parts": [
+    "outfit",
+    "pet"
+   ],
+   "lifetime": true
+  }
+ ],
+ "recruiter": {
+  "step": 1000
+ },
+ "playerTiers": [
+  {
+   "id": "rookie",
+   "min": 0,
+   "en": "Rookie",
+   "es": "Novato"
+  },
+  {
+   "id": "pro",
+   "min": 500,
+   "en": "Pro",
+   "es": "Pro"
+  },
+  {
+   "id": "vip",
+   "min": 2000,
+   "en": "VIP",
+   "es": "VIP"
+  }
+ ],
+ "nameChange": {
+  "cost": 1000,
+  "item": "nick:change"
+ },
+ "shopFeatured": [
+  "cape:lavacape",
+  "pet:lavadragon",
+  "bg:neonparty",
+  "outfit:carnival",
+  "shoes:goldkicks",
+  "hat:shark",
+  "shirt:sequins",
+  "shape:athletic"
+ ]
+}

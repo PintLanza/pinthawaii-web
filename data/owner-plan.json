@@ -1,0 +1,12 @@
+{
+  "planId": "allin",
+  "name": "All-in",
+  "priceEurPerMonth": null,
+  "priceEurPerMonthEs": "2,99",
+  "trialDays": 7,
+  "cardRequiredForTrial": true,
+  "cancelAnytime": true,
+  "verifiedFreeForApprovedOwners": true,
+  "priceUsdPerMonth": null,
+  "note": "TODO: PintHawaii paid listings / Stripe are not wired."
+}

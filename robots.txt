@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /owner/
+# Not deployed. Local / preview only.
+Sitemap: https://pinthawaii.com/sitemap.xml

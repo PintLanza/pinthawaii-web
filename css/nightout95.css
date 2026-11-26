@@ -1,0 +1,39 @@
+/* PintLanza v95 Night out styles (lazy-loaded with js/nightout.js; CSP style-src 'self') */
+.no5-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding-bottom:4px} /* v95.1: wraps so every game (Crawl bingo too) shows without scrolling */
+
+.no5-tab{flex:0 0 auto;padding:7px 12px;border-radius:999px;border:1px solid var(--sand-dark,#ddd);text-decoration:none;color:inherit;font-weight:600;font-size:.92rem;white-space:nowrap}
+
+.no5-tab.on{background:var(--accent94,var(--deep,#0b6e80));color:#fff;border-color:transparent}
+
+.no5-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+
+.no5-row input[type=number]{width:5em}
+.no5-row input:not([type]),.no5-row input[type=text]{flex:1 1 9em;min-width:0}
+
+.no5-total{font-size:1.15rem;margin:10px 0 4px}
+
+.no5-wheel-wrap{position:relative;width:220px;margin:12px auto}
+.no5-pointer{position:absolute;left:50%;top:-14px;transform:translateX(-50%);font-size:22px;color:#b8322a;z-index:1}
+
+.no5-wheel{display:block;border-radius:50%;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+
+.no5-result{font-weight:700;font-size:1.1rem;min-height:1.4em}
+
+.no5-board .no5-rank{display:inline-block;min-width:1.6em;font-weight:700}
+.no5-board li.me{background:rgba(242,182,50,.15)}
+.no5-pts{margin-left:auto;font-weight:700}
+
+.no5-check{display:flex;gap:8px;align-items:center;margin:8px 0}
+
+.no5-opts .no5-opt{min-width:5em;font-size:1.05rem}
+.no5-opt.right{background:#5b8c1a;color:#fff}
+.no5-opt.wrong{background:#b8322a;color:#fff}
+
+.no5-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+
+.no5-sq{min-height:84px;padding:6px;border:2px solid var(--sand-dark,#ddd);border-radius:10px;background:#fff;font-size:.85rem;line-height:1.2;cursor:pointer;color:inherit}
+
+.no5-responsible{text-align:center;margin:14px 0 4px}
+.no5-sq.on{background:var(--accent94,#0b6e80);color:#fff;border-color:transparent}
+
+#no-challenges li.done,#no5-challenges li.done{opacity:.85}

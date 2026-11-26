@@ -1,0 +1,46 @@
+{
+  "name": "PintHawaii My business",
+  "short_name": "My business",
+  "description": "Private owner dashboard for your PintHawaii listing.",
+  "start_url": "/owner/",
+  "scope": "/owner/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b3d4a",
+  "theme_color": "#0b3d4a",
+  "lang": "en",
+  "id": "/owner/",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png?v=88",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png?v=88",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-192-maskable.png?v=88",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/icon-512-maskable.png?v=88",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://pinthawaii.com/owner/manifest.json"
+    }
+  ]
+}

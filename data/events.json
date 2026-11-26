@@ -19,8 +19,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Live music with John Kepa Mahi 'every Sunday & Tuesday from 6PM-8PM' as written in the post (local Hawaii time; no GMT conversion). Posted 'a day ago' (relative to date_seen 2026-11-24). Recurrence through December is not confirmed. This occurrence falls on date_seen itself (Tue 24 Nov 2026); the post was posted 'a day ago'. source_url is the page URL (no post permalink was captured). A separate undated post saying 'live music EVERY NIGHT 6-8pm' was left in raw_findings.md only, not as rows, and was not used to generate nightly occurrences. No price or drink specials stated. Confident name+address match in hawaii_bars_restaurants.csv: Napali Brewing Co., 4-361 Kuhio Highway, Kapaa.",
       "start": "18:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "napali-brewing-co",
+      "townId": "wailua-house-lots",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -75,8 +75,8 @@
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED. INFERRED date: no date or year was written; the date is treated as 26 Nov (Thanksgiving) as instructed. 26 Nov 2026 is a Thursday and is Thanksgiving, which matches, but the date is inferred and the year was not shown, so the row stays UNVERIFIED. Post text: 'Join us this Thanksgiving!' Turkey dinner all day; opens 11:00am (start_time_hst 11:00 as written; no end time, open to close). Times as written in the post (local Hawaii time; no GMT conversion). No price stated. Drink specials as written: 'seasonal and Happy Hour cocktail specials from open to close' / 'open to close'. Also showing Eagles vs Cowboys at 11:30 and Chiefs vs Bills at 3:20 (as written in the post; meridians not stated, recorded as written, not as a separate row). source_url is probably this post, not certain. List name is Pint & Cork (3750 Wailea Alanui Dr, Kihei; website thepintandcork.com); Facebook page is thepintandcork.",
       "start": "11:00",
-      "barId": "",
-      "townName": "Maui",
+      "barId": "pint-cork",
+      "townId": "wailea-ekolu-village",
       "description": "seasonal and Happy Hour cocktail specials from open to close",
       "timeNote": "facebook-check"
     },
@@ -92,8 +92,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -109,8 +109,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED. INFERRED date: the post gives no date and no year, and says 'reserve by November 23'; the date is treated as 26 Nov (Thanksgiving) as instructed. 26 Nov 2026 is a Thursday and is Thanksgiving, which matches, but the date is inferred and the year was not shown, so the row stays UNVERIFIED. Thanksgiving dinner in the Makai Sunset Room. Adult $27.95, kids $14.95. No times or drink specials stated. Times would have been recorded as written in the post (local Hawaii time); none were given. source_url is the page URL only (no post permalink was captured). The 'reserve by November 23' deadline precedes date_seen 2026-11-24. An 'Eammon live music tonight, happy hour 4-7pm' post had no readable date and was left in raw_findings.md only, not as a row. Confident match to the Kihei list row (2511 S Kihei Rd, Kihei; website moosemcgillycuddyskihei.com; Facebook page mauisbestsportsbar). Not matched to Moose McGillycuddy's Pub & Cafe Waikiki (Oahu) or the Lahaina Front St list row.",
-      "barId": "",
-      "townName": "Maui",
+      "barId": "moose-mcgillycuddy-s",
+      "townId": "keawakapu",
       "description": "$27.95 adult, $14.95 kids",
       "timeNote": "facebook-check"
     },
@@ -144,8 +144,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Facebook showed Sun 29 Nov 06:00-08:00 GMT; converted to HST (GMT-10) as Sat 28 Nov 2026 20:00-22:00 (date moved back one day). Year not shown on page; 2026 assumed for a Nov date in the window. Title copied as captured, including IT\"S. List name is DeVine Wine Bar (1280 S Kihei Rd, Kihei; website devinewinelounge.com); Facebook page is deVine Wine Lounge Maui (facebook.com/devinewineloungemaui). Price/cover and drink specials not seen.",
       "start": "20:00",
       "end": "22:00",
-      "barId": "",
-      "townName": "Maui",
+      "barId": "devine-wine-bar",
+      "townId": "kihei",
       "timeNote": "facebook-check"
     },
     {
@@ -160,8 +160,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -179,8 +179,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Facebook listed 30 Nov 03:00-06:00 GMT; converted to HST (GMT-10) as Sun 29 Nov 2026 17:00-20:00. Year not shown on page; 2026 assumed for a Nov/Dec date in the window. Description says 'Sundays from 5-8pm'; conversion is consistent. No conflict with the description. A further listed date (28 Dec 03:00-06:00 GMT = Sun 27 Dec 2026 17:00-20:00 HST) is outside the 24 Nov-25 Dec 2026 window and was omitted. Price/cover and drink specials not seen. Confident name+address match in hawaii_bars_restaurants.csv (100 Kaukahi St, Kihei). Facebook page mulligansmaui.",
       "start": "17:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Maui",
+      "barId": "mulligans-on-the-blue",
+      "townId": "wailea-ekolu-village",
       "timeNote": "facebook-check"
     },
     {
@@ -197,8 +197,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Live music with John Kepa Mahi 'every Sunday & Tuesday from 6PM-8PM' as written in the post (local Hawaii time; no GMT conversion). Posted 'a day ago' (relative to date_seen 2026-11-24). Recurrence through December is not confirmed. source_url is the page URL (no post permalink was captured). A separate undated post saying 'live music EVERY NIGHT 6-8pm' was left in raw_findings.md only, not as rows, and was not used to generate nightly occurrences. No price or drink specials stated. Confident name+address match in hawaii_bars_restaurants.csv: Napali Brewing Co., 4-361 Kuhio Highway, Kapaa.",
       "start": "18:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "napali-brewing-co",
+      "townId": "wailua-house-lots",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -214,8 +214,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -231,8 +231,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -250,8 +250,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Live music with John Kepa Mahi 'every Sunday & Tuesday from 6PM-8PM' as written in the post (local Hawaii time; no GMT conversion). Posted 'a day ago' (relative to date_seen 2026-11-24). Recurrence through December is not confirmed. source_url is the page URL (no post permalink was captured). A separate undated post saying 'live music EVERY NIGHT 6-8pm' was left in raw_findings.md only, not as rows, and was not used to generate nightly occurrences. No price or drink specials stated. Confident name+address match in hawaii_bars_restaurants.csv: Napali Brewing Co., 4-361 Kuhio Highway, Kapaa.",
       "start": "18:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "napali-brewing-co",
+      "townId": "wailua-house-lots",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -288,8 +288,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Facebook showed first occurrence Thu 3 Dec 04:00-06:00 GMT; converted to HST (GMT-10) as Wed 2 Dec 2026 18:00-20:00. This first occurrence's time was verified. No cover stated. Later dates listed on the same event page: Thu 3/10/17/24/31 Dec GMT (= Wed 2/9/16/23/30 Dec HST); 30 Dec HST is outside the 24 Nov-25 Dec 2026 window and was omitted. Confident name match in hawaii_bars_restaurants.csv (68-1330 Mauna Lani Dr, Kamuela).",
       "start": "18:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Big Island",
+      "barId": "island-hopper-taproom",
+      "townId": "mauna-lani-resort",
       "timeNote": "facebook-check"
     },
     {
@@ -306,8 +306,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Facebook listed 4 Dec 04:30-06:00 GMT; converted to HST (GMT-10) as Thu 3 Dec 2026 18:30-20:00. Year not shown on page; 2026 assumed for a Dec date in the window. Description says 'Join us on Thursdays'; conversion is consistent (Thursday 6:30-8pm HST). No conflict with the description. Tickets shown as mulligansontheblue.com/magic-show (https added); no price shown. Price/cover and drink specials not seen. Confident name+address match in hawaii_bars_restaurants.csv (100 Kaukahi St, Kihei). Facebook page mulligansmaui.",
       "start": "18:30",
       "end": "20:00",
-      "barId": "",
-      "townName": "Maui",
+      "barId": "mulligans-on-the-blue",
+      "townId": "wailea-ekolu-village",
       "ticketUrl": "https://mulligansontheblue.com/magic-show",
       "timeNote": "facebook-check"
     },
@@ -323,8 +323,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -342,8 +342,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Facebook showed Sun 6 Dec 05:00-08:00 GMT; converted to HST (GMT-10) as Sat 5 Dec 2026 19:00-22:00 (date moved back one day). Year not shown on page; 2026 assumed for a Dec date in the window. List name is DeVine Wine Bar (1280 S Kihei Rd, Kihei; website devinewinelounge.com); Facebook page is deVine Wine Lounge Maui. Price/cover and drink specials not seen.",
       "start": "19:00",
       "end": "22:00",
-      "barId": "",
-      "townName": "Maui",
+      "barId": "devine-wine-bar",
+      "townId": "kihei",
       "timeNote": "facebook-check"
     },
     {
@@ -358,8 +358,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -377,8 +377,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Facebook listed 7 Dec 03:00-06:00 GMT; converted to HST (GMT-10) as Sun 6 Dec 2026 17:00-20:00. Year not shown on page; 2026 assumed for a Nov/Dec date in the window. Description says 'Sundays from 5-8pm'; conversion is consistent. No conflict with the description. A further listed date (28 Dec 03:00-06:00 GMT = Sun 27 Dec 2026 17:00-20:00 HST) is outside the 24 Nov-25 Dec 2026 window and was omitted. Price/cover and drink specials not seen. Confident name+address match in hawaii_bars_restaurants.csv (100 Kaukahi St, Kihei). Facebook page mulligansmaui.",
       "start": "17:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Maui",
+      "barId": "mulligans-on-the-blue",
+      "townId": "wailea-ekolu-village",
       "timeNote": "facebook-check"
     },
     {
@@ -395,8 +395,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Live music with John Kepa Mahi 'every Sunday & Tuesday from 6PM-8PM' as written in the post (local Hawaii time; no GMT conversion). Posted 'a day ago' (relative to date_seen 2026-11-24). Recurrence through December is not confirmed. source_url is the page URL (no post permalink was captured). A separate undated post saying 'live music EVERY NIGHT 6-8pm' was left in raw_findings.md only, not as rows, and was not used to generate nightly occurrences. No price or drink specials stated. Confident name+address match in hawaii_bars_restaurants.csv: Napali Brewing Co., 4-361 Kuhio Highway, Kapaa.",
       "start": "18:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "napali-brewing-co",
+      "townId": "wailua-house-lots",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -412,8 +412,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -429,8 +429,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -448,8 +448,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Live music with John Kepa Mahi 'every Sunday & Tuesday from 6PM-8PM' as written in the post (local Hawaii time; no GMT conversion). Posted 'a day ago' (relative to date_seen 2026-11-24). Recurrence through December is not confirmed. source_url is the page URL (no post permalink was captured). A separate undated post saying 'live music EVERY NIGHT 6-8pm' was left in raw_findings.md only, not as rows, and was not used to generate nightly occurrences. No price or drink specials stated. Confident name+address match in hawaii_bars_restaurants.csv: Napali Brewing Co., 4-361 Kuhio Highway, Kapaa.",
       "start": "18:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "napali-brewing-co",
+      "townId": "wailua-house-lots",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -486,8 +486,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring date listed on the same Facebook event as Thu 10 Dec GMT; converted to HST (GMT-10) as Wed 9 Dec 2026. Time 18:00-20:00 is taken from the first listed occurrence (3 Dec 04:00-06:00 GMT); only that first time was verified. No cover stated. 30 Dec HST occurrence omitted (outside window). Confident name match in hawaii_bars_restaurants.csv (68-1330 Mauna Lani Dr, Kamuela).",
       "start": "18:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Big Island",
+      "barId": "island-hopper-taproom",
+      "townId": "mauna-lani-resort",
       "timeNote": "facebook-check"
     },
     {
@@ -502,8 +502,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -520,8 +520,8 @@
       "dateSeen": "2026-11-24",
       "verifiedNotes": "Facebook showed Sat 12 Dec 2026 04:00 GMT, no end time; converted to HST (GMT-10) as Fri 11 Dec 2026 18:00 (date moved back one day). Year 2026 was shown on the event. List name is DeVine Wine Bar (1280 S Kihei Rd, Kihei; website devinewinelounge.com); Facebook page is deVine Wine Lounge Maui. Price/cover and drink specials not seen.",
       "start": "18:00",
-      "barId": "",
-      "townName": "Maui",
+      "barId": "devine-wine-bar",
+      "townId": "kihei",
       "timeNote": "facebook-check"
     },
     {
@@ -537,8 +537,8 @@
       "dateSeen": "2026-11-24",
       "verifiedNotes": "Facebook showed Sat 12 Dec 2026 05:30 GMT, no end time; converted to HST (GMT-10) as Fri 11 Dec 2026 19:30 (date moved back one day). Year 2026 was shown on the event. Hosted by Aloha Growers and Mulligans. Description says 'Friday December 11th'; conversion is consistent. No conflict with the description. Tickets shown as events.ticketleap.com/tickets/aloha/maui-midnight-band (https added); no price shown. Price/cover and drink specials not seen. Confident name+address match in hawaii_bars_restaurants.csv (100 Kaukahi St, Kihei). Facebook page mulligansmaui.",
       "start": "19:30",
-      "barId": "",
-      "townName": "Maui",
+      "barId": "mulligans-on-the-blue",
+      "townId": "wailea-ekolu-village",
       "ticketUrl": "https://events.ticketleap.com/tickets/aloha/maui-midnight-band",
       "timeNote": "facebook-check"
     },
@@ -554,8 +554,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -573,8 +573,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Facebook showed 14 Dec 00:00-07:00 GMT; converted to HST (GMT-10) as Sat 13 Dec 2026 14:00-21:00 (date moved back one day). Year not shown on page; 2026 assumed for a Dec date in the window. List name is DeVine Wine Bar (1280 S Kihei Rd, Kihei; website devinewinelounge.com); Facebook page is deVine Wine Lounge Maui. Price/cover and drink specials not seen.",
       "start": "14:00",
       "end": "21:00",
-      "barId": "",
-      "townName": "Maui",
+      "barId": "devine-wine-bar",
+      "townId": "kihei",
       "timeNote": "facebook-check"
     },
     {
@@ -591,8 +591,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Facebook listed 14 Dec 03:00-06:00 GMT; converted to HST (GMT-10) as Sun 13 Dec 2026 17:00-20:00. Year not shown on page; 2026 assumed for a Nov/Dec date in the window. Description says 'Sundays from 5-8pm'; conversion is consistent. No conflict with the description. A further listed date (28 Dec 03:00-06:00 GMT = Sun 27 Dec 2026 17:00-20:00 HST) is outside the 24 Nov-25 Dec 2026 window and was omitted. Price/cover and drink specials not seen. Confident name+address match in hawaii_bars_restaurants.csv (100 Kaukahi St, Kihei). Facebook page mulligansmaui.",
       "start": "17:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Maui",
+      "barId": "mulligans-on-the-blue",
+      "townId": "wailea-ekolu-village",
       "timeNote": "facebook-check"
     },
     {
@@ -609,8 +609,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Live music with John Kepa Mahi 'every Sunday & Tuesday from 6PM-8PM' as written in the post (local Hawaii time; no GMT conversion). Posted 'a day ago' (relative to date_seen 2026-11-24). Recurrence through December is not confirmed. source_url is the page URL (no post permalink was captured). A separate undated post saying 'live music EVERY NIGHT 6-8pm' was left in raw_findings.md only, not as rows, and was not used to generate nightly occurrences. No price or drink specials stated. Confident name+address match in hawaii_bars_restaurants.csv: Napali Brewing Co., 4-361 Kuhio Highway, Kapaa.",
       "start": "18:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "napali-brewing-co",
+      "townId": "wailua-house-lots",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -628,8 +628,8 @@
       "verifiedNotes": "UNVERIFIED. Post on facebook.com/GrandNaniloa gave 'December 13th 7-9 PM' (already in local/clock time; no GMT timestamp was shown, so no GMT-to-HST conversion was applied). Year not shown on page; 2026 assumed for a Dec date in the window. Event permalink was not captured (source_url is the page, not a post or event URL). Price/cover and drink specials not seen. Confident match to list row Ka Lihikai (93 Banyan Drive, Hilo; website is the Grand Naniloa dining/bar page).",
       "start": "19:00",
       "end": "21:00",
-      "barId": "",
-      "townName": "Big Island",
+      "barId": "ka-lihikai",
+      "townId": "mokaoku",
       "timeNote": "facebook-check"
     },
     {
@@ -644,8 +644,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -661,8 +661,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -680,8 +680,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Live music with John Kepa Mahi 'every Sunday & Tuesday from 6PM-8PM' as written in the post (local Hawaii time; no GMT conversion). Posted 'a day ago' (relative to date_seen 2026-11-24). Recurrence through December is not confirmed. source_url is the page URL (no post permalink was captured). A separate undated post saying 'live music EVERY NIGHT 6-8pm' was left in raw_findings.md only, not as rows, and was not used to generate nightly occurrences. No price or drink specials stated. Confident name+address match in hawaii_bars_restaurants.csv: Napali Brewing Co., 4-361 Kuhio Highway, Kapaa.",
       "start": "18:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "napali-brewing-co",
+      "townId": "wailua-house-lots",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -718,8 +718,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring date listed on the same Facebook event as Thu 17 Dec GMT; converted to HST (GMT-10) as Wed 16 Dec 2026. Time 18:00-20:00 is taken from the first listed occurrence (3 Dec 04:00-06:00 GMT); only that first time was verified. No cover stated. 30 Dec HST occurrence omitted (outside window). Confident name match in hawaii_bars_restaurants.csv (68-1330 Mauna Lani Dr, Kamuela).",
       "start": "18:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Big Island",
+      "barId": "island-hopper-taproom",
+      "townId": "mauna-lani-resort",
       "timeNote": "facebook-check"
     },
     {
@@ -736,8 +736,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Facebook listed 18 Dec 04:30-06:00 GMT; converted to HST (GMT-10) as Thu 17 Dec 2026 18:30-20:00. Year not shown on page; 2026 assumed for a Dec date in the window. Description says 'Join us on Thursdays'; conversion is consistent (Thursday 6:30-8pm HST). No conflict with the description. Tickets shown as mulligansontheblue.com/magic-show (https added); no price shown. Price/cover and drink specials not seen. Confident name+address match in hawaii_bars_restaurants.csv (100 Kaukahi St, Kihei). Facebook page mulligansmaui.",
       "start": "18:30",
       "end": "20:00",
-      "barId": "",
-      "townName": "Maui",
+      "barId": "mulligans-on-the-blue",
+      "townId": "wailea-ekolu-village",
       "ticketUrl": "https://mulligansontheblue.com/magic-show",
       "timeNote": "facebook-check"
     },
@@ -753,8 +753,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -770,8 +770,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -789,8 +789,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Facebook listed 21 Dec 03:00-06:00 GMT; converted to HST (GMT-10) as Sun 20 Dec 2026 17:00-20:00. Year not shown on page; 2026 assumed for a Nov/Dec date in the window. Description says 'Sundays from 5-8pm'; conversion is consistent. No conflict with the description. A further listed date (28 Dec 03:00-06:00 GMT = Sun 27 Dec 2026 17:00-20:00 HST) is outside the 24 Nov-25 Dec 2026 window and was omitted. Price/cover and drink specials not seen. Confident name+address match in hawaii_bars_restaurants.csv (100 Kaukahi St, Kihei). Facebook page mulligansmaui.",
       "start": "17:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Maui",
+      "barId": "mulligans-on-the-blue",
+      "townId": "wailea-ekolu-village",
       "timeNote": "facebook-check"
     },
     {
@@ -807,8 +807,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Live music with John Kepa Mahi 'every Sunday & Tuesday from 6PM-8PM' as written in the post (local Hawaii time; no GMT conversion). Posted 'a day ago' (relative to date_seen 2026-11-24). Recurrence through December is not confirmed. source_url is the page URL (no post permalink was captured). A separate undated post saying 'live music EVERY NIGHT 6-8pm' was left in raw_findings.md only, not as rows, and was not used to generate nightly occurrences. No price or drink specials stated. Confident name+address match in hawaii_bars_restaurants.csv: Napali Brewing Co., 4-361 Kuhio Highway, Kapaa.",
       "start": "18:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "napali-brewing-co",
+      "townId": "wailua-house-lots",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -824,8 +824,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -841,8 +841,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -877,8 +877,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Live music with John Kepa Mahi 'every Sunday & Tuesday from 6PM-8PM' as written in the post (local Hawaii time; no GMT conversion). Posted 'a day ago' (relative to date_seen 2026-11-24). Recurrence through December is not confirmed. source_url is the page URL (no post permalink was captured). A separate undated post saying 'live music EVERY NIGHT 6-8pm' was left in raw_findings.md only, not as rows, and was not used to generate nightly occurrences. No price or drink specials stated. Confident name+address match in hawaii_bars_restaurants.csv: Napali Brewing Co., 4-361 Kuhio Highway, Kapaa.",
       "start": "18:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "napali-brewing-co",
+      "townId": "wailua-house-lots",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     },
@@ -915,8 +915,8 @@
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring date listed on the same Facebook event as Thu 24 Dec GMT; converted to HST (GMT-10) as Wed 23 Dec 2026. Time 18:00-20:00 is taken from the first listed occurrence (3 Dec 04:00-06:00 GMT); only that first time was verified. No cover stated. 30 Dec HST occurrence omitted (outside window). Confident name match in hawaii_bars_restaurants.csv (68-1330 Mauna Lani Dr, Kamuela).",
       "start": "18:00",
       "end": "20:00",
-      "barId": "",
-      "townName": "Big Island",
+      "barId": "island-hopper-taproom",
+      "townId": "mauna-lani-resort",
       "timeNote": "facebook-check"
     },
     {
@@ -931,8 +931,8 @@
       "sourceType": "feed_post",
       "dateSeen": "2026-11-24",
       "verifiedNotes": "UNVERIFIED (year not shown on page). Recurring football specials: post says they 'start around November 1 and run all day Saturday, Sunday, Monday and Thursday'. No year, price, or named drinks stated. Times as written in the post (local Hawaii time; 'all day'; no start/end clock times, no GMT conversion). One row was written per in-window Sat/Sun/Mon/Thu (17 dates, 26 Nov–24 Dec 2026) rather than a single date-range row; 17 was not treated as excessive. Recurrence through December is not confirmed. This file does not assume holiday closures (e.g. Thanksgiving Thu 26 Nov or Christmas Eve Thu 24 Dec) because the post did not address them. Source is a Facebook reel. Confident name match in hawaii_bars_restaurants.csv: Mamahune's, 3-5920 Kuhio Hwy, Lihue (Wailua); website mamahunes.com. Findings place it at Hilton Garden Inn Wailua Bay.",
-      "barId": "",
-      "townName": "Kauai",
+      "barId": "mamahune-s",
+      "townId": "wailua-kauai",
       "description": "Recurrence through the listed dates is not confirmed.",
       "timeNote": "facebook-check"
     }

@@ -5390,5 +5390,3205 @@
     "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
     "source": "Overture Maps",
     "source_url_or_id": "overture:e2f89ff6-f3c7-4023-add8-4e48d6428c94"
+  },
+  "barefoot-bar-kaanapali": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:6cbb935f-53ea-4e35-89b0-8f335aa31a0f"
+  },
+  "beach-bar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/way/1421424401"
+  },
+  "makai-tiki-bar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:632c83bd-b30f-40b8-8725-ebd891619e22"
+  },
+  "pailolo-bar-and-grill": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:e7250b84-0e6d-4dbe-bdbd-af92376e8294"
+  },
+  "relish-oceanside": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:542d061e-a238-4062-822a-81952351502e"
+  },
+  "the-lanai-at-hokupaa": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:eaa3ffc8-94ef-49be-8703-3f68a4acdc8a"
+  },
+  "wailele-luau": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:b07033f3-ff44-4fac-b6a4-5a179aa33925"
+  },
+  "cliff-dive-grill": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:1ac60ee8-4979-4d19-aa84-0ecd256af803"
+  },
+  "happy-fish": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:41f9da66-0545-4972-baec-2cc9f19db764"
+  },
+  "lahaina-hawahii": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:7cd41736-7186-401a-a006-0f6d16c4c377"
+  },
+  "mai-tai-bar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:9044c9d6-23da-4e2b-8734-da4813fa8a61"
+  },
+  "rocksalt": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:ce52a8ed-9f00-463b-b536-10fb78ca3bbc"
+  },
+  "sheraton-beach-bar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/6374725186"
+  },
+  "the-sandbar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:56d73ee9-55d6-4f28-8630-6d4f6a7f57c9"
+  },
+  "tiki-bar-grill": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4f5e30b3-d4fe-4968-b527-20bfe0583d80"
+  },
+  "tiki-bar-grill-uncle-dale-s": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4527505604"
+  },
+  "ambrosia-martini-lounge": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4a5d4eef-583a-44c8-913a-a8bc41092cf7"
+  },
+  "ami-ami-bar-grill": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:c92d05c6-1fb1-4209-b576-d90ee7b9e3d6"
+  },
+  "calasa-gulch-vineyards": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:f319f0a3-d32a-4b4c-9c51-f595cbd79b57"
+  },
+  "kahale-s-beach-club": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4527314224 | overture:2f60914b-35b0-4088-b914-7437cbeb6c09"
+  },
+  "kahale-s-maui-s-local-dive-bar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:bf03646d-df9c-4d0a-82aa-cf7bbe9ed064"
+  },
+  "life-s-a-beach": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4527314234 | overture:80aa56f7-cbae-4764-9fc8-b2f14fab8abd"
+  },
+  "little-bar-at-stewz": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4795866622"
+  },
+  "south-shore-tiki-lounge": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4527314225 | overture:356e764f-fa48-459f-912b-142f70c87ab7"
+  },
+  "thee-barmuda-triangle": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:26bbb519-0db5-4445-aa53-f707f1a28f77"
+  },
+  "tradewinds-poolside-cafe": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:0527eb5d-e0db-4d8a-9051-3fb5d291188a"
+  },
+  "vibe-bar-nightclub": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:ce4ce013-2cba-4ac1-ae88-eb04bd9e7793"
+  },
+  "west-coast-swing-maui": {
+    "island": "Maui",
+    "type": "nightclub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:44d48256-99ee-40e7-9052-ebecf37bf0a8"
+  },
+  "what-ales-you-taphouse": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:2e9b6c8c-758a-47da-8248-40fc793e27da"
+  },
+  "maui-natural-wine": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d72f627e-88dc-4066-af1c-ebb16321a178"
+  },
+  "pauwela-beverage-company": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:ca374f4d-f571-47ca-ad65-fc9a4a72dff4"
+  },
+  "haliimaile-distilling-company": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:6c2c60f6-e232-49c7-ade0-398b8c9e5860"
+  },
+  "inu-pool-bar": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:df22fe8e-7e39-4f30-9766-7bab7281ceda"
+  },
+  "maui-honolulu": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:7e362219-ad00-4f3e-89d6-3634dfe6a5e7"
+  },
+  "nachos-grande": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:17be7c7e-d64a-4032-b8ca-ca54ab8e2c3a"
+  },
+  "the-beach-club": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/156225326 | overture:e3e39d28-0b73-43e8-a9fd-463b7044e072"
+  },
+  "esters-fair-prospect": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:92298744-07e0-4d05-b0a4-b2be9ee0e7f2"
+  },
+  "the-parlay": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:225d0816-72ae-4f2b-a943-06ff9d758136"
+  },
+  "wai-bar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:b589244a-c4b5-4226-b5ab-92ee4cca8f5b"
+  },
+  "wailuku-first-friday": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:45f4f5e3-542a-4d66-9a18-8454d29e13b7"
+  },
+  "captain-jack-s-island-grill": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/559358180 | overture:5cb46b2a-7390-4705-857a-155d2a7608bf"
+  },
+  "dollie-s-pub-and-cafe": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a586be82-24a4-46dd-a5e5-5324ca497422"
+  },
+  "kolea-maui": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:75d7866b-6b4e-4522-a0f1-3d819a64b3d1"
+  },
+  "maui-brewing-company-kahana": {
+    "island": "Maui",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/3475926791 | overture:d20443b0-6362-4e77-a3bb-a4ef9de97d57"
+  },
+  "ulupalakua-ranch-store-grill": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:1f0b157b-96ae-4b24-85d0-d7d6e307ba2c"
+  },
+  "kahului-ale-house": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/173191552 | overture:9b0d3004-2c1d-4e27-9c63-3fe4aa3e20f1"
+  },
+  "koho-s-grill-bar": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:9bc093ad-4b4f-43de-92d3-8a1d7eedc41e"
+  },
+  "naga-s-bar-and-grill": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:960bc7f4-a84b-4754-9230-3e1fbfaad171"
+  },
+  "nagaz-bar-grill": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:81ae2c04-58a3-412d-ba94-cc03745e6feb"
+  },
+  "student-lounge": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d8bdcafa-f3b5-4cc8-a4e0-8b3dfb0fe3f7"
+  },
+  "the-bistro": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:8e3f828d-6278-425a-84b9-4c2476a82abe"
+  },
+  "beach-club-maui": {
+    "island": "Maui",
+    "type": "nightclub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:bf2e27cc-72aa-4031-852b-2655c503ff55"
+  },
+  "koa-brewing-company": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:81985d44-2e40-4f70-ae26-9d47af8ae3ae"
+  },
+  "moose-mcgillycuddy-s": {
+    "island": "Maui",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4804902039 | overture:d86d79a5-0e65-42b4-bbf7-50807b6396b8"
+  },
+  "club-tropical": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d32080f0-9364-42a5-b6f2-59a239deee22"
+  },
+  "kohola-brewery": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:ecce0426-7bd0-4568-8b72-c44d31afd72a"
+  },
+  "lahaina-sports-bar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:2cca82a0-61ce-4ffa-8020-0cebaee2b144"
+  },
+  "maui-brewing-co": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d7d2ad9c-f1a4-4bf3-8f17-6b7d70ac4fa5"
+  },
+  "ruth-s-chris-steak-house-maui-lahaina": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:943ef095-f005-4e55-9a55-2226fb4e2eb3"
+  },
+  "sly-mongoose": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:75de01f1-9cbb-4e47-abc9-36a6a61ba097"
+  },
+  "tommy-bahama-marlin-bar-store": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:89535414-80b7-454b-8ee3-139218bba1a7"
+  },
+  "bev-tech-of-hawaii-inc": {
+    "island": "Maui",
+    "type": "biergarten",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:8550344e-092c-4e32-a511-a74eb9efe518"
+  },
+  "cow-pig-bun": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4527300923 | overture:6b619842-3a54-4c7f-bd46-7b7292842536"
+  },
+  "devine-wine-bar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/14372021544 | overture:f577d921-fcb1-4739-87e7-baeca0dd6914"
+  },
+  "diamonds-icebar-grill": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/8423651153 | overture:e4d31e58-3bce-4e4e-9fa9-7107057035e8"
+  },
+  "dina-s-sandwitch": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:aadc7491-ebb5-4340-83af-b6744394e033"
+  },
+  "estrada-pacifico": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:70fc98ae-b498-4672-b3b8-c9ebc2d55148"
+  },
+  "gilligan-s-bar-grill": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/447941403 | overture:7fa194db-dc22-42e2-abb7-2a742c8ddacc"
+  },
+  "gilligans-bar-grill": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:47a186bf-8361-411d-9a5e-b6c3a8563618"
+  },
+  "hawaii-island-mambo": {
+    "island": "Maui",
+    "type": "nightclub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:c178b09c-ae73-4e80-afef-2c78e87f2767"
+  },
+  "kahales": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:362f2e7e-3e77-4cd1-8914-015e82078a06"
+  },
+  "kamaole-beach-club-kihei-maui": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:dc8be0a7-5b7e-4232-b7cc-ba034f628dca"
+  },
+  "maui-brewing-company-kihei": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/456472417 | overture:b418bd4d-e70a-4ac1-b7c3-b3c1a5e37a8a"
+  },
+  "maui-hard-seltzer": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a704281b-798a-4eef-b423-78fe7b2f5843"
+  },
+  "roasted-chiles": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/8419817470 | overture:db1425ba-4cb7-4556-9fd0-30b090bfefb1"
+  },
+  "ruby-tuesday-kihei": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:3ae60081-a2d0-4879-9ea6-cdbbf61cda31"
+  },
+  "kauakio-bay": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:824e6884-79bc-4d62-a5ba-a41d004beee8"
+  },
+  "da-vine-art": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:496357a6-39ed-4827-9b09-75c34f870747"
+  },
+  "milagros-food-company": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4527357845 | overture:13d15921-544d-499b-a007-7469d0a9e43c"
+  },
+  "paia-cafe": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4799952096 | overture:8ec155dd-0831-4fea-bbf9-28428fa1c9aa"
+  },
+  "tante-maalaea-harbor-restaurant-bar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:9eac022f-7e60-445f-8cec-80fa02450e96"
+  },
+  "makawao-public-house": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4464030789 | overture:2e4161de-2bd5-4978-a938-d0e0b66aae3a"
+  },
+  "stopwatch": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4592196476 | overture:9aef0342-e096-4d6e-b01c-5e34d0592bea"
+  },
+  "waikulu-distillery": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d12a6d24-d058-43f4-9b94-766ab307ce7c"
+  },
+  "the-red-bar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:bb634d13-c48d-4a79-aff1-e0d76212a611"
+  },
+  "tiki-bar-west-maui-mermaid-lounge": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:1bb84530-7800-4867-aab0-c1a56a0edff9"
+  },
+  "hawaii-sea-spirits-organic-farm-and-distillery": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4fd1d911-ac04-4252-8548-51f23536f210"
+  },
+  "the-hawaii-sea-spirits-organic-farm-and-distillery": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:0d4d5371-9184-4b6f-94d9-cd2c5f73db6b"
+  },
+  "ulupalakua-ranch-store-grill-omaopio": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:8303a962-150d-4e2b-94e5-b9be814ceafc"
+  },
+  "cambodia-cici-bar": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:257da8b3-370b-4ea3-91ae-7e444e8f4f6d"
+  },
+  "castle-karaoke": {
+    "island": "Maui",
+    "type": "karaoke",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:9fb940e3-9842-48f9-9ad2-4d802633ca81"
+  },
+  "club-a-ga-c-karaoke": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:b2bb5c9f-21c8-4787-9019-fe4a4e7d190b"
+  },
+  "club-koa": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a1cd54b3-e08b-4d2f-a7a4-4091a8127f91"
+  },
+  "club-koreana": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:f1978b8a-3c32-4bae-a2fa-e44124eb52fc"
+  },
+  "da-babooze-bar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:f06eac52-30a8-4f49-9dbc-b4e803a87663"
+  },
+  "foreela-entertainment": {
+    "island": "Maui",
+    "type": "nightclub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d5fe4008-3c51-4510-b8d6-6921859a7a4c"
+  },
+  "green-leaf-sports-bar-grill": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:895183a0-44ae-4dbf-9bb3-98493fcb9831"
+  },
+  "guava-tree-bar-grill": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:da8f44c5-8490-4717-8886-2e423d94cd42"
+  },
+  "k2-bar-and-grill-maui": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:7d822c12-e259-4b87-af2e-a40f09834dc6"
+  },
+  "l-ava-sports-bar-and-karaoke": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:6461f566-f0d6-4d2c-9907-8000d517f0af"
+  },
+  "paradise-beverages": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:99fb8718-58aa-49b4-bc9c-dc64e6c1f09c"
+  },
+  "poni": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:8a072499-d9a9-453d-a649-e75be938ec4d"
+  },
+  "sandy-s-lounge": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4e62dd12-518c-4fd4-8a08-b97930a5fa46"
+  },
+  "seven-pools-lounge-hostess-bar": {
+    "island": "Maui",
+    "type": "karaoke",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4b1d0877-bd29-4285-8b27-e0c486282806"
+  },
+  "tokyo-lounge": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:096403da-a46e-4a45-83b9-ed842df82600"
+  },
+  "watercress-lounge": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:76f191eb-0cb8-4a0a-ae50-bc1545872622"
+  },
+  "lahaina-brewing-co": {
+    "island": "Maui",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/14379047005"
+  },
+  "lahaina-brewing-co-upcountry-taproom": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:eb75938e-0e1b-4ec2-a7cf-96563a570c66"
+  },
+  "mahalo-aleworks": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:2309f2d6-9997-44d9-878c-08832012cad0"
+  },
+  "upcountry-sausage-co": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:7e2c3f37-d1ea-457a-8e07-c6c334711730"
+  },
+  "tedeschi-vineyards": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:9f041acb-3a8b-409d-82ef-7b6e52f7ce28"
+  },
+  "ulupalakua-ranch-store-grill-pulehu": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d56e791d-4bf7-432a-9dd6-573451841ec5"
+  },
+  "hang-loose-lounge": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:47530db5-e2ee-4f39-aa8f-aa2543feda67"
+  },
+  "hawaiian-airlines-premier-club": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:165ef2d3-a465-4ee7-89c9-f3444ad56c4b"
+  },
+  "kiawe": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:cb49c985-432e-4980-851f-2d1268388d10"
+  },
+  "stinger-ray-s-tropical-bar-grill": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a3893c94-679f-46ae-a92b-c86bc6fc9a45"
+  },
+  "wow-wee-maui-s-kava-bar-and-grill": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:080dee50-f07d-4cdb-8c47-538150e95cc0"
+  },
+  "spanky-s-riptide": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:272e3784-40db-4964-800c-85110b47a244"
+  },
+  "timba": {
+    "island": "Maui",
+    "type": "nightclub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4593db58-669f-4646-8861-df4588e0e31d"
+  },
+  "alaloa-lounge": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:7e68b637-f4f4-4640-9c8f-9f7e51e304f0"
+  },
+  "cane-canoe": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:e504fd1e-5ab5-48dd-806d-1c45a1c0e9ab"
+  },
+  "champagne-hale-at-cliff-house": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:47b1efc4-9405-4c15-a192-8c2c55719f57"
+  },
+  "hana-hou-bar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:3940fbc6-5fd2-4640-bd02-f0c3a7777faa"
+  },
+  "sea-house-restaurant": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/way/239690787"
+  },
+  "the-hideaway": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/13023058589 | overture:0c3434c5-6d36-491f-bffc-66b414edf85e"
+  },
+  "mauiwine": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:0f1aff68-b335-4762-b7aa-ca1cce390d08"
+  },
+  "ulupalakua-maui-winery": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a0787132-8a5e-41c4-8b87-878771f43e67"
+  },
+  "ama-bar-grill": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:7235d594-7038-47b4-b734-57ee008b0fdd"
+  },
+  "botero-lounge": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:7c3763ed-69cd-483b-9516-8d38c21a8168"
+  },
+  "bumbye-beach-bar": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:2c7c508e-b519-4b8f-a7a3-7f428b2118ea"
+  },
+  "cheeseburger-grille-tap-room": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/8023783829"
+  },
+  "coladas-maui": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:f7af223e-5608-4c83-90e1-b735f2d65556"
+  },
+  "four-seasons-club-lounge-8th-floor": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:bd3e748b-3d68-4cfb-aae4-d569681b7774"
+  },
+  "kai": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4bf7d725-6508-4f80-bf8f-4768886d4981"
+  },
+  "kapa-bar-grill": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:3923aa2c-db14-4b4c-a592-6c87b25fdb91"
+  },
+  "kohola-brewery-wailea-ekolu-village": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:f3bfa43b-c842-499c-b2d2-d3e099b71366"
+  },
+  "lahaini-brewing-co": {
+    "island": "Maui",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/14379891338"
+  },
+  "lehua-lounge": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d9e42b53-3667-45ad-8fae-c867acc74b0b"
+  },
+  "lobby-lounge": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4708d469-fc78-434a-9c78-c21c6e8372c8"
+  },
+  "luana": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:2e0582b3-28f9-4cab-83e8-7ff9323cc62c"
+  },
+  "manoli-s-pizza-co": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/2873413214 | overture:4294e921-1b24-4f29-bca9-9606eeecaa52"
+  },
+  "mulligans-on-the-blue": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/448757816 | overture:5b5fcfe6-3c71-4596-a093-0a7b3ad5abcf"
+  },
+  "olivine": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:35cd3474-b077-4536-b799-373ca8773c42"
+  },
+  "pint-cork": {
+    "island": "Maui",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/7238125668 | overture:3d425173-3936-4278-9840-3f887da0ec16"
+  },
+  "tapas-21": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a7d30468-c71f-43c6-85fc-3e5daebdba08"
+  },
+  "tikehau-lounge": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/14379891336 | overture:1c129344-c027-4d28-b3b9-4f2287a1dbe8"
+  },
+  "tommy-bahama": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/8023783827"
+  },
+  "tsunami-nightclub": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:1835923e-b740-4bf1-8110-bcca77464440"
+  },
+  "waikiki-brewing-company-wailea-ekolu-village": {
+    "island": "Maui",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:0d7d995b-ad74-4e0c-ab46-3347a9be6540"
+  },
+  "cabanas-tapas-cocktail-bar": {
+    "island": "Maui",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:550cb057-86ea-4c1b-a0c9-069a203fb5f9"
+  },
+  "down-the-hatch-maui": {
+    "island": "Maui",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:9abba4fc-0857-47b8-bbd8-b3352895dd27"
+  },
+  "johnny-s-restaurant": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:3635c903-e912-46f3-beff-cc53a8ee81fc"
+  },
+  "tuesdays": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:1383f514-5fe0-45da-955b-0778060669a4"
+  },
+  "aka-ula-lanai": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:7048cb7c-b7c4-4f5f-a71e-c6977199b16a"
+  },
+  "aloha-wine-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4548602989 | overture:dfd4d4b5-a02a-40c7-976e-90e62aed85e8"
+  },
+  "beachside-at-lava-lava": {
+    "island": "Hawaii (Big Island)",
+    "type": "nightclub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:188eef4c-d45b-4af0-b50b-9cce8e9143fe"
+  },
+  "buzz-s-sand-trap": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:c20147e7-e8dc-47eb-8a24-e978c79f748f"
+  },
+  "clipper-lounge": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:542a33e9-e78f-401e-8531-143519d4ce74"
+  },
+  "fosters-kitchen": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/7836152001 | overture:75c931e2-2dda-4b83-9e3e-6ebac415694e"
+  },
+  "hilton-waikoloa-pool-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:8bdc0d21-2f3e-4f5a-a2a6-78ca861b6ef9"
+  },
+  "kohala-pool-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:ee055e13-b085-4b4d-a743-497e823cf563"
+  },
+  "kona-pool-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/way/364438337"
+  },
+  "kona-tap-room": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/3684861841 | overture:5023b69c-8e1e-41f1-8535-424685fd1e78"
+  },
+  "lagoon-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4553480637 | overture:2165b9b0-c2ff-4652-85b3-7893919608d0"
+  },
+  "nalu-s-bar-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:7923d2fb-bad8-4cb0-ab21-24a3001eddd0"
+  },
+  "patina-hawaii": {
+    "island": "Hawaii (Big Island)",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:50d09d31-e5c1-4d68-b273-0d1aea308467"
+  },
+  "roy-s-waikoloa-bar-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:dbd1ff5f-285d-41f5-848e-c00fa49e4c8e"
+  },
+  "the-bistro-at-waikoloa-luxury-cinemas": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/10742733009 | overture:fb567dbb-7922-4677-b5ba-bd53726842fc"
+  },
+  "tommy-bahama-marlin-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:33977efd-0485-4f7f-9032-66ced78fd285"
+  },
+  "tropics-ale-house": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/1599537709 | overture:81bb119f-606c-4fca-b7d5-c1f24dc51156"
+  },
+  "akaka-falls-winery-big-island-hawaii": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:b7403086-e77f-4eff-8397-1faa473ec3a9"
+  },
+  "into-the-blue": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:707166a4-1cab-4e36-91f8-83bd67082dae"
+  },
+  "amigos-cantina": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:58bf6af8-7ae0-447a-afb4-23ff7449fec8"
+  },
+  "aunty-yong-s-place": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:dd6a6674-28b3-4a32-becb-5202fdc536fb"
+  },
+  "bamboo-garden": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5221085170 | overture:bc1c4bbb-ca1e-4be9-a5cb-d9c5f62fe11e"
+  },
+  "bay-front-coffee-kava-tea": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:cb933fda-9825-4988-bf51-f2be5c656b5d"
+  },
+  "brew-hawaii": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:9220b775-9bb3-4d10-97c0-8eaf72de4510"
+  },
+  "cafe-pesto": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4429607876 | overture:2c9ea49a-d2c2-47d6-a0c2-fdc059be035d"
+  },
+  "crazy-grandmaz": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:e8d96cd8-1895-400c-a636-d785213b0d70"
+  },
+  "cronies-bar-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/13018787545 | overture:ef53aee2-72fd-4735-9d0b-61e314743aa2"
+  },
+  "hale-hookah": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:809e7098-a7a4-496f-b3f8-39468fa2a586"
+  },
+  "hale-kanakapila": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4426057898 | overture:0e5a7f6a-be27-47f1-b81a-df33484deaf3"
+  },
+  "hawaiivoicektv": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:acef20e4-16a9-40e8-96a5-985a28da2188"
+  },
+  "hilo-taproot-cocktail-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/14121800670"
+  },
+  "hilo-town-tavern": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d8b27ac9-9b64-430d-aa5f-7365c589d126"
+  },
+  "jackie-rey-s-ohana-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5461390822 | overture:10e40ea2-8a45-4383-8904-daed618af7a2"
+  },
+  "mohalas-fish-chips": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5465865428 | overture:eec0f84f-b9af-4d59-a60d-26064bfcaa6e"
+  },
+  "mom-s-hilo": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5215726031 | overture:c675f21a-ecbe-4d0b-81a4-a69a1976b0e5"
+  },
+  "pineapples": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/372441159 | overture:465fdae5-4923-4a20-897d-73db1a2060a6"
+  },
+  "spanky-s-bar-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5221089716"
+  },
+  "the-booch-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5214871328 | overture:bd3389c6-c54d-4dd8-930e-6fbd26616842"
+  },
+  "the-hidden-nene": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/14121773433"
+  },
+  "the-temple-kitchen-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/3564793812 | overture:a56b907f-4b82-4f46-a2f1-4fcb830912f4"
+  },
+  "honokaa-public-house": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:05ce998f-b4f1-4227-9193-b0485f9ea186"
+  },
+  "the-mermaid-lounge-beauty-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:7e400742-a77f-4f07-b1e7-fee7035927dc"
+  },
+  "copper-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:c2ccbaed-e326-482f-95be-969cf001183e"
+  },
+  "manta": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:ed96e810-f062-4fc6-983b-de07234f4a4d"
+  },
+  "sandbar-mauna-kea": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:aebc9cac-072a-4d1a-b06b-4882d913bf96"
+  },
+  "a-bay-s-on-ali-i": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:762bae6b-02ce-4344-8c3a-68a007567831"
+  },
+  "aloha-vibes": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:971072b1-466f-49fd-b19b-25a62e3c4f49"
+  },
+  "citizen-irish-publik-house": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:1223adfd-b599-44d6-b626-aea9ba30ebbf"
+  },
+  "da-shark-shack": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/12721886338 | overture:ae57c793-bc16-4b41-b9b3-a72fbf931ec4"
+  },
+  "don-s-mai-tai-bar-restaurant": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:cd270123-dce4-483e-b47b-09577dc00aa1"
+  },
+  "dons-the-beachcomber-mai-tai-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/9242074484"
+  },
+  "foster-s-kitchen": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/7759292120 | overture:5ac0107b-a240-48c6-9125-65f690757bbd"
+  },
+  "gertrude-s-jazz-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a0553a34-1aa2-48b1-a794-db461ed05bb1"
+  },
+  "humpy-s-big-island-alehouse": {
+    "island": "Hawaii (Big Island)",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/687906612 | overture:ef7d2971-4912-4b3e-9345-242bcabc7f7d"
+  },
+  "kona-canoe-club": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:b3e9f2b0-509b-4a0f-8b51-f8bed7b6532d"
+  },
+  "laverne-s-sports-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:9e4ef9b4-9e35-44e6-92dd-da984e187337"
+  },
+  "mask-querade-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:2ed12b76-c5a9-445f-9344-0f3015b9d62a"
+  },
+  "papa-s-tapas": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:42057812-f5fe-4db1-97bc-c89026eb93f3"
+  },
+  "sam-s-hideaway": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:3e017be3-3a4e-4ec0-86cc-6671071bc77a"
+  },
+  "the-temple": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4321514691 | overture:a04725fa-51fe-48c3-81a8-fab5842beb83"
+  },
+  "tj-s-pau-hana-hale": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:9811bd8d-d1e8-41fe-911f-12549a36b7cc"
+  },
+  "fairway-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/7885794428 | overture:9e85f652-c7ed-496c-b66e-b5023c3529b1"
+  },
+  "kim-s-at-hilo-muni": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4c0fc531-91a4-44db-9499-45368c8b3868"
+  },
+  "the-lounge-university-of-hawaii-hilo": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4f59dcc6-1f39-4e10-a0cf-6cb45f86a163"
+  },
+  "club-at-hokulia": {
+    "island": "Hawaii (Big Island)",
+    "type": "nightclub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:fc9f59ad-8aaa-49a7-aaa4-5490863fef22"
+  },
+  "anwar-boss": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/8210099425"
+  },
+  "12th-hawaii-distiller": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4c71f390-852d-4363-9b9e-1c6ac433d630"
+  },
+  "barcode-karaoke": {
+    "island": "Hawaii (Big Island)",
+    "type": "karaoke",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:1868d4de-8aa1-4872-95db-90cb65b766ab"
+  },
+  "big-daddys-pupus-beers": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:599ec616-c415-4e32-84b9-ac66f21cf804"
+  },
+  "big-island-hogs": {
+    "island": "Hawaii (Big Island)",
+    "type": "nightclub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:ba3b9d9a-2e83-4332-a450-34eead1bb7a2"
+  },
+  "big-kahuna-beach-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/13832172761 | overture:9def0ef4-c0b9-4c9f-b5fa-632046cb862a"
+  },
+  "billfish-poolside-bar-grille": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:68092b43-df43-466d-8de0-45aae385dad0"
+  },
+  "cheeky-tiki": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/14124250047 | overture:fa7dd565-ed48-4474-bbce-70d227705455"
+  },
+  "cheers-tapas-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:733dc85c-907b-4099-87d9-03b73fbb5a47"
+  },
+  "dizzle-s-karaoke-lounge": {
+    "island": "Hawaii (Big Island)",
+    "type": "karaoke",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:3cb8c81e-4859-498f-9f52-cbaa8bfebb3c"
+  },
+  "dolphin-spit-saloon": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/8287689028 | overture:1f3427bd-0ba9-411d-bc9f-328d3f628d7f"
+  },
+  "dolphin-spit-saloon-kailua-kona": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:5800f797-2ad9-49a4-bc16-95f60ba900c5"
+  },
+  "elite-property-management-services": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:76493ecb-14b5-4ae5-8628-92ad4eedfedb"
+  },
+  "kona-brewers-festival": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d0a7cba0-ca1f-4c26-b3c1-5826c245f428"
+  },
+  "kona-brewing-co-brewpub": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:fe127d95-44ba-4a9f-b23c-6a3a6fd4d1c3"
+  },
+  "kona-elks-lodge-2616": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:67f0262b-1194-432d-a8f4-df0a47c477eb"
+  },
+  "kona-pub-brewery": {
+    "island": "Hawaii (Big Island)",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/3711339490"
+  },
+  "mad-marlin-sports-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:9475a022-016d-4475-9cc6-8bab1ab08668"
+  },
+  "my-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/10220845717 | overture:3857651c-ca5f-430b-9171-1e92dc8128f3"
+  },
+  "ola-brewery": {
+    "island": "Hawaii (Big Island)",
+    "type": "biergarten",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/9316853809 | overture:623bd6a5-a7da-4eec-987a-b97c3c200f1e"
+  },
+  "paradise-brewing-co-tap-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:794dc0ff-b090-4cf6-adf7-0c63f2d14bbe"
+  },
+  "privateer-s-cove": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5211586611 | overture:ecba9c52-26f8-4890-80de-7177b5b485ef"
+  },
+  "rockstarz": {
+    "island": "Hawaii (Big Island)",
+    "type": "nightclub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:6bdb4b93-465c-4f74-a9c0-e69d26ee01f6"
+  },
+  "spinners-kailua-cantina": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:bab51349-77df-41de-8c11-701d99ce22c1"
+  },
+  "starz-karaoke-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "karaoke",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:f03997df-89b7-4d86-8788-4b79ea0f3f46"
+  },
+  "sunflower-karaoke-bar-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:1f0b974d-ab21-4f73-8ab6-6ffac07e8cb5"
+  },
+  "xfactor-sports-bar-lounge": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:bd9765d3-671e-43ed-a1b5-30666a927daa"
+  },
+  "uncle-robert-s-awa-bar-and-farmers-market": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/6131833385"
+  },
+  "teshima": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/10224569352 | overture:d528d6e9-c185-49df-a579-a0c35295b08b"
+  },
+  "the-hi-dive-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:0f0801a0-13bc-48f0-a820-1aa18748b9f3"
+  },
+  "ecstatic-dance-movement-retreat": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:3c0d67b7-ce78-4996-b322-dd8ccee01305"
+  },
+  "beach-tree": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5132030276 | overture:518d18de-62bc-4b84-bb2b-7e0cef80c603"
+  },
+  "hualalai-grille": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5132030281 | overture:aaae080b-be47-4320-8f25-ae5c6d534c2d"
+  },
+  "residents-beach-house": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5132030278 | overture:115f83b9-63eb-465a-8e4f-ec44ebb65a52"
+  },
+  "shipwreck-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Uberall)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:6ae8a2d2-2d5e-4ad8-a830-b7e106bb4a50"
+  },
+  "talk-story-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Uberall)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:15fc9bee-1cfe-47de-ac50-3253c54eb24a"
+  },
+  "kuleana-rum-works": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:3151d0a5-7bd3-47d3-b2a3-ca56bd81f9ab"
+  },
+  "alibi-tavern": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/11639398472 | overture:e493adea-9a9d-4fad-a8bc-97e5d51aee9b"
+  },
+  "alibi-tavern-keaau": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a870d29d-bb7a-4221-acd9-5b08bed52a9d"
+  },
+  "hawaiian-airlines-lounge": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:c87873b8-89b8-4732-8c87-a37a0be9b120"
+  },
+  "laniakea-cafe": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/152233004 | overture:7f3b7a53-3ad5-44e0-98d7-a7a6c86e1466"
+  },
+  "korner-pocket-sports-bar-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a6cc07b5-32e9-4666-b502-953d7885ce65"
+  },
+  "aloha-vista-bar-and-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:9063f4af-4653-4d3e-b2a2-1e2e5da0f21b"
+  },
+  "holua": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/10218483378 | overture:c8ed35bc-2961-44be-b431-16a1f1db75ba"
+  },
+  "kona-wine-nights": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:eac98dd2-8a13-485e-baa5-2e8e8de1e95e"
+  },
+  "manta-ray-bar-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:1ca49332-435f-430d-a627-dc9c94a62890"
+  },
+  "piko-outrigger-kona-resort-spa": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a17a3eb2-60f9-49d4-9a5e-4eef3bea35fa"
+  },
+  "sunset-terrace": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/12319458099 | overture:eed71de2-efc7-4df6-afd6-0f33c63e7c6a"
+  },
+  "the-view-bar-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5452183621 | overture:60915247-e4fd-49b1-8a08-9eeb702aaed0"
+  },
+  "tropics-restaurant-taphouse-kona": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d741e5ab-6f99-4577-876c-158c0b24dfcc"
+  },
+  "tropics-tap-house": {
+    "island": "Hawaii (Big Island)",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4370557288"
+  },
+  "voyager-47-club-lounge-at-outrigger-kona-resort-spa": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:c981e789-0818-443b-8164-c224b83d5a34"
+  },
+  "big-island-brewhaus": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4334919489 | overture:d46c569c-ddca-426b-bfee-22b2980d40b9"
+  },
+  "big-island-brewhaus-kuhio-village": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:20d856cf-4462-4de1-93be-ece44fece482"
+  },
+  "dom-de-luca-s": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/8329428753 | overture:a0167599-c1da-440c-8cd2-e8bc21fec087"
+  },
+  "the-fish-the-hog-market-cafe": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5460738922 | overture:45673bb7-0280-4fcd-9041-528a24233533"
+  },
+  "the-hualalai-canoe-club": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5132030282"
+  },
+  "beach-tree-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:c15b3cb9-a442-4855-8293-c9ec51becf6d"
+  },
+  "hualalai-grille-makalawena": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4453ba38-7976-4048-b975-a5294a957ead"
+  },
+  "hale-kai": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/13158970701 | overture:b26ac7cb-7d07-4dde-b344-effd08a2644e"
+  },
+  "honu-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:bcc29216-86dc-45c6-879f-f80da2eabeb5"
+  },
+  "island-hopper-taproom": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:253d06db-8370-4096-881a-68a211b78e89"
+  },
+  "luana-lounge-mauna-lani-resort": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/13158970803 | overture:93580a34-ae07-488a-b602-4c16103448da"
+  },
+  "tommy-bahama-mauna-lani-resort": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/7828739872 | overture:5fb7c126-3f84-4eee-9b5f-e0bff386f811"
+  },
+  "club-rose": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:3f99398e-aa3d-4944-ab35-d20823a26948"
+  },
+  "coqui-s-hideaway-restaurant": {
+    "island": "Hawaii (Big Island)",
+    "type": "karaoke",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:18c46f2e-a922-424c-8120-ba9b0be57f83"
+  },
+  "east-side-hilo-bar-and-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:7a0dff35-7a07-4f27-9145-f3a6f9772e7a"
+  },
+  "hilo-bay-cafe": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/461624038 | overture:6ae7b9eb-5cef-4591-a607-72e9a750ecc9"
+  },
+  "joann-s-lounge-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/11639291857 | overture:c8f99300-5194-4a42-88c9-22d74f125430"
+  },
+  "ka-lihikai": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/14024858142"
+  },
+  "margarita-village": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:e9bc8402-a92c-499d-8950-769636cd020c"
+  },
+  "sakura-restaurant-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5460596821 | overture:ce669bbc-0c75-4ec0-b1ab-64fe5166e48e"
+  },
+  "waioli-lounge-castle-hilo-hawaiian-hotel": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4eaccf18-857a-4870-8453-9c5c8b6d0ba1"
+  },
+  "ka-anapali-tiki-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:f381bf9c-4fc1-4323-86b6-668d8d11074f"
+  },
+  "scullys-pub": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:47891fb8-209a-4af9-9b42-dd6414da0cb8"
+  },
+  "the-cock-inn-cockfosters": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:c3a6d693-c61d-43ac-9592-8c7ad97b0ac3"
+  },
+  "kaleo-s-bar-and-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:becd5ccd-ed42-4cf6-b98f-b3f1f0ad5a05"
+  },
+  "anytime-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:7e60ea81-37e5-42ea-817f-762e40b7113b"
+  },
+  "kaleo-s-bar-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4393999790 | overture:3dc041c5-73a4-490d-ba7d-691d17fb05f4"
+  },
+  "koa-s-lounge": {
+    "island": "Hawaii (Big Island)",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:64bb0b56-5260-448c-bcaf-5698f8420cc8"
+  },
+  "lava-shack": {
+    "island": "Hawaii (Big Island)",
+    "type": "nightclub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/11639370822"
+  },
+  "luquin-s-cantina": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/way/262143819"
+  },
+  "marzo-s-country-sports-bar-grill": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:e019db1f-2b68-43db-ad7f-7446a2fc88f9"
+  },
+  "smash-daddy-s": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:6c6c2c29-2a40-4fec-8f3d-5df4a1961d9c"
+  },
+  "the-lei-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:9274336a-c66f-42a9-913a-4cb265ddcb79"
+  },
+  "hwy-200-saddle-road": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d9c57f77-382c-40ba-8e06-dc2c91dd442c"
+  },
+  "south-point-hawaii": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:08b26134-3f3c-4eb8-bc27-e7d25f660096"
+  },
+  "big-island-meadery": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:de6b8f6c-7579-4092-8b28-dee2a6df183b"
+  },
+  "wailuku-brew-works": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:62e53d51-f110-4c5c-baa6-2a874a3cab47"
+  },
+  "lanikai-brewing-company-volcano": {
+    "island": "Hawaii (Big Island)",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4682627597"
+  },
+  "uncle-georges-lounge": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/9241878519 | overture:bd303462-0570-42db-ae45-3468d84673d8"
+  },
+  "volcano-winery": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:1749805d-8f78-4644-8147-897a0bd8009c"
+  },
+  "lava-zone": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a00e20ea-3b6c-41d2-bad1-928e191e3c5c"
+  },
+  "big-island-booch-kombucha": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:e1ec0486-4f19-41da-a7fe-83b590139ab7"
+  },
+  "hale-inu-sports-bar": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:09e7d596-d3ed-4377-bcd5-79b11be7073a"
+  },
+  "hilo-axe-lounge": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d2eea54f-1160-4661-8a93-a957c16909af"
+  },
+  "hilo-brewing-company": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a8e5be05-bbee-4624-949a-8cee5d9ecc09"
+  },
+  "ola-brew": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/7841882487 | overture:762295e2-f113-49b6-a9c6-84644b7083cb"
+  },
+  "peggy-s-lounge": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:5f33995b-c90d-48af-943e-31136f037660"
+  },
+  "the-spirit-of-hawai-i": {
+    "island": "Hawaii (Big Island)",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:05b91f7f-a21c-4d11-b232-02630393073d"
+  },
+  "lanikea-cafe": {
+    "island": "Hawaii (Big Island)",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/7948569289 | overture:5c1dbf67-9dfd-47a4-afe3-1a534e7bf25c"
+  },
+  "alibi-tavern-keaau-waipahoehoe": {
+    "island": "Hawaii (Big Island)",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:f75f99fc-5b1a-442a-aad8-082d9097cb81"
+  },
+  "cabana-bar-grill": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/1216697435 | overture:b988b7f1-eae4-4d8f-ab20-c23dac344760"
+  },
+  "captain-s-bar": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/694420039 | overture:f66ea9ca-9d91-4acb-b671-488f54a5d1cd"
+  },
+  "club-lounge-at-the-grand-hyatt-kauai-resort": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:f53538cf-7210-4d30-a0e4-15c9f39c4e8a"
+  },
+  "honu-bar-poipu": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/327320464 | overture:fa012943-1287-4701-90d6-4bd201e69916"
+  },
+  "honu-cove-bar-grill": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:e10df3c5-d038-42f2-8bc1-26a92e143d54"
+  },
+  "imu-bar-restaurant": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a6fe54ed-2cc7-414b-b89d-0dafb0c86b6a"
+  },
+  "kalapaki-joe-s": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/953592740 | overture:c90cdab5-3f1f-4f94-8598-19da319bf561"
+  },
+  "kukuiula-club": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d5de5de3-8d44-4795-a9f4-b8521ac38e4c"
+  },
+  "lava-s-on-poipu-beach": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5055098783 | overture:01dd7a0e-f348-4a1d-a47f-3386c1b63e77"
+  },
+  "scotty-brown-s-restaurant-and-bar": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/13235711024 | overture:d7393ddd-9b41-4042-b367-2288e02b49e7"
+  },
+  "seaview-terrace": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/14050355601 | overture:84b9d51e-6993-4334-9b00-a451576edb4c"
+  },
+  "stevenson-s-library": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4ea9affa-1f1b-4461-93d5-4291e073f0f8"
+  },
+  "aloha-juice-bar": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/464851202 | overture:26a52d61-4894-48bb-b67a-96fffd71524a"
+  },
+  "bar-acuda": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:93280256-8d11-425e-9fcc-24387fdbcf4e"
+  },
+  "iti-wine-bar": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:904f37e1-fed9-455c-9156-486662abc6ca"
+  },
+  "kalypso-island-bar-grill": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/1297465534 | overture:1b5cbae5-aeae-4b33-ad48-718f4d01ddee"
+  },
+  "tahiti-nui": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/6087488487 | overture:2afc04ca-3a3c-4627-bce6-988fd89f3da8"
+  },
+  "driftwood-bar-and-grille": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:094f2a22-e0aa-4074-bc24-9634bcce39d0"
+  },
+  "hawaiian-airlines-premier-club-hanamaulu": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:f3784171-f7e3-41ee-b8f8-3b68130b32c3"
+  },
+  "mea-inu-beach-bar-and-grill": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:17ac6f81-681a-4407-b07a-22d7fc4fa050"
+  },
+  "shutters-lounge": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:40326f7b-4a78-4712-afd5-e46967dbfc4c"
+  },
+  "stinger-ray-s-tiki-bar-lounge": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/14410012312 | overture:a563ad21-6798-45cd-861a-7544a4f5ee85"
+  },
+  "backyards-bar-grill": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a784b80f-fd0e-45c7-923c-f4b3df0a198b"
+  },
+  "big-wave-dave-s-bar-and-grill": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:b714e017-442d-45f6-91f3-4bca89aade7f"
+  },
+  "kauai-bar": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:fc7c6f32-9885-482e-b964-fb6325591bc0"
+  },
+  "la-hiki-ola-kava-bar-kauai": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:04af0b00-4e25-4dbb-8b1b-aa4dd6ee51dd"
+  },
+  "mariachi-s": {
+    "island": "Kauai",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5541677588 | overture:686e0c42-11fe-49dc-868b-6004451acba3"
+  },
+  "the-local-kauai": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:f9f4c115-c210-4ddf-bec6-25149aa7f364"
+  },
+  "avalon-gastropub": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:6ecceef0-48c1-4161-81f2-e7633d9bc429"
+  },
+  "palate-wine-bar-reataurant": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/6163033385 | overture:1940abbe-f294-49f3-a7f7-0a0f798c6a0f"
+  },
+  "the-bistro-kilauea": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/3743431054 | overture:b0a612e7-3a77-4408-900d-cb8e8f8180fd"
+  },
+  "friendly-waves": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:cc64eda0-8a64-4cc7-b4f2-2aa7993cf6d1"
+  },
+  "kauai-island-brewing-co": {
+    "island": "Kauai",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/14396850343"
+  },
+  "makai-grill-bar": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:54c1396f-1a1b-4743-8c93-fe47da70dd8a"
+  },
+  "mucho-aloha-brewhouse": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/14404641403 | overture:01fc743f-1de2-45b2-bc97-a85ba5d9318a"
+  },
+  "the-tasting-room": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/364833399 | overture:148ceb2e-927d-402e-b2f9-cb016e9edf53"
+  },
+  "grand-crew-wine-merchants": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:e340bae3-1ecb-4ead-b25c-572aa7e574e0"
+  },
+  "kauai-beer-company": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5809717554 | overture:0bc96e24-0331-4b5f-8eb9-07c529bf6f46"
+  },
+  "bubbles-below-scuba-charters": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:3d037a1d-1420-424a-ac64-fd9231037dd8"
+  },
+  "drift-kauai-restaurant-bar": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/13988928102 | overture:6b8ab9aa-4065-4614-a3d3-a37b11b3387a"
+  },
+  "lilikoi-bar-and-grill": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:2e43e625-5c4a-42fc-b51a-e8d75a4124ab"
+  },
+  "nawiliwili-tavern": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a3354bf2-3805-40e0-829c-207e902aff56"
+  },
+  "the-naughty-rooster-irish-pub": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:bce52309-e4c2-4f54-ad55-bfe3b42e0ae2"
+  },
+  "kauai-island-brewing-company": {
+    "island": "Kauai",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:3392d22d-317f-4c81-8794-4bc220f0c4ec"
+  },
+  "port-allen": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/3227039263 | overture:96b42431-f4b5-450f-aaf6-d1ffdef81804"
+  },
+  "happy-talk-bar": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:6c2148a7-2332-4ebe-9ed3-2036f1cda48c"
+  },
+  "happy-talk-bar-restaurant": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:3544f12a-47eb-4608-b940-cd4153181a3a"
+  },
+  "kg-beachside-tapas": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:765d1d5e-4e79-42a3-80c8-acbf6163b782"
+  },
+  "nalu-kai-grill-bar": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/5811017253 | overture:bbf674c5-6a2f-4af7-be0f-85a98f4ebdea"
+  },
+  "the-tavern": {
+    "island": "Kauai",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (OSM only)",
+    "source": "OSM",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4621548560"
+  },
+  "tiki-iniki": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4607186584 | overture:316a9373-108a-4417-a7d0-b2a1f33956ba"
+  },
+  "ukulele-bar": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:0c6e0a18-a86c-4032-8e02-c262f66b71b6"
+  },
+  "hawaii-standard-time-brewing": {
+    "island": "Kauai",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:d73a4c93-63f2-4ea5-a425-3d7a9698a552"
+  },
+  "rob-s-good-times-grill": {
+    "island": "Kauai",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/6322302141 | overture:ca9f262b-847c-41b8-8566-d2eb7d0d3333"
+  },
+  "troy-s": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:5232e10e-4402-4dbd-bf68-39ac56b73d86"
+  },
+  "wb-s-exclusive-lounge": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:8e7dac57-402b-4bd2-b48b-358e9afd2b13"
+  },
+  "koloa-rum-company": {
+    "island": "Kauai",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:fe16dc06-f182-473e-a21d-237ac15ccde5"
+  },
+  "mahiko-lounge": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:850cb421-2109-4e7b-87fb-c2bcc553d0b9"
+  },
+  "kauai-party-bar": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:4845673f-3f23-46ac-968a-4756782ca9dd"
+  },
+  "puakea-grill": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/959574741 | overture:1f7fb414-784c-4962-97f5-afdb25e0375f"
+  },
+  "shenanigans": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/way/784032998 | overture:adecc0bd-a140-435c-bfb4-19377fa61e78"
+  },
+  "mamahune-s": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:6fbd823a-e1ca-4f34-93ed-14cfeb90f71a"
+  },
+  "richie-s-take-out": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a908e5f2-af3f-4dee-82d5-7cb8aafa5baa"
+  },
+  "17-palms-kauai": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:bb4e3be0-d163-46f6-ae9c-a86527db4421"
+  },
+  "beach-boy-poolside-bar": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Foursquare)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:37832182-f03c-432e-a2c6-1f2a7f465a88"
+  },
+  "bv-s-bourbon-and-ale-house": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:fb8a5566-e776-4f74-8ae3-d51eaaa4c25b"
+  },
+  "johnny-s-wingz-n-tingz": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:a6618860-45b2-442f-ac89-4095066f6116"
+  },
+  "lava-lava-beach-club": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/4501828492 | overture:739b8551-82b7-480c-8292-54d5e840b9cd"
+  },
+  "makai-lounge": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:95b68dec-e1b7-45f0-9bb3-bbb48e81b816"
+  },
+  "naisla-kitchen-and-cocktails": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:24f28a6a-2e32-45e2-80ad-c8eb35d1286a"
+  },
+  "napali-brewing-co": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "cross-checked (OSM + Overture)",
+    "source": "OSM + Overture Maps",
+    "source_url_or_id": "https://www.openstreetmap.org/node/3373067671 | overture:dd0d567a-333c-456d-8298-791138e99053"
+  },
+  "street-burger-kauai": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:8cc2f264-9240-44a2-8fc1-f9c2b2e31bc1"
+  },
+  "the-lava-lounge": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:edc5bcf6-ec6b-453a-8117-bbaf93926788"
+  },
+  "trees-lounge": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: BrightQuery)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:93867197-99f5-442a-8e3e-4b5a5e11e7a3"
+  },
+  "the-saddle-room": {
+    "island": "Kauai",
+    "type": "restaurant",
+    "scope_category": "restaurant_with_alcohol",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:45f1a1cd-107b-4733-bbfd-dac87dd27777"
+  },
+  "kp-lounge": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:67004fbe-46e0-4744-aa8c-528bd78d7850"
+  },
+  "makai-lounge-waipouli": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:e803f290-dcf6-4e81-b9af-78982899b846"
+  },
+  "nani-moon-meadery": {
+    "island": "Kauai",
+    "type": "brewery/winery/distillery",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: Microsoft)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:328b740a-eac5-4110-9da3-fe46ca50089c"
+  },
+  "taps-and-hops-eatery": {
+    "island": "Kauai",
+    "type": "pub",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:7bf5c851-986d-40cf-86c6-6237635bef5c"
+  },
+  "the-crooked-surf": {
+    "island": "Kauai",
+    "type": "bar",
+    "scope_category": "bar_pub",
+    "verified_status": "unverified (Overture only; single upstream source: meta)",
+    "source": "Overture Maps",
+    "source_url_or_id": "overture:718a2009-c104-4749-babf-ab2cd6bf51b6"
   }
 }

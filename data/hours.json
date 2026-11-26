@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-26",
   "timezone": "Pacific/Honolulu",
   "bars": {
     "amnesia-sound-lounge": {
@@ -4261,6 +4261,3226 @@
         "sun": {
           "open": "07:00",
           "close": "19:00"
+        }
+      }
+    },
+    "thai-food-by-pranee": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "10:30",
+          "close": "16:00"
+        },
+        "tue": {
+          "open": "10:30",
+          "close": "16:00"
+        },
+        "wed": {
+          "open": "10:30",
+          "close": "16:00"
+        },
+        "thu": {
+          "open": "10:30",
+          "close": "16:00"
+        },
+        "fri": {
+          "open": "10:30",
+          "close": "16:00"
+        },
+        "sat": {
+          "open": "10:30",
+          "close": "16:00"
+        },
+        "sun": {
+          "open": "10:30",
+          "close": "16:00"
+        }
+      }
+    },
+    "maui-brewing-company-kahana": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "22:00"
+        }
+      }
+    },
+    "kahului-ale-house": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "00:30"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "00:30"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "00:30"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "00:30"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "02:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "02:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "02:00"
+        }
+      }
+    },
+    "momona-bakery-coffee-shop": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "06:00",
+          "close": "15:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "15:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "15:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "15:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "15:00"
+        },
+        "sat": {
+          "open": "06:30",
+          "close": "15:00"
+        },
+        "sun": {
+          "open": "06:30",
+          "close": "15:00"
+        }
+      }
+    },
+    "maui-garden-grove": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "08:00",
+          "close": "16:30"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "16:30"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "16:30"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "16:30"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "16:30"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "16:30"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "16:30"
+        }
+      }
+    },
+    "akamai-coffee": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "06:00",
+          "close": "18:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "18:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "18:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "18:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "18:00"
+        },
+        "sat": {
+          "open": "06:00",
+          "close": "18:00"
+        },
+        "sun": {
+          "open": "06:00",
+          "close": "13:00"
+        }
+      }
+    },
+    "maui-pie": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "13:00",
+          "close": "17:00"
+        }
+      }
+    },
+    "cafe-mambo-picnics": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "08:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "choice-health-bar": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "08:00",
+          "close": "16:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "16:00"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "16:00"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "16:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "16:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "16:00"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "16:00"
+        }
+      }
+    },
+    "espresso-mafia": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "06:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "06:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "07:00",
+          "close": "16:00"
+        }
+      }
+    },
+    "makawao-public-house": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "tue": {
+          "open": "17:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "17:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "17:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "17:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "17:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "17:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "aa-roots": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "thu": {
+          "open": "08:00",
+          "close": "16:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "16:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "16:00"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "16:00"
+        },
+        "mon": {
+          "open": "08:00",
+          "close": "16:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "16:00"
+        }
+      }
+    },
+    "maui-coffee-roasters": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "07:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "07:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "07:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "07:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "07:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "07:00",
+          "close": "17:00"
+        }
+      }
+    },
+    "the-hideaway": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "16:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "16:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "16:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "16:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "16:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "16:00",
+          "close": "22:00"
+        },
+        "sun": {
+          "open": "16:00",
+          "close": "22:00"
+        }
+      }
+    },
+    "hana-harvest": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "sat": "closed",
+        "sun": "closed"
+      }
+    },
+    "manoli-s-pizza-co": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:30",
+          "close": "24:00"
+        },
+        "tue": {
+          "open": "11:30",
+          "close": "24:00"
+        },
+        "wed": {
+          "open": "11:30",
+          "close": "24:00"
+        },
+        "thu": {
+          "open": "11:30",
+          "close": "24:00"
+        },
+        "fri": {
+          "open": "11:30",
+          "close": "24:00"
+        },
+        "sat": {
+          "open": "11:30",
+          "close": "24:00"
+        },
+        "sun": {
+          "open": "11:30",
+          "close": "24:00"
+        }
+      }
+    },
+    "halfway-to-hana": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "08:30",
+          "close": "16:00"
+        },
+        "tue": {
+          "open": "08:30",
+          "close": "16:00"
+        },
+        "wed": {
+          "open": "08:30",
+          "close": "16:00"
+        },
+        "thu": {
+          "open": "08:30",
+          "close": "16:00"
+        },
+        "fri": {
+          "open": "08:30",
+          "close": "16:00"
+        },
+        "sat": {
+          "open": "08:30",
+          "close": "16:00"
+        },
+        "sun": {
+          "open": "08:30",
+          "close": "16:00"
+        }
+      }
+    },
+    "stillwell-s-bakery-cafe": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "06:30",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "06:30",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "06:30",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "06:30",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "06:30",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "06:30",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "06:30",
+          "close": "20:00"
+        }
+      }
+    },
+    "aloha-wine-bar": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "15:00",
+          "close": "24:00"
+        },
+        "tue": {
+          "open": "15:00",
+          "close": "24:00"
+        },
+        "wed": {
+          "open": "15:00",
+          "close": "24:00"
+        },
+        "thu": {
+          "open": "15:00",
+          "close": "24:00"
+        },
+        "fri": {
+          "open": "15:00",
+          "close": "24:00"
+        },
+        "sat": {
+          "open": "15:00",
+          "close": "24:00"
+        },
+        "sun": {
+          "open": "15:00",
+          "close": "24:00"
+        }
+      }
+    },
+    "kona-tap-room": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "23:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "23:00"
+        }
+      }
+    },
+    "starbucks-waikoloa-beach-resort": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "05:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "05:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "05:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "05:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "05:00",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "05:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "05:00",
+          "close": "20:00"
+        }
+      }
+    },
+    "tropics-ale-house": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "sun": {
+          "open": "08:00",
+          "close": "22:30"
+        },
+        "mon": {
+          "open": "11:00",
+          "close": "22:30"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "22:30"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "22:30"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "22:30"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "24:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "24:00"
+        }
+      }
+    },
+    "waikoloa-coffee": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "05:30",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "05:30",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "05:30",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "05:30",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "05:30",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "05:30",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "05:30",
+          "close": "17:00"
+        }
+      }
+    },
+    "waikoloa-coffee-co": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "05:30",
+          "close": "18:00"
+        },
+        "tue": {
+          "open": "05:30",
+          "close": "18:00"
+        },
+        "wed": {
+          "open": "05:30",
+          "close": "18:00"
+        },
+        "thu": {
+          "open": "05:30",
+          "close": "18:00"
+        },
+        "fri": {
+          "open": "05:30",
+          "close": "18:00"
+        },
+        "sat": {
+          "open": "05:30",
+          "close": "18:00"
+        },
+        "sun": {
+          "open": "05:30",
+          "close": "18:00"
+        }
+      }
+    },
+    "coffee-girl": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "09:00",
+          "close": "13:00"
+        }
+      }
+    },
+    "coffee-notes": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "07:00",
+          "close": "14:30"
+        },
+        "tue": {
+          "open": "07:00",
+          "close": "14:30"
+        },
+        "wed": {
+          "open": "07:00",
+          "close": "14:30"
+        },
+        "thu": {
+          "open": "07:00",
+          "close": "14:30"
+        },
+        "sat": {
+          "open": "07:00",
+          "close": "14:30"
+        },
+        "sun": {
+          "open": "07:00",
+          "close": "14:30"
+        },
+        "fri": {
+          "open": "07:00",
+          "close": "18:00"
+        }
+      }
+    },
+    "cronies-bar-grill": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "jackie-rey-s-ohana-grill": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:30",
+          "close": "20:30"
+        },
+        "tue": {
+          "open": "11:30",
+          "close": "20:30"
+        },
+        "wed": {
+          "open": "11:30",
+          "close": "20:30"
+        },
+        "thu": {
+          "open": "11:30",
+          "close": "20:30"
+        },
+        "fri": {
+          "open": "11:30",
+          "close": "20:30"
+        },
+        "sat": {
+          "open": "15:00",
+          "close": "20:30"
+        },
+        "sun": {
+          "open": "15:00",
+          "close": "20:30"
+        }
+      }
+    },
+    "kava-republic": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "09:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "09:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "09:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "09:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "09:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "09:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "09:00",
+          "close": "22:00"
+        }
+      }
+    },
+    "makanis-magic-pineapple-shack": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "09:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "09:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "09:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "09:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "09:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "09:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "16:00"
+        }
+      }
+    },
+    "mom-s-hilo": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": "closed",
+        "sun": "closed",
+        "tue": {
+          "open": "16:30",
+          "close": "20:30"
+        },
+        "wed": {
+          "open": "16:30",
+          "close": "20:30"
+        },
+        "thu": {
+          "open": "16:30",
+          "close": "20:30"
+        },
+        "fri": {
+          "open": "16:30",
+          "close": "20:30"
+        },
+        "sat": {
+          "open": "16:30",
+          "close": "20:30"
+        }
+      }
+    },
+    "paradise-coffee-roasters": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "10:00",
+          "close": "14:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "14:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "14:00"
+        },
+        "tue": "closed",
+        "thu": "closed",
+        "sun": "closed",
+        "sat": {
+          "open": "09:00",
+          "close": "14:00"
+        }
+      }
+    },
+    "paul-s-place": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "wed": {
+          "open": "07:30",
+          "close": "14:00"
+        },
+        "thu": {
+          "open": "07:30",
+          "close": "14:00"
+        },
+        "fri": {
+          "open": "07:30",
+          "close": "14:00"
+        },
+        "sat": {
+          "open": "07:30",
+          "close": "14:00"
+        }
+      }
+    },
+    "pineapples": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": "closed",
+        "tue": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "the-booch-bar": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "08:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "15:00"
+        }
+      }
+    },
+    "basik-acai-cafe": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "08:00",
+          "close": "15:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "15:00"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "15:00"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "15:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "15:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "15:00"
+        },
+        "sun": {
+          "open": "09:00",
+          "close": "15:00"
+        }
+      }
+    },
+    "bikini-bottoms-coffee": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "07:00",
+          "close": "15:00"
+        },
+        "tue": {
+          "open": "07:00",
+          "close": "15:00"
+        },
+        "wed": {
+          "open": "07:00",
+          "close": "15:00"
+        },
+        "thu": {
+          "open": "07:00",
+          "close": "15:00"
+        },
+        "fri": {
+          "open": "07:00",
+          "close": "15:00"
+        },
+        "sat": {
+          "open": "07:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "07:00",
+          "close": "20:00"
+        }
+      }
+    },
+    "herbivores": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "20:00"
+        }
+      }
+    },
+    "scandinavian-shaved-ice": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "20:00"
+        }
+      }
+    },
+    "starbucks-50": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "05:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "05:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "05:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "05:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "05:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "05:30",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "05:30",
+          "close": "17:00"
+        }
+      }
+    },
+    "liko-lehua": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "10:00",
+          "close": "15:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "17:00"
+        }
+      }
+    },
+    "tiki-turtle-cafe": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "10:00",
+          "close": "14:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "14:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "14:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "14:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "14:00"
+        },
+        "sat": "closed",
+        "sun": "closed"
+      }
+    },
+    "starbucks-honokohau": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "04:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "04:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "04:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "04:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "04:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "05:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "05:00",
+          "close": "20:00"
+        }
+      }
+    },
+    "cheeky-tiki": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "22:00"
+        }
+      }
+    },
+    "hico-hawaiian-coffee-kailua-kona": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "06:30",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "06:30",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "06:30",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "06:30",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "06:30",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "06:30",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "06:30",
+          "close": "18:00"
+        }
+      }
+    },
+    "kona-pub-brewery": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "22:00"
+        }
+      }
+    },
+    "waimea-coffee-co-at-pacific-19": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "07:00",
+          "close": "13:00"
+        },
+        "tue": {
+          "open": "07:00",
+          "close": "13:00"
+        },
+        "wed": {
+          "open": "07:00",
+          "close": "13:00"
+        },
+        "thu": {
+          "open": "07:00",
+          "close": "13:00"
+        },
+        "fri": {
+          "open": "07:00",
+          "close": "13:00"
+        },
+        "sat": {
+          "open": "07:00",
+          "close": "13:00"
+        },
+        "sun": {
+          "open": "07:00",
+          "close": "13:00"
+        }
+      }
+    },
+    "kayas": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "05:30",
+          "close": "18:00"
+        },
+        "tue": {
+          "open": "05:30",
+          "close": "18:00"
+        },
+        "wed": {
+          "open": "05:30",
+          "close": "18:00"
+        },
+        "thu": {
+          "open": "05:30",
+          "close": "18:00"
+        },
+        "fri": {
+          "open": "05:30",
+          "close": "18:00"
+        },
+        "sat": {
+          "open": "06:00",
+          "close": "18:00"
+        },
+        "sun": {
+          "open": "06:00",
+          "close": "18:00"
+        }
+      }
+    },
+    "ka-lae-cafe": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "17:00"
+        }
+      }
+    },
+    "beach-tree": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "22:00"
+        }
+      }
+    },
+    "hualalai-grille": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "17:30",
+          "close": "20:30"
+        },
+        "tue": {
+          "open": "17:30",
+          "close": "20:30"
+        },
+        "wed": {
+          "open": "17:30",
+          "close": "20:30"
+        },
+        "thu": {
+          "open": "17:30",
+          "close": "20:30"
+        },
+        "fri": {
+          "open": "17:30",
+          "close": "20:30"
+        },
+        "sat": {
+          "open": "17:30",
+          "close": "20:30"
+        },
+        "sun": {
+          "open": "17:30",
+          "close": "20:30"
+        }
+      }
+    },
+    "the-coffee-bean-tea-leaf-keaau": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "06:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "06:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "06:00",
+          "close": "20:00"
+        }
+      }
+    },
+    "country-grounds-coffee-company": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "06:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "07:00",
+          "close": "14:00"
+        },
+        "sun": {
+          "open": "07:00",
+          "close": "14:00"
+        }
+      }
+    },
+    "dom-de-luca-s": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "tue": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "20:00"
+        }
+      }
+    },
+    "patisserie-nanako": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "tue": {
+          "open": "09:00",
+          "close": "15:00"
+        },
+        "wed": {
+          "open": "09:00",
+          "close": "15:00"
+        },
+        "thu": {
+          "open": "09:00",
+          "close": "15:00"
+        },
+        "fri": {
+          "open": "09:00",
+          "close": "15:00"
+        },
+        "sat": {
+          "open": "09:00",
+          "close": "15:00"
+        }
+      }
+    },
+    "starbucks-kuhio-village": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "04:30",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "04:30",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "04:30",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "04:30",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "04:30",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "05:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "05:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "under-the-bodhi-tree": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "19:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "19:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "19:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "19:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "19:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "19:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "19:00"
+        }
+      }
+    },
+    "cafe-ono": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": "closed",
+        "tue": "closed",
+        "wed": "closed",
+        "thu": {
+          "open": "11:00",
+          "close": "14:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "14:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "14:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "14:00"
+        }
+      }
+    },
+    "lava-rock-cafe-mauna-loa-estates": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "tue": {
+          "open": "11:30",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "11:30",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "11:30",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "11:30",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "11:30",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "14:00"
+        }
+      }
+    },
+    "sippin-siren": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "06:00",
+          "close": "16:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "16:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "16:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "16:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "16:00"
+        },
+        "sat": {
+          "open": "07:00",
+          "close": "16:00"
+        }
+      }
+    },
+    "the-coffee-shack": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "07:30",
+          "close": "15:00"
+        },
+        "tue": {
+          "open": "07:30",
+          "close": "15:00"
+        },
+        "wed": {
+          "open": "07:30",
+          "close": "15:00"
+        },
+        "thu": {
+          "open": "07:30",
+          "close": "15:00"
+        },
+        "fri": {
+          "open": "07:30",
+          "close": "15:00"
+        },
+        "sat": {
+          "open": "07:30",
+          "close": "15:00"
+        },
+        "sun": {
+          "open": "07:30",
+          "close": "15:00"
+        }
+      }
+    },
+    "auntees-crafts-n-snacks": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "07:00",
+          "close": "16:00"
+        },
+        "tue": {
+          "open": "07:00",
+          "close": "16:00"
+        },
+        "thu": {
+          "open": "07:00",
+          "close": "16:00"
+        },
+        "fri": {
+          "open": "07:00",
+          "close": "16:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "12:00"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "12:00"
+        }
+      }
+    },
+    "ka-u-coffee-mill-retail-shop": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "09:00",
+          "close": "16:00"
+        },
+        "tue": {
+          "open": "09:00",
+          "close": "16:00"
+        },
+        "wed": {
+          "open": "09:00",
+          "close": "16:00"
+        },
+        "thu": {
+          "open": "09:00",
+          "close": "16:00"
+        },
+        "fri": {
+          "open": "09:00",
+          "close": "16:00"
+        },
+        "sat": {
+          "open": "09:00",
+          "close": "16:00"
+        },
+        "sun": {
+          "open": "09:00",
+          "close": "16:00"
+        }
+      }
+    },
+    "coco-cantina": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "09:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "09:00",
+          "close": "20:00"
+        }
+      }
+    },
+    "kaleo-s-bar-grill": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "kohala-company-co": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "06:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "06:00",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "06:00",
+          "close": "20:00"
+        }
+      }
+    },
+    "luquin-s-cantina": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "22:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "22:00"
+        }
+      }
+    },
+    "waimea-coffee-company": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "06:30",
+          "close": "17:30"
+        },
+        "tue": {
+          "open": "06:30",
+          "close": "17:30"
+        },
+        "wed": {
+          "open": "06:30",
+          "close": "17:30"
+        },
+        "thu": {
+          "open": "06:30",
+          "close": "17:30"
+        },
+        "fri": {
+          "open": "06:30",
+          "close": "17:30"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "14:00"
+        },
+        "sat": {
+          "open": "07:00",
+          "close": "14:00"
+        }
+      }
+    },
+    "eagle-s-lighthouse-cafe": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "07:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "07:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "07:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "07:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "07:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "07:00",
+          "close": "17:00"
+        }
+      }
+    },
+    "lanikai-brewing-company-volcano": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "big-island-pearl-tea": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "16:00"
+        }
+      }
+    },
+    "hilo-coffee-corner": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "06:00",
+          "close": "14:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "14:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "14:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "14:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "14:00"
+        }
+      }
+    },
+    "ha-cafe": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "17:00"
+        },
+        "sun": {
+          "open": "08:00",
+          "close": "15:00"
+        }
+      }
+    },
+    "just-cruisin-coffee": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "05:30",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "05:30",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "05:30",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "05:30",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "05:30",
+          "close": "20:00"
+        },
+        "sat": {
+          "open": "05:30",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "05:30",
+          "close": "20:00"
+        }
+      }
+    },
+    "teapresso-bar-waiakea": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "sun": {
+          "open": "07:00",
+          "close": "20:00"
+        },
+        "mon": {
+          "open": "07:00",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "07:00",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "07:00",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "07:00",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "07:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "07:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "the-boom": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "07:00",
+          "close": "18:00"
+        },
+        "tue": {
+          "open": "07:00",
+          "close": "18:00"
+        },
+        "wed": {
+          "open": "07:00",
+          "close": "18:00"
+        },
+        "thu": {
+          "open": "07:00",
+          "close": "18:00"
+        },
+        "fri": {
+          "open": "07:00",
+          "close": "18:00"
+        },
+        "sat": {
+          "open": "07:00",
+          "close": "18:00"
+        },
+        "sun": "closed"
+      }
+    },
+    "captain-s-bar": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "18:30"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "18:30"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "18:30"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "18:30"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "18:30"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "18:30"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "18:30"
+        }
+      }
+    },
+    "crumb-and-get-it": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "07:30",
+          "close": "14:00"
+        },
+        "tue": {
+          "open": "07:30",
+          "close": "14:00"
+        },
+        "wed": {
+          "open": "07:30",
+          "close": "14:00"
+        },
+        "thu": {
+          "open": "07:30",
+          "close": "14:00"
+        },
+        "fri": {
+          "open": "07:30",
+          "close": "14:00"
+        },
+        "sat": {
+          "open": "07:30",
+          "close": "14:00"
+        },
+        "sun": {
+          "open": "07:30",
+          "close": "14:00"
+        }
+      }
+    },
+    "kauai-acai": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "08:30",
+          "close": "16:00"
+        },
+        "wed": {
+          "open": "08:30",
+          "close": "16:00"
+        },
+        "thu": {
+          "open": "08:30",
+          "close": "16:00"
+        },
+        "fri": {
+          "open": "08:30",
+          "close": "16:00"
+        },
+        "sat": {
+          "open": "08:30",
+          "close": "16:00"
+        },
+        "sun": {
+          "open": "08:30",
+          "close": "16:00"
+        }
+      }
+    },
+    "seaview-terrace": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "17:00",
+          "close": "21:30"
+        },
+        "tue": {
+          "open": "17:00",
+          "close": "21:30"
+        },
+        "wed": {
+          "open": "17:00",
+          "close": "21:30"
+        },
+        "thu": {
+          "open": "17:00",
+          "close": "21:30"
+        },
+        "fri": {
+          "open": "17:00",
+          "close": "21:30"
+        },
+        "sat": {
+          "open": "17:00",
+          "close": "21:30"
+        },
+        "sun": {
+          "open": "17:00",
+          "close": "21:30"
+        }
+      }
+    },
+    "starbucks-poipu": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "05:00",
+          "close": "18:00"
+        },
+        "tue": {
+          "open": "05:00",
+          "close": "18:00"
+        },
+        "wed": {
+          "open": "05:00",
+          "close": "18:00"
+        },
+        "thu": {
+          "open": "05:00",
+          "close": "18:00"
+        },
+        "fri": {
+          "open": "05:00",
+          "close": "18:00"
+        },
+        "sat": {
+          "open": "05:00",
+          "close": "18:00"
+        },
+        "sun": {
+          "open": "05:00",
+          "close": "18:00"
+        }
+      }
+    },
+    "aloha-juice-bar": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "sun": {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        "mon": {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "16:00"
+        }
+      }
+    },
+    "kalypso-island-bar-grill": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "sun": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "mon": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "palate-wine-bar-reataurant": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "17:00",
+          "close": "22:00"
+        },
+        "tue": {
+          "open": "17:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "17:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "17:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "17:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "17:00",
+          "close": "22:00"
+        },
+        "sun": {
+          "open": "17:00",
+          "close": "22:00"
+        }
+      }
+    },
+    "the-bistro-kilauea": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "12:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "12:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "12:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "12:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "12:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "12:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "12:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "ha-coffee-bar": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "06:30",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "06:30",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "06:30",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "06:30",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "06:30",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "06:30",
+          "close": "17:00"
+        }
+      }
+    },
+    "kauai-beer-company": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "tue": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "22:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "22:00"
+        }
+      }
+    },
+    "kauai-coffee-company-cafe": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "09:00",
+          "close": "17:00"
+        },
+        "tue": {
+          "open": "09:00",
+          "close": "17:00"
+        },
+        "wed": {
+          "open": "09:00",
+          "close": "17:00"
+        },
+        "thu": {
+          "open": "09:00",
+          "close": "17:00"
+        },
+        "fri": {
+          "open": "09:00",
+          "close": "17:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "16:00"
+        },
+        "sun": {
+          "open": "10:00",
+          "close": "16:00"
+        }
+      }
+    },
+    "lappert-s-hawaii-princeville": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "sun": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "mon": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "10:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "10:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "the-coffee-bean-tea-leaf-princeville": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "sun": {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        "mon": {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "06:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "the-tavern": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "wed": {
+          "open": "11:00",
+          "close": "21:30"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "21:30"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "21:30"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "21:30"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "21:30"
+        }
+      }
+    },
+    "tiki-iniki": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "sun": {
+          "open": "11:30",
+          "close": "24:00"
+        },
+        "mon": {
+          "open": "11:30",
+          "close": "24:00"
+        },
+        "tue": {
+          "open": "11:30",
+          "close": "24:00"
+        },
+        "wed": {
+          "open": "11:30",
+          "close": "24:00"
+        },
+        "thu": {
+          "open": "11:30",
+          "close": "24:00"
+        },
+        "fri": {
+          "open": "11:30",
+          "close": "24:00"
+        },
+        "sat": {
+          "open": "11:30",
+          "close": "24:00"
+        }
+      }
+    },
+    "aloha-roastery-pua-loke": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "06:00",
+          "close": "15:00"
+        },
+        "tue": {
+          "open": "06:00",
+          "close": "15:00"
+        },
+        "wed": {
+          "open": "06:00",
+          "close": "15:00"
+        },
+        "thu": {
+          "open": "06:00",
+          "close": "15:00"
+        },
+        "fri": {
+          "open": "06:00",
+          "close": "15:00"
+        },
+        "sat": {
+          "open": "06:00",
+          "close": "15:00"
+        }
+      }
+    },
+    "rob-s-good-times-grill": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "00:00",
+          "close": "02:00"
+        },
+        "tue": {
+          "open": "00:00",
+          "close": "02:00"
+        },
+        "wed": {
+          "open": "00:00",
+          "close": "02:00"
+        },
+        "thu": {
+          "open": "00:00",
+          "close": "02:00"
+        },
+        "fri": {
+          "open": "00:00",
+          "close": "02:00"
+        },
+        "sat": {
+          "open": "00:00",
+          "close": "02:00"
+        },
+        "sun": {
+          "open": "00:00",
+          "close": "02:00"
+        }
+      }
+    },
+    "starbucks-ulu-mahi": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "sat": {
+          "open": "04:30",
+          "close": "20:00"
+        },
+        "sun": {
+          "open": "04:30",
+          "close": "20:00"
+        },
+        "mon": {
+          "open": "04:30",
+          "close": "20:00"
+        },
+        "tue": {
+          "open": "04:30",
+          "close": "20:00"
+        },
+        "wed": {
+          "open": "04:30",
+          "close": "20:00"
+        },
+        "thu": {
+          "open": "04:30",
+          "close": "20:00"
+        },
+        "fri": {
+          "open": "04:30",
+          "close": "21:30"
+        }
+      }
+    },
+    "lava-lava-beach-club": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "07:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "07:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "07:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "07:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "07:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "07:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "07:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "napali-brewing-co": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "11:00",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "11:00",
+          "close": "21:00"
+        }
+      }
+    },
+    "aloha": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "07:00",
+          "close": "12:00"
+        },
+        "tue": {
+          "open": "07:00",
+          "close": "12:00"
+        },
+        "wed": {
+          "open": "07:00",
+          "close": "12:00"
+        },
+        "thu": {
+          "open": "07:00",
+          "close": "12:00"
+        },
+        "fri": {
+          "open": "07:00",
+          "close": "12:00"
+        },
+        "sat": {
+          "open": "08:00",
+          "close": "12:00"
+        }
+      }
+    },
+    "starbucks-waipouli": {
+      "hoursSource": "osm",
+      "accessed": "2026-11-23",
+      "days": {
+        "mon": {
+          "open": "04:30",
+          "close": "21:00"
+        },
+        "tue": {
+          "open": "04:30",
+          "close": "21:00"
+        },
+        "wed": {
+          "open": "04:30",
+          "close": "21:00"
+        },
+        "thu": {
+          "open": "04:30",
+          "close": "21:00"
+        },
+        "fri": {
+          "open": "04:30",
+          "close": "21:00"
+        },
+        "sat": {
+          "open": "04:30",
+          "close": "21:00"
+        },
+        "sun": {
+          "open": "04:30",
+          "close": "21:00"
         }
       }
     }

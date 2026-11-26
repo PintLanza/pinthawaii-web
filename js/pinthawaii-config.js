@@ -5,7 +5,7 @@
    until Hawaii quests exist; Lanzarote leftover quests must not be shown.
    Area chips: the first button is the current island's most popular tourist
    destination, and the list default is always that first chip (not hardcoded).
-   Island buttons: Oahu (live), Maui / Big Island / Kauai (coming soon). */
+   Island buttons: Oahu, Maui, Big Island and Kauai are live. */
 window.PH = window.PintHawaii = {
   name: "PintHawaii",
   subtitle: "Hawaii drinks prices",
@@ -35,7 +35,7 @@ window.PH = window.PintHawaii = {
     {
       id: "maui",
       name: "Maui",
-      status: "coming-soon",
+      status: "live",
       featuredTownId: "kaanapali",
       featuredTownName: "Kāʻanapali",
       allId: "all",
@@ -44,7 +44,7 @@ window.PH = window.PintHawaii = {
     {
       id: "big-island",
       name: "Big Island",
-      status: "coming-soon",
+      status: "live",
       featuredTownId: "waikoloa",
       featuredTownName: "Waikoloa",
       allId: "all",
@@ -53,7 +53,7 @@ window.PH = window.PintHawaii = {
     {
       id: "kauai",
       name: "Kauai",
-      status: "coming-soon",
+      status: "live",
       featuredTownId: "poipu",
       featuredTownName: "Poʻipū",
       allId: "all",

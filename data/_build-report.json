@@ -1,13 +1,35 @@
 {
-  "oahu_rows": 1824,
-  "bars": 674,
-  "cafes": 1150,
-  "towns": 116,
-  "waikiki_bars": 125,
-  "waikiki_cafes": 130,
-  "hours_parsed": 132,
-  "hours_skipped_unparsed": 62,
-  "venues_with_any_price": 247,
+  "rows": 3066,
+  "bars": 1074,
+  "cafes": 1992,
+  "towns": 273,
+  "by_island": {
+    "oahu": {
+      "bars": 674,
+      "cafes": 1150
+    },
+    "maui": {
+      "bars": 151,
+      "cafes": 286
+    },
+    "big-island": {
+      "bars": 169,
+      "cafes": 383
+    },
+    "kauai": {
+      "bars": 80,
+      "cafes": 173
+    }
+  },
+  "featured_bars": {
+    "waikiki": 125,
+    "kaanapali": 16,
+    "waikoloa": 19,
+    "poipu": 12
+  },
+  "hours_parsed": 231,
+  "hours_skipped_unparsed": 100,
+  "venues_with_any_price": 400,
   "price_report": {
     "menus_seen": 9,
     "menus_with_items": 1,
@@ -25,13 +47,12 @@
       "tikis.com__menus_happyhour__97d33837: no structured items extracted yet"
     ]
   },
-  "maui_venues_included": 0,
   "csv_price_report": {
-    "attached_price_venues": 89,
-    "attached_price_rows": 568,
-    "attached_hh_venues": 59,
-    "bar_records_updated": 195,
-    "cafe_records_updated": 52,
+    "attached_price_venues": 172,
+    "attached_price_rows": 1542,
+    "attached_hh_venues": 126,
+    "bar_records_updated": 332,
+    "cafe_records_updated": 68,
     "unmatched": [],
     "ambiguous": []
   }

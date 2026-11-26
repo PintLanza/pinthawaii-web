@@ -57,6 +57,7 @@
     pubType: "all",
     happyNow: false,
     moreFiltersOpen: false,
+    mapFiltersOpen: null,
     map: null,
     markers: [],
     selectedBarId: null,
@@ -355,7 +356,11 @@
     /* Dates stay in the data; do not show last-checked / verified / checked-on dates in the UI. */
     if (!price) return t("priceReportedUndated");
     const kind = priceSourceKind(price);
-    if (kind === "guide" || price.areaAverage) return t("priceAreaAvgEst");
+    if (kind === "guide" || price.areaAverage) {
+      if (price.areaKind === "town") return t("priceAreaAvgTown") || t("townAvgShort") || t("priceAreaAvgEst");
+      if (price.areaKind === "island" || price.areaKind === "island-lager") return t("priceAreaAvgIsland", { place: (currentIsland().name || "") }) || t("islandAvgShort", { place: (currentIsland().name || "") });
+      return t("priceAreaAvgEst");
+    }
     if (kind === "owner") return t("priceBarVerified");
     if (kind === "visitor") return t("priceReportedUndated");
     return "";
@@ -642,7 +647,11 @@
         const twn = townById(p._townId);
         return !!(twn && twn.group === "other");
       }
-      return town === "all" || p._townId === town;
+      if (town === "all" || town === islandAllId()) {
+        const twn = townById(p._townId);
+        return townIslandId(twn) === String(currentIslandId()).toLowerCase();
+      }
+      return p._townId === town;
     };
     if (!typeId || typeId === "all") return allPublicCoffeePrices().filter(inTown);
     if (!coffeeTypeById(typeId)) return [];
@@ -808,13 +817,19 @@
       });
     });
   }
+  function venueOnCurrentIsland(bar) {
+    if (!bar) return false;
+    const town = townById(bar.townId);
+    if (!town) return false;
+    return townIslandId(town) === String(currentIslandId()).toLowerCase();
+  }
   function venueTownOk(b) {
-    if (!b) return false;
+    if (!b || !venueOnCurrentIsland(b)) return false;
     if (state.townId === "other") {
       const town = townById(b.townId);
       return !!(town && town.group === "other");
     }
-    return state.townId === "all" || b.townId === state.townId;
+    return state.townId === "all" || state.townId === islandAllId() || b.townId === state.townId;
   }
   function mapTypeId() {
     return (state.mapType === "restaurants" || state.mapType === "cafes") ? state.mapType : "bars";
@@ -1089,7 +1104,7 @@
   }
   function visiblePrices(bar) { return pricesOf(bar); }
 
-  const AREA_MIN_TOWN = 3;
+  const AREA_MIN_TOWN = 2;
   const AREA_MIN_ISLAND = 2;
 
   function drinkPreferredSize(drinkId) {
@@ -1114,13 +1129,20 @@
   }
 
   function catalogAreaAverage(drinkId) {
-    // Observed Oahu averages only (official regular prices already attached). Never a Lanzarote/Numbeo figure.
+    // Observed official regular averages for the current island only. Never invent a number.
     const av = (state.data && state.data.averages) || {};
-    const rec = ((av.oahu || av.hawaii || {})[drinkId]);
+    const id = currentIslandId();
+    const rec = ((av[id] || av.oahu || av.hawaii || {})[drinkId]);
     if (rec && rec.currency === "USD" && rec.price != null && rec.n >= AREA_MIN_ISLAND) {
       return { price: Number(rec.price), n: rec.n, size: rec.size || drinkPreferredSize(drinkId), kind: "island", source: "observed" };
     }
     return null;
+  }
+  function gaugeRangeFor(drinkId) {
+    const by = (state.data && state.data.gaugeRangeByIsland) || {};
+    const id = currentIslandId();
+    const pack = by[id] || state.data.gaugeRange || {};
+    return pack[drinkId] || { min: 2, max: 8 };
   }
 
   let priceMemo = null;
@@ -1135,12 +1157,14 @@
   }
 
   function areaAverages(drinkId) {
-    if (areaAvgMemo && areaAvgMemo.has(drinkId)) return areaAvgMemo.get(drinkId);
+    const cacheKey = String(drinkId) + "|" + currentIslandId();
+    if (areaAvgMemo && areaAvgMemo.has(cacheKey)) return areaAvgMemo.get(cacheKey);
     const size = drinkPreferredSize(drinkId);
     const byTown = {};
     const islandVals = [];
     listedBars().forEach((bar) => {
       if (isRestaurant(bar) || isCafe(bar)) return; // v92: averages are bars only (v93: never cafés)
+      if (!venueOnCurrentIsland(bar)) return;
       const p = preferredPrice(bar, drinkId, { allowHappy: false, allowArea: false });
       // Only count a price whose printed size matches the preferred size — never relabel a serving as a pint.
       if (p && p.price != null && !p.happyHour && !p.areaAverage && p.size === size) {
@@ -1170,7 +1194,7 @@
       pack.lagerCatalog = lager.catalog;
     }
     if (!areaAvgMemo) areaAvgMemo = new Map();
-    areaAvgMemo.set(drinkId, pack);
+    areaAvgMemo.set(String(drinkId) + "|" + currentIslandId(), pack);
     return pack;
   }
 
@@ -1179,9 +1203,8 @@
     const pack = areaAverages(drinkId);
     const town = pack.towns[bar.townId];
     if (town && town.n >= AREA_MIN_TOWN) return town;
-    // Prefer the precomputed observed Oahu average (same drink, same size, n>=2 official regular prices).
-    if (pack.catalog) return pack.catalog;
     if (pack.island && pack.island.n >= AREA_MIN_ISLAND) return pack.island;
+    if (pack.catalog) return pack.catalog;
     // Do not stand a lager average in for cocktails, wine, or other drinks.
     return null;
   }
@@ -1209,8 +1232,8 @@
       const town = (townById(p.areaTownId) || {}).name || "";
       return t("areaAvgTown", { n: String(p.areaN || ""), town });
     }
-    if (p.areaKind === "island" || p.areaKind === "island-lager") return t("areaAvgIsland", { n: String(p.areaN || "") });
-    return t("areaAvgGuide");
+    if (p.areaKind === "island" || p.areaKind === "island-lager") return t("areaAvgIsland", { n: String(p.areaN || ""), place: (currentIsland().name || "") });
+    return t("areaAvgGuide", { place: (currentIsland().name || "") });
   }
 
   /* v92.3: one shared collator; same order as String#localeCompare() with no arguments, much cheaper
@@ -1335,7 +1358,7 @@
   function listPrice(bar) {
     if (isCafe(bar)) return null;
     const n = nowParts();
-    const box = memo("listPrice", state.drink + "|" + n.day + " " + n.hhmm, () => new Map());
+    const box = memo("listPrice", state.drink + "|" + currentIslandId() + "|" + n.day + " " + n.hhmm, () => new Map());
     if (box.has(bar.id) && box.get(bar.id).bar === bar) return box.get(bar.id).value;
     const value = listPriceRaw(bar);
     box.set(bar.id, { bar, value });
@@ -1348,9 +1371,12 @@
       const kind = p.areaAverage ? "area" : (p.drinkType === "lager" ? "lager" : "filter");
       return { price: p, kind };
     }
-    return pickOwnListPrice(bar, {})
+    const own = pickOwnListPrice(bar, {})
       || pickOwnListPrice(bar, { includeFaded: true })
       || pickOwnListPrice(bar, { includeFaded: true, includeInactiveHappy: true });
+    if (own) return own;
+    const avg = asAreaPrice(areaAverageFor(bar, "lager"), "lager");
+    return avg ? { price: avg, kind: "area" } : null;
   }
   // Own price that the list/popup/top/map would actually show (All fallback or the selected drink).
   // Area averages are not the bar's own price, so "No price yet" can still appear.
@@ -1541,7 +1567,8 @@
       if (state.townId === "other") {
         const town = townById(bar.townId);
         if (!town || town.group !== "other") return false;
-      } else if (state.townId !== "all" && bar.townId !== state.townId) return false;
+      } else if (state.townId !== "all" && state.townId !== islandAllId() && bar.townId !== state.townId) return false;
+      if (!venueOnCurrentIsland(bar)) return false;
       if (state.pubType === "restaurant") { if (!isRestaurant(bar)) return false; }
       else if (state.pubType !== "all" && !(bar.tags || []).includes(state.pubType)) return false;
       if (state.atmosphere !== "all" && !PLStore.hasTag(bar.id, state.atmosphere)) return false;
@@ -1568,7 +1595,7 @@
 
   function homeFilterStamp() {
     const n = nowParts();
-    return [state.townId, state.pubType, state.atmosphere, state.foodFilter || "all", state.payFilter || "all", state.access.join(",") + "|" + state.vtags.join(","), state.searchFilter || "", state.happyNow ? "1" : "0", state.drink || "all", n.day, n.hhmm, state.coffee ? "c" + cafeList().length : ""].join("|");
+    return [currentIslandId(), state.townId, state.pubType, state.atmosphere, state.foodFilter || "all", state.payFilter || "all", state.access.join(",") + "|" + state.vtags.join(","), state.searchFilter || "", state.happyNow ? "1" : "0", state.drink || "all", n.day, n.hhmm, state.coffee ? "c" + cafeList().length : ""].join("|");
   }
   function localAverage(drinkId) {
     return memo("localAvg:" + drinkId, homeFilterStamp(), () => localAverageRaw(drinkId));
@@ -1590,7 +1617,7 @@
   }
   function islandAverage(drinkId) {
     const av = (state.data && state.data.averages) || {};
-    const island = av.oahu || av.hawaii || av.lanzarote || {};
+    const island = av[currentIslandId()] || av.oahu || av.hawaii || av.lanzarote || {};
     if (!drinkId) return null;
     return island[drinkId] || null;
   }
@@ -2448,6 +2475,9 @@
     if (!isl) return;
     state.islandId = isl.id;
     state.townId = defaultTownId();
+    if (state.eventTownId && state.eventTownId !== "all" && state.eventTownId !== "stay" && state.eventTownId !== "here" && !townBelongsToCurrentIsland(state.eventTownId)) {
+      state.eventTownId = "all";
+    }
     render();
   }
   function areaChipItems() {
@@ -2824,7 +2854,7 @@
       const town = townById(state.townId);
       if (town) return state.lang === "es" ? (town.nameEs || town.name) : town.name;
     }
-    return (window.PH && window.PH.place) || "Oahu";
+    return (currentIsland() && currentIsland().name) || (window.PH && window.PH.place) || "Oahu";
   }
   function gaugeDrinkWord(drinkId) {
     const name = t(drinkId);
@@ -3364,9 +3394,12 @@
     const size = sizeLabel(p.size);
     const drinkBit = isAllDrinkView() ? listDrinkLabel(p) : "";
     const sizeLine = drinkBit ? (drinkBit + " · " + size) : size;
+    const avgLine = p.areaAverage
+      ? (p.areaKind === "town" ? (t("townAvgShort") || "Town avg") : (t("islandAvgShort", { place: (currentIsland().name || "") }) || "Island avg"))
+      : "";
     return `<div class="price-badge${hh ? " is-hh" : ""}${p.areaAverage ? " is-area" : ""}">`
-      + `<div class="price-amt">${euro(p.price)}</div>`
-      + `<div class="price-drink">${esc(sizeLine)}</div>`
+      + `<div class="price-amt">${p.areaAverage ? "≈" : ""}${euro(p.price)}</div>`
+      + (avgLine ? `<div class="price-avg-line">${esc(avgLine)}</div>` : `<div class="price-drink">${esc(sizeLine)}</div>`)
       + (hh ? `<div class="price-hh-line">${esc(t("happyHour"))}</div>` : "")
       + `</div>`;
   }
@@ -3411,7 +3444,7 @@
     const footBits = [scoreHtml, status].filter(Boolean);
     const foot = footBits.length ? `<div class="card-foot">${footBits.join(" · ")}</div>` : "";
     const ribbon = listRibbonFor(bar, maps || topRankMaps());
-    const nudge = displayedOwnListPrice(bar) ? "" : ((barHasOwnPrices(bar) || isLocked(bar))
+    const nudge = (displayedOwnListPrice(bar) || (p && p.areaAverage)) ? "" : ((barHasOwnPrices(bar) || isLocked(bar))
       ? `<div class="no-price-yet">${esc(t("noPriceYet"))} · ${esc(t("updatePrice"))}</div>`
       : `<div class="no-price-yet add-nudge" data-add-bar="${esc(bar.id)}">${esc(t("addNudge"))} →</div>`);
     const feat = bar.featured ? `<span class="tag featured">${t("featured")}</span>` : "";
@@ -3971,8 +4004,8 @@
       const town = townById(bar.townId);
       return !!(town && town.group === "other");
     }
-    if (state.townId !== "all" && bar.townId !== state.townId) return false;
-    return true;
+    if (state.townId !== "all" && state.townId !== islandAllId() && bar.townId !== state.townId) return false;
+    return venueOnCurrentIsland(bar);
   }
   function featuredPickPool() {
     return sortFeatured(listedBars().filter((b) => b.featured && inCurrentTownFilter(b)));
@@ -4074,7 +4107,7 @@
     const drinkId = homeGaugeDrink();
     const local = localAverage(drinkId);
     const island = islandAverage(drinkId);
-    const range = (state.data.gaugeRange && state.data.gaugeRange[drinkId]) || { min: 2, max: 8 };
+    const range = gaugeRangeFor(drinkId);
     const gaugeValue = local ? local.avg : (island && (island.currency === "USD" || island.currency === "EUR") ? island.price : null);
     const verdictKey = gaugeValue != null ? gaugeVerdictKey(gaugeValue, island, range) : "";
     const priceEl = wrap.querySelector(".gauge-price");
@@ -4522,7 +4555,7 @@
       const key = n === 1 ? "barsListedTownOne" : (townBars.some(isRestaurant) ? "placesListedTown" : "barsListedTown");
       return `<p class="home-bar-count">${esc(t(key, { n: String(n), town: townName }))}</p>`;
     }
-    const all = listedBars();
+    const all = listedBars().filter(venueOnCurrentIsland);
     const n = all.length;
     const key = n === 1 ? "barsListedIslandOne" : (all.some(isRestaurant) ? "placesListedIsland" : "barsListedIsland");
     return `<p class="home-bar-count">${esc(t(key, { n: String(n) }))}</p>`;
@@ -5182,7 +5215,7 @@
     const local = localAverage(gaugeDrink);
     /* refresh button is added via header({ refresh: true }) */
     const island = islandAverage(gaugeDrink);
-    const range = state.data.gaugeRange[gaugeDrink] || { min: 2, max: 8 };
+    const range = gaugeRangeFor(gaugeDrink);
     const gaugeValue = local ? local.avg : (island && (island.currency === "USD" || island.currency === "EUR") ? island.price : null);
     const rankMaps = topRankMaps();
     const stayMode = !!(state.stayView && state.stayAt && state.stayAt.lat != null && !state.searchFilter);
@@ -5272,35 +5305,81 @@
       ${nav("home")}`;
   }
 
-  function screenMap() {
-    if (!islandIsLive()) {
-      return `${header({ back: "#/" })}
-      <div class="screen map-screen">
-        <div id="map-wrap">
-          <div class="map-filters">
-            ${islandChipsHtml()}
-            ${townChips()}
-          </div>
-          ${comingSoonPanelHtml()}
-        </div>
-        ${nav("map", { collapsed: true })}
-      </div>`;
+  function mapFiltersOpenDefault() {
+    try { return !window.matchMedia("(max-width: 700px)").matches; } catch (e) { return false; }
+  }
+  function mapFiltersAreOpen() {
+    if (state.mapFiltersOpen == null) state.mapFiltersOpen = mapFiltersOpenDefault();
+    return !!state.mapFiltersOpen;
+  }
+  function mapFilterActiveCount() {
+    let n = 0;
+    if (state.townId && state.townId !== islandAllId() && state.townId !== defaultTownId()) n += 1;
+    if (mapTypeId() !== "bars") n += 1;
+    if (mapTypeId() === "bars" && state.drink && state.drink !== "all") n += 1;
+    n += (state.access || []).length;
+    return n;
+  }
+  function mapFiltersSummaryText() {
+    const bits = [currentIsland().name];
+    const typ = mapTypeId();
+    bits.push(typ === "cafes" ? t("mapTypeCafes") : typ === "restaurants" ? t("mapTypeRestaurants") : t("mapTypeBars"));
+    if (state.townId && state.townId !== islandAllId()) {
+      const town = state.townId === currentIsland().featuredTownId
+        ? (currentIsland().featuredTownName || townLabel(townById(state.townId)))
+        : (townLabel(townById(state.townId)) || state.townId);
+      if (town) bits.push(town);
+    } else {
+      bits.push(islandAllLabel());
     }
+    return bits.filter(Boolean).join(" · ");
+  }
+  function bindMapFiltersToggle() {
+    const btn = document.getElementById("map-filters-toggle");
+    if (!btn) return;
+    btn.addEventListener("click", () => {
+      state.mapFiltersOpen = !mapFiltersAreOpen();
+      const wrap = document.querySelector(".map-filters");
+      if (wrap) {
+        wrap.classList.toggle("is-collapsed", !state.mapFiltersOpen);
+        btn.setAttribute("aria-expanded", state.mapFiltersOpen ? "true" : "false");
+        const lbl = btn.querySelector(".map-filters-toggle-label");
+        if (lbl) lbl.textContent = state.mapFiltersOpen ? (t("mapFiltersHide") || t("mapFilters")) : (t("mapFiltersShow") || t("mapFilters"));
+      }
+      if (state.map && typeof state.map.invalidateSize === "function") {
+        setTimeout(() => { try { state.map.invalidateSize(); } catch (e) { /* ignore */ } }, 50);
+      }
+    });
+  }
+  function mapFiltersHtml(inner) {
+    const open = mapFiltersAreOpen();
+    const n = mapFilterActiveCount();
+    const count = n ? `<span class="map-filters-count" aria-label="${n}">${n}</span>` : "";
+    const chevron = `<svg class="map-filters-chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.4 9.6 12 14.2l4.6-4.6 1.4 1.4-6 6-6-6z"/></svg>`;
+    return `<div class="map-filters${open ? "" : " is-collapsed"}">
+      <div class="map-filters-bar">
+        <button type="button" class="map-filters-toggle" id="map-filters-toggle" aria-expanded="${open ? "true" : "false"}" aria-controls="map-filters-panel">
+          <span class="map-filters-toggle-label">${esc(open ? (t("mapFiltersHide") || t("mapFilters")) : (t("mapFiltersShow") || t("mapFilters")))}</span>
+          ${count}
+          ${chevron}
+        </button>
+        <button type="button" class="btn btn-ghost btn-sm" id="locate-me">${t("locateMe")}</button>
+      </div>
+      <p class="map-filters-summary">${esc(mapFiltersSummaryText())}</p>
+      <div class="map-filters-panel" id="map-filters-panel">${inner}</div>
+    </div>`;
+  }
+  function screenMap() {
+    const body = islandIsLive()
+      ? (islandChipsHtml() + mapTypeSegHtml() + (mapTypeId() === "bars" ? drinkChips() : "") + townChips() + (mapTypeId() === "bars" ? mapAccessChipsHtml() : "") + activeFiltersHtml())
+      : (islandChipsHtml() + townChips());
     return `${header({ back: "#/" })}
       <div class="screen map-screen">
         <div id="map-wrap">
-          <div class="map-filters">
-            ${islandChipsHtml()}
-            ${mapTypeSegHtml()}
-            ${mapTypeId() === "bars" ? drinkChips() : ""}
-            ${townChips()}${mapTypeId() === "bars" ? mapAccessChipsHtml() : ""}${activeFiltersHtml()}
-            <div class="map-toolbar">
-              <button type="button" class="btn btn-ghost btn-sm" id="locate-me">${t("locateMe")}</button>
-            </div>
-          </div>
-          <div id="map" role="application" aria-label="${(window.PH && window.PH.place) || "Oahu"}"></div>
+          ${mapFiltersHtml(body + (islandIsLive() ? "" : comingSoonPanelHtml()))}
+          ${islandIsLive() ? `<div id="map" role="application" aria-label="${esc((currentIsland().name) || (window.PH && window.PH.place) || "Hawaii")}"></div>
           <div id="map-error" class="map-error" hidden>${t("mapUnavailable")}</div>
-          <div id="map-sheet" class="map-sheet" hidden></div>
+          <div id="map-sheet" class="map-sheet" hidden></div>` : ""}
         </div>
         ${nav("map", { collapsed: true })}
       </div>`;
@@ -5896,11 +5975,12 @@
         }
       }
       state._mapTries = 0;
-      const view = state.data.meta.map;
+      const isl = currentIsland();
+      const view = (isl && isl.map) || (state.data.meta && state.data.meta.maps && state.data.meta.maps[currentIslandId()]) || (state.data.meta && state.data.meta.map) || { lat: 21.2869, lng: -157.8318, zoom: 10 };
       try {
         if (state.map) { state.map.remove(); state.map = null; }
         const map = L.map(el, { zoomControl: false, attributionControl: true, scrollWheelZoom: true })
-          .setView([view.lat, view.lng], view.zoom);
+          .setView([view.lat, view.lng], view.zoom || 10);
         L.control.zoom({ position: "bottomright" }).addTo(map);
         addOsmTiles(map);
         state.map = map;
@@ -6180,7 +6260,7 @@
     return ids[0];
   }
   function barGaugeRange(drinkId, barPrice, islandPrice) {
-    const base = (state.data.gaugeRange && state.data.gaugeRange[drinkId]) || { min: 2, max: 8 };
+    const base = gaugeRangeFor(drinkId);
     let min = base.min, max = base.max;
     [barPrice, islandPrice].forEach((v) => {
       if (v == null || Number.isNaN(v)) return;
@@ -7376,30 +7456,69 @@
     if (num === 1) return t("eventInterestCountOne");
     return t("eventInterestCount", { n: String(num) });
   }
+  const EVENT_INTEREST_KEY = "pinthawaii.eventInterest";
+  function loadLocalEventInterest() {
+    try { return JSON.parse(localStorage.getItem(EVENT_INTEREST_KEY) || "{}") || {}; }
+    catch (e) { return {}; }
+  }
+  function saveLocalEventInterest(map) {
+    try { localStorage.setItem(EVENT_INTEREST_KEY, JSON.stringify(map || {})); } catch (e) { /* ignore */ }
+  }
+  function applyLocalEventInterest(ev) {
+    if (!ev || !ev.id) return ev;
+    const row = loadLocalEventInterest()[ev.id];
+    if (row && row.interested) {
+      ev.interested = true;
+      ev.interestCount = Math.max(Number(ev.interestCount) || 0, Number(row.count) || 1);
+    }
+    return ev;
+  }
+  function setLocalEventInterest(id, interested, count) {
+    const map = loadLocalEventInterest();
+    if (interested) map[id] = { interested: true, count: count, at: Date.now() };
+    else delete map[id];
+    saveLocalEventInterest(map);
+  }
+  function paintEventInterest(id, interested, n) {
+    document.querySelectorAll("[data-event-interest=\"" + id + "\"]").forEach((btn) => {
+      btn.classList.toggle("on", !!interested);
+      btn.disabled = false;
+      btn.setAttribute("aria-pressed", interested ? "true" : "false");
+    });
+    const el = document.querySelector("[data-event-interest-count=\"" + id + "\"]");
+    if (el) el.textContent = eventInterestLabel(n);
+    if (state.eventsCache && Array.isArray(state.eventsCache.items)) {
+      state.eventsCache.items.forEach((ev) => {
+        if (ev.id === id) { ev.interestCount = n; ev.interested = !!interested; }
+      });
+    }
+  }
   function bindEventInterest(root) {
     const scope = root || document;
     scope.querySelectorAll("[data-event-interest]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const id = btn.getAttribute("data-event-interest");
-        if (!id || btn.disabled) return;
+        if (!id) return;
+        const ev = ((state.eventsCache && state.eventsCache.items) || []).find((x) => x.id === id) || {};
+        const was = !!ev.interested;
+        const next = !was;
+        const n = Math.max(0, (Number(ev.interestCount) || 0) + (next ? 1 : -1));
+        setLocalEventInterest(id, next, n);
+        paintEventInterest(id, next, n);
         btn.disabled = true;
         fetch("/api/events.php", {
           method: "POST",
           headers: { "Content-Type": "application/json", Accept: "application/json" },
           credentials: "same-origin",
-          body: JSON.stringify({ action: "interest", eventId: id, device: deviceId() })
-        }).then((r) => r.json()).then((d) => {
-          if (!d || !d.ok) { btn.disabled = false; return; }
-          btn.classList.add("on");
-          const n = d.interestCount || 0;
-          const el = document.querySelector("[data-event-interest-count=\"" + id + "\"]");
-          if (el) el.textContent = eventInterestLabel(n);
-          if (state.eventsCache && Array.isArray(state.eventsCache.items)) {
-            state.eventsCache.items.forEach((ev) => {
-              if (ev.id === id) { ev.interestCount = n; ev.interested = true; }
-            });
+          body: JSON.stringify({ action: "interest", eventId: id, device: deviceId(), on: next })
+        }).then((r) => r.json().catch(() => null)).then((d) => {
+          if (d && d.ok) {
+            const count = (d.interestCount != null) ? d.interestCount : n;
+            const flag = d.interested != null ? !!d.interested : next;
+            setLocalEventInterest(id, flag, count);
+            paintEventInterest(id, flag, count);
           }
-        }).catch(() => { btn.disabled = false; });
+        }).catch(() => {}).finally(() => { btn.disabled = false; });
       });
     });
   }
@@ -7533,14 +7652,28 @@
     if (area === "here") return;
     try { localStorage.setItem(STORAGE.eventsArea, state.eventTownId); } catch (e) { /* ignore */ }
   }
+  function eventIslandId(ev) {
+    if (!ev) return "";
+    if (ev.townId && townById(ev.townId)) return townIslandId(townById(ev.townId));
+    const bar = ev.barId ? barById(ev.barId) : null;
+    if (bar && townById(bar.townId)) return townIslandId(townById(bar.townId));
+    const name = String(ev.island || ev.townName || "").toLowerCase();
+    if (name.indexOf("maui") >= 0) return "maui";
+    if (name.indexOf("kauai") >= 0) return "kauai";
+    if (name.indexOf("big") >= 0 || name.indexOf("hawaii") >= 0) return "big-island";
+    if (name.indexOf("oahu") >= 0) return "oahu";
+    return "";
+  }
   function eventAreaChipsHtml(area) {
     const chip = (id, label) => `<button type="button" class="chip ${area === id ? "on" : ""}" data-event-town="${esc(id)}">${esc(label)}</button>`;
     const extra = (state.stayAt ? chip("stay", t("eventsNearStay", { name: state.stayAt.name })) : `<button type="button" class="chip" id="events-pick-stay">${esc(t("eventsAddStay"))}</button>`)
       + (state.eventHere ? chip("here", t("eventsNearHere")) : "");
+    const towns = ((state.data && state.data.towns) || []).filter((x) => townIslandId(x) === String(currentIslandId()).toLowerCase());
     return `<div class="chip-row" data-nosnippet><div class="chip-label">${t("eventsAreaLabel")}</div>
+      ${islandChipsHtml()}
       <div class="chips">
-        ${chip("all", t("allTowns"))}${extra}
-        ${state.data.towns.map((x) => chip(x.id, state.lang === "es" ? (x.nameEs || x.name) : x.name)).join("")}
+        ${chip("all", islandAllLabel())}${extra}
+        ${towns.map((x) => chip(x.id, state.lang === "es" ? (x.nameEs || x.name) : x.name)).join("")}
       </div></div>`;
   }
   function eventCard(ev, opts) {
@@ -7563,7 +7696,7 @@
       ${ev.timeNote === "facebook-check" ? `<p class="event-time-note">${esc(t("eventTimesCheck"))}</p>` : ev.timeNote === "website-check" ? `<p class="event-time-note">${esc(t("eventTimesCheckWeb"))}</p>` : ev.timeNote === "fixtures-may-change" ? `<p class="event-time-note">${esc(t("eventFixturesMayChange"))}</p>` : ""}
       ${ev.sourceUrl ? `<p class="event-source"><a href="${esc(ev.sourceUrl)}" target="_blank" rel="noopener">${t("eventSource")}</a></p>` : ""}
       <p class="event-interest">
-        <button type="button" class="btn btn-sun btn-sm event-interest-btn ${ev.interested ? "on" : ""}" data-event-interest="${esc(ev.id)}" ${ev.interested ? "disabled" : ""}>${t("interestBtn")}</button>
+        <button type="button" class="btn btn-sun btn-sm event-interest-btn ${ev.interested ? "on" : ""}" data-event-interest="${esc(ev.id)}" aria-pressed="${ev.interested ? "true" : "false"}">${t("interestBtn")}</button>
         <span class="event-interest-count" data-event-interest-count="${esc(ev.id)}">${eventInterestLabel(ev.interestCount || 0)}</span>
       </p>
     </article>`;
@@ -7616,7 +7749,7 @@
     if (!force && state._eventsReq) return state._eventsReq;
     const ingest = (d, fromSeries) => {
       const raw = (d && Array.isArray(d.events)) ? d.events : (Array.isArray(d) ? d : []);
-      const items = fromSeries ? expandEventSeries(raw) : raw;
+      const items = (fromSeries ? expandEventSeries(raw) : raw).map(applyLocalEventInterest);
       state.eventsFeatured = new Map((d && Array.isArray(d.featured) ? d.featured : []).filter((f) => f && f.eventId).map((f) => [String(f.eventId), f]));
       state.eventsCache = { items: items, at: Date.now() };
       return items;
@@ -7753,6 +7886,8 @@
       } else if (townId !== "all") {
         const bar = barById(ev.barId);
         if ((ev.townId || (bar && bar.townId)) !== townId) return false;
+      } else if (eventIslandId(ev) && eventIslandId(ev) !== currentIslandId()) {
+        return false;
       }
       if (catId !== "all" && eventCatId(ev) !== catId) return false;
       return true;
@@ -9777,6 +9912,7 @@
     bindContact();
     bindHomeSectionSwipe();
     bindMapTypeSeg();
+    bindMapFiltersToggle();
     bindCoffeeGaugeSelect();
     document.querySelectorAll("[data-top-kind]").forEach((btn) => {
       btn.addEventListener("click", () => {

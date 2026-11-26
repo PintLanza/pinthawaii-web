@@ -28,6 +28,8 @@ window.PLStore = (function () {
     tagMine: "pinthawaii.tagMine",
     foodMine: "pinthawaii.foodMine",
     wheelMine: "pinthawaii.wheelMine",
+    cardMine: "pinthawaii.cardMine",
+    cardDay: "pinthawaii.cardDay",
     confirms: "pinthawaii.confirms",
     priceUpdates: "pinthawaii.priceUpdates",
     priceMine: "pinthawaii.priceMine",
@@ -38,7 +40,7 @@ window.PLStore = (function () {
     server: "pinthawaii.server",
     outbox: "pinthawaii.outbox"
   };
-  const TZ = "Atlantic/Canary";
+  const TZ = "Pacific/Honolulu";
   const REFRESH_MS = 3 * 60 * 1000;
   const OUTBOX_MAX = 60;
   const OUTBOX_MAX_AGE_MS = 3 * 86400000;
@@ -556,29 +558,46 @@ window.PLStore = (function () {
     return { status, source, date, mine: myCard(barId) };
   }
   function myCard(barId) {
+    const local = (loadRO(KEYS.cardMine, {}) || {})[barId];
+    if (local === "yes" || local === "no") return local;
     const v = ((sMine().card || {})[barId]) || null;
     return v === "yes" || v === "no" ? v : "";
   }
   function canCardVote(barId) {
-    const day = (sMine().cardDays || {})[barId];
     const today = (server && server.day) || todayStamp();
+    const localDay = (loadRO(KEYS.cardDay, {}) || {})[barId];
+    if (localDay && localDay === today) return false;
+    const day = (sMine().cardDays || {})[barId];
     if (day && day === today) return false;
     return true;
   }
   function setCardVote(barId, vote) {
     const next = (vote === "yes" || vote === "no") ? vote : null;
-    const mine = sMine();
-    if (!mine.card || Array.isArray(mine.card)) mine.card = {};
-    if (!mine.cardDays || Array.isArray(mine.cardDays)) mine.cardDays = {};
-    const cur = mine.card[barId] || null;
+    const localMine = load(KEYS.cardMine, {});
+    const localDays = load(KEYS.cardDay, {});
+    const cur = localMine[barId] || ((sMine().card || {})[barId]) || null;
     if (next && cur === next) return paymentOf(barId);
     const today = (server && server.day) || todayStamp();
-    if (cur && cur !== next && mine.cardDays[barId] === today) {
+    if (cur && cur !== next && (localDays[barId] === today || (sMine().cardDays || {})[barId] === today)) {
       return Object.assign(paymentOf(barId), { limited: true });
     }
-    if (next) mine.card[barId] = next;
-    else delete mine.card[barId];
-    if (server) { server.mine = mine; }
+    if (next) {
+      localMine[barId] = next;
+      localDays[barId] = today;
+    } else {
+      delete localMine[barId];
+      delete localDays[barId];
+    }
+    save(KEYS.cardMine, localMine);
+    save(KEYS.cardDay, localDays);
+    if (server) {
+      const mine = server.mine || (server.mine = { votes: {}, tags: {}, voteDays: {}, card: {}, cardDays: {} });
+      if (!mine.card || Array.isArray(mine.card)) mine.card = {};
+      if (!mine.cardDays || Array.isArray(mine.cardDays)) mine.cardDays = {};
+      if (next) { mine.card[barId] = next; mine.cardDays[barId] = today; }
+      else { delete mine.card[barId]; delete mine.cardDays[barId]; }
+      save(KEYS.server, server);
+    }
     enqueueRemote("card", { barId, vote: next });
     emit({ type: "saved", action: "card", barId });
     return paymentOf(barId);
